@@ -39,3 +39,35 @@ All court facts: Mata v. Avianca, Inc., No. 22-cv-1461 (PKC), S.D.N.Y., Opinion 
 | Avianca's counsel "unable to locate most of the case law cited" | not in video | p. 5 (Avianca's reply, ECF 24) |
 | Docket, public record | not in video | https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/ |
 | Hallucinations: "plausible but false statements"; evaluation rewards guessing over acknowledging uncertainty; multiple-choice analogy; penalise confident errors more than uncertainty | "That's called a hallucination." | OpenAI, Why language models hallucinate, Sept 2025. https://openai.com/index/why-language-models-hallucinate/ |
+
+## 3. strawberry (203-strawberry-EN)
+
+| Fact in the deck | Video | Primary source, where |
+| --- | --- | --- |
+| In 2024 top chatbots said two r's (GPT-4o and Claude); answer is three | "In 2024, top chatbots said two." On screen: "Reported for GPT-4o and Claude (TechCrunch, Aug 2024)" | TechCrunch, Why AI can't spell 'strawberry', 27 Aug 2024, first paragraph. https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/ |
+| "strawberry" in the question = 1 token, ID 101830 | "strawberry is just one of them"; "To the model, it's just this number"; on screen "101830, Its ID in GPT-4o's tokenizer" | tiktoken `o200k_base`, run locally on 15 Dec 2026: `encode("How many r's are in strawberry?")` = [5299, 1991, 428, 885, 553, 306, 101830, 30]; `encode(' strawberry')` = [101830]. https://github.com/openai/tiktoken |
+| Spelled out, each letter is its own token | "Ask it to spell the word out first. That usually helps." | tiktoken `o200k_base`: `encode('s-t-r-a-w-b-e-r-r-y')` = 10 tokens, one per letter (s, -t, -r, -a, -w, -b, -e, -r, -r, -y) |
+| Guzdial: one encoding of "the", "does not know about T, H, E"; straw + berry | not in video | TechCrunch, 27 Aug 2024 |
+| Feucht: characters directly would be best but computationally infeasible; no perfect tokenizer | not in video | TechCrunch, 27 Aug 2024 |
+| Token IDs depend on the encoding | not in video | OpenAI Help, What are tokens. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |
+| 52 languages (MASSIVE); English median 7 tokens, Burmese 72; Hindi and Bengali about 5x; up to 10x; over 800 million speakers; costs more, takes longer, less fits in the context window | not in video | Yennie Jun, All languages are NOT created (tokenized) equal, 3 May 2023. https://www.artfish.ai/p/all-languages-are-not-created-tokenized (cited by TechCrunch, 27 Aug 2024) |
+| OpenAI Tokenizer tool | not in video | https://platform.openai.com/tokenizer |
+
+## 4. stop_sign (204-stopSign-EN)
+
+All study facts: Eykholt K. et al., Robust Physical-World Attacks on Deep Learning Visual Classification, CVPR 2018, arXiv:1707.08945 (PDF read 15 Dec 2026). https://arxiv.org/abs/1707.08945
+
+| Fact in the deck | Video | Where in the paper |
+| --- | --- | --- |
+| Black and white stickers on a real stop sign, read as Speed Limit 45 | "All it took was a few black and white stickers"; "a stop sign says speed limit" | Abstract; section 4.3 (target class Speed Limit 45) |
+| 100% of lab images | "In the lab, the AI read speed limit forty-five every time." On screen "100% read as Speed Limit 45" | Abstract; section 4.3, camouflage art sticker attack on LISA-CNN |
+| 84.8% of video frames from a moving vehicle | "Filmed from a moving car, it was still fooled in most frames." On screen "84.8% still read as Speed Limit 45" | Abstract; section 4.3 drive-by testing ("84.8% for the camouflage abstract art attack"); Table 3 |
+| Clean sign correctly classified in all drive-by frames | not in video | Section 4.3, drive-by baseline |
+| Stickers shaped like graffiti, "commonplace vandalism ... that most humans expect and ignore" | "To us, it just looks like graffiti." | Section 3 (mask shaped like graffiti) |
+| A research classifier, not a car on sale | On screen "A research road-sign classifier, not a car on sale" | Section 4: LISA-CNN and GTSRB-CNN, classifiers the authors built |
+| LISA-CNN 91% accuracy on its test set | not in video | Contributions (item 3) and section 4.1 |
+| Two-stage evaluation: lab test at various distances and angles; field test driving towards an intersection | not in video | Introduction ("two-stage experiment design") |
+| Microwave read as "phone" after a single sticker (Inception-v3) | not in video | Contributions (item 4) |
+| Goal: inform research on robust vision models, raise awareness of risks | "That's why road-sign AI gets tested against tricks like this." | Introduction, end of contributions |
+| Adversarial examples: small, intentionally worst-case perturbations, wrong answer with high confidence; linear nature; panda 57.7% to gibbon 99.3% | "That's called an adversarial example." | Goodfellow, Shlens, Szegedy, Explaining and Harnessing Adversarial Examples, 2014, abstract and Figure 1. https://arxiv.org/abs/1412.6572 |
+| CVPR open-access page of the paper | | https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html |

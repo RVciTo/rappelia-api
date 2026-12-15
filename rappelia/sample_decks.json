@@ -20454,6 +20454,22 @@
         "videoId": "202-sixCases-EN",
         "videoURL": null,
         "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source."
+      },
+      {
+        "id": "strawberry",
+        "order": 3,
+        "title": "How many R's in strawberry?",
+        "videoId": "203-strawberry-EN",
+        "videoURL": null,
+        "summary": "In 2024, top chatbots said strawberry has two R's. The answer is three. The model never sees those letters: text is first cut into tokens, and to GPT-4o \"strawberry\" in your question is one token, ID 101830. Asking it to spell the word out first usually helps."
+      },
+      {
+        "id": "stop_sign",
+        "order": 4,
+        "title": "The stop sign that says speed limit",
+        "videoId": "204-stopSign-EN",
+        "videoURL": null,
+        "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example."
       }
     ],
     "cards": [
@@ -20673,6 +20689,202 @@
         "hint": "The video's closing advice",
         "referenceLink": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
         "chapterId": "six_cases"
+      },
+      {
+        "front": "In 2024, what did top chatbots answer to \"How many R's are in strawberry?\"",
+        "back": "Two. TechCrunch reported that answer from GPT-4o and Claude. The right answer is three.",
+        "hint": "Count them yourself first",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Before a model reads your question, what happens to the text?",
+        "back": "It is cut into chunks called tokens.",
+        "hint": "Chunks with a name",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "In GPT-4o's tokenizer, how many tokens is \"strawberry\" inside the question?",
+        "back": "One token, not ten letters.",
+        "hint": "Fewer than you'd think",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "To GPT-4o, what is \"strawberry\" in your question?",
+        "back": "Just a number: token ID 101830. Ten letters, folded into one ID.",
+        "hint": "Six digits",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Why does counting the R's in strawberry mean guessing for the model?",
+        "back": "The letters aren't in its input. It only gets one token ID, so it has to guess what's inside.",
+        "hint": "What does it actually receive?",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "What prompt trick usually helps a chatbot count the letters in a word?",
+        "back": "Ask it to spell the word out letter by letter first, then count.",
+        "hint": "Make the letters visible",
+        "referenceLink": "https://platform.openai.com/tokenizer",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Why can spelling a word out help the model count its letters?",
+        "back": "Spelled out, each letter lands in its own token, so the letters are now in the text the model reads.",
+        "hint": "Count the pieces after spelling",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "According to AI researcher Matthew Guzdial, what does a model know when it sees the word \"the\"?",
+        "back": "One encoding of what \"the\" means, not the letters T, H, E.",
+        "hint": "Meaning versus spelling",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Is a token ID the same in every model?",
+        "back": "No. Token IDs depend on the tokenizer; OpenAI warns not to assume an example ID applies to every model.",
+        "hint": "Each tokenizer has its own list",
+        "referenceLink": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Why don't language models simply read text letter by letter?",
+        "back": "Researcher Sheridan Feucht told TechCrunch in 2024 that it would probably be best, but it was computationally infeasible for transformers.",
+        "hint": "Think about the cost",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Besides spelling, where else does tokenization treat users unequally?",
+        "back": "Across languages: in a 2023 analysis, some languages needed up to 10 times more tokens than English for the same message.",
+        "hint": "Think beyond English",
+        "referenceLink": "https://www.artfish.ai/p/all-languages-are-not-created-tokenized",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "Why does needing more tokens for the same message matter?",
+        "back": "It costs more money, takes longer to run, and fits less into the model's fixed context window.",
+        "hint": "Three practical costs",
+        "referenceLink": "https://www.artfish.ai/p/all-languages-are-not-created-tokenized",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "A chatbot instantly tells you how many letters are in a long word. How far should you trust it?",
+        "back": "Not much: letter counts hit its token blind spot. Ask it to spell the word out first, or count yourself.",
+        "hint": "What does the model really see?",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "You want to see how a sentence is cut into tokens. Where can you check?",
+        "back": "In OpenAI's Tokenizer tool, or in code with OpenAI's open-source tiktoken library.",
+        "hint": "OpenAI offers a tool for this",
+        "referenceLink": "https://platform.openai.com/tokenizer",
+        "chapterId": "strawberry"
+      },
+      {
+        "front": "In the 2018 study, what did researchers put on a real stop sign?",
+        "back": "A few black and white stickers.",
+        "hint": "Two colours, small pieces",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "What did the AI read the stickered stop sign as?",
+        "back": "Speed Limit 45.",
+        "hint": "A different road sign",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "In the lab photos, how often was the stickered stop sign read as Speed Limit 45?",
+        "back": "Every time: 100% of the lab images.",
+        "hint": "Think all or nothing",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "Filmed from a moving car, in what share of video frames was the AI still fooled?",
+        "back": "84.8% of the frames, most of them.",
+        "hint": "A large majority",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "Why did the researchers make the stickers look like graffiti?",
+        "back": "Graffiti is common vandalism on real signs, so most people expect it and ignore it.",
+        "hint": "What people are used to seeing",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "Was the AI fooled in the study the system of a car on sale?",
+        "back": "No. It was a road-sign classifier built by the researchers, not a car on sale.",
+        "hint": "Read the small print on screen",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "What is an adversarial example?",
+        "back": "An input changed on purpose, often only slightly, so that an AI gets it wrong, sometimes with high confidence.",
+        "hint": "The video's name for this trick",
+        "referenceLink": "https://arxiv.org/abs/1412.6572",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "According to the video, why did a few stickers flip the AI's answer?",
+        "back": "It wasn't seeing a sign the way we do. It had learned fragile patterns of pixels: change a few, and the answer flips.",
+        "hint": "Patterns, not meaning",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "In a classic 2014 example, a nearly invisible change made an image AI call a panda what?",
+        "back": "A gibbon, with 99.3% confidence.",
+        "hint": "Another animal",
+        "referenceLink": "https://arxiv.org/abs/1412.6572",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "What two kinds of test did the stop sign researchers use?",
+        "back": "A lab test with the camera at various distances and angles, and a field test driving a car towards the sign.",
+        "hint": "Indoors and on the road",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "Why does road-sign AI get tested against tricks like the stickers?",
+        "back": "Because small physical changes can make it misread a sign, which matters for any vision system that acts on what it sees.",
+        "hint": "The video's closing reason",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "The attacked classifier scored 91% on its normal test set. What does the sticker result show about such a score?",
+        "back": "A high score on clean test images doesn't show the model resists deliberate tricks.",
+        "hint": "Clean tests versus attacks",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "Besides road signs, what everyday object did the same researchers fool with a single sticker?",
+        "back": "A microwave, which an image classifier then labelled as a phone.",
+        "hint": "Something in a kitchen",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign"
+      },
+      {
+        "front": "A company says its camera AI is 99% accurate. Based on the stop sign study, what should you ask next?",
+        "back": "How it was tested against deliberate tampering and in real-world conditions, not just on clean test images.",
+        "hint": "What did the 99% leave out?",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign"
       }
     ],
     "sampleIdeas": [
@@ -20763,6 +20975,90 @@
           30
         ],
         "chapterId": "six_cases"
+      },
+      {
+        "name": "What the model gets is not letters",
+        "textDescription": "How many R's are in strawberry? In 2024, top chatbots said two. TechCrunch reported the answer from GPT-4o and Claude in August 2024. The answer is three.\n\nThe reason is not that the model can't count. It's that the model never sees those letters. Text is first cut into chunks called tokens, and each token is turned into a number. In GPT-4o's tokenizer, \"strawberry\" inside your question is one token with the ID 101830. Ten letters, folded into one ID. To the model, it's just this number. So counting R's means guessing what's inside.\n\nAI researcher Matthew Guzdial (University of Alberta) put it this way to TechCrunch: when a model sees the word \"the\", it has one encoding of what \"the\" means, \"but it does not know about T, H, E.\" The model might know that the tokens \"straw\" and \"berry\" make up strawberry, TechCrunch explains, without knowing the letters s, t, r, a, w, b, e, r, r, y in that order.\n\nWhy not let models read letters directly? Sheridan Feucht, a PhD student at Northeastern University who studies interpretability, told TechCrunch it is probably best to let models look at characters without tokenization, but that it was computationally infeasible for transformers. Feucht also doubted there is such a thing as a perfect tokenizer. So the blind spot is built into how today's chatbots read, and it shows up wherever a task depends on single letters.",
+        "videoURL": null,
+        "externalLinkURL": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "linkedCardIndices": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          38,
+          40
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "Spell it out first",
+        "textDescription": "The video ends with a fix you can try: ask the chatbot to spell the word out first. \"Spell strawberry letter by letter, then count the r's.\" The reply in the video: s-t-r-a-w-b-e-r-r-y. Three r's. That usually helps.\n\nWhy it works follows from the tokens. Inside a question, \" strawberry\" is a single token in GPT-4o's tokenizer. Written as s-t-r-a-w-b-e-r-r-y, the same word becomes ten tokens, one per letter. Once the model has written the letters out, they are part of the text it reads next, and counting no longer means guessing what's inside one ID. The model is still predicting, one piece at a time, as in chapter 1; it's just predicting from text where the letters are visible.\n\n\"Usually\" matters. Spelling out makes the task easier, not guaranteed. For anything where a letter count, a spelling or a character limit really matters, count yourself.\n\nYou can see tokens for yourself. OpenAI's Tokenizer page shows how a piece of text is split into tokens, and OpenAI's open-source tiktoken library does the same in code. Try a word you know, then the same word with a space in front, then spelled out letter by letter, and compare the pieces.",
+        "videoURL": null,
+        "externalLinkURL": "https://platform.openai.com/tokenizer",
+        "linkedCardIndices": [
+          36,
+          37,
+          43,
+          44
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "Tokens are not equal across languages",
+        "textDescription": "The strawberry problem has a bigger cousin: languages. In a 2023 analysis, AI researcher Yennie Jun ran the same short messages, translated into 52 languages (Amazon's MASSIVE dataset), through OpenAI's tokenizers and counted the tokens.\n\nEnglish came out shortest, with a median of 7 tokens per message. Burmese came out longest, with a median of 72. Languages such as Hindi and Bengali, spoken by over 800 million people, needed about 5 times as many tokens as English, and some languages needed up to 10 times more to express the same message. TechCrunch's 2024 article on the strawberry problem cites the same finding.\n\nWhy it matters: services charge and limit by tokens, not words. Jun lists three consequences of a longer token count: it costs more money, it takes longer to run, and less information fits into the model's fixed context window. Same question, different price and capacity, depending on the language you ask it in.\n\nToken IDs and splits also differ from one tokenizer to the next, so a count measured for one model doesn't carry over to another. The habit to keep: when a result depends on how text is split (letters, word counts, cost per message), test it with the tool for the model you use.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.artfish.ai/p/all-languages-are-not-created-tokenized",
+        "linkedCardIndices": [
+          39,
+          41,
+          42,
+          44
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "The stop sign study",
+        "textDescription": "To this AI, a stop sign says speed limit. In a study presented at CVPR 2018, Kevin Eykholt and colleagues put a few black and white stickers on a real stop sign. To us, it just looks like graffiti. To the road-sign classifier they attacked, it read Speed Limit 45.\n\nThe numbers in the video come straight from the paper's abstract. In the lab, the stickered sign was misclassified as the target in 100% of the images. Filmed from a moving vehicle, it was still fooled in 84.8% of the captured video frames. In the researchers' baseline drive-by, the clean sign was read as a stop sign in every frame.\n\nThe graffiti look was deliberate. The paper says the researchers shaped the stickers to resemble graffiti, which they describe as commonplace vandalism on the street that most humans expect and ignore. They also showed the method beyond signs: a pre-trained image classifier misread a microwave as a phone after a single sticker was added.\n\nTwo limits keep the claim honest. The AI was a research road-sign classifier, not a car on sale, as the video notes on screen. And the stickers were computed for that classifier. The study shows that a vision model can be fooled this way in the physical world, not that every car on the road can be.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/1707.08945",
+        "linkedCardIndices": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          57
+        ],
+        "chapterId": "stop_sign"
+      },
+      {
+        "name": "Adversarial examples: why small changes flip answers",
+        "textDescription": "The video's explanation: the AI wasn't seeing a sign the way we do. It learned fragile patterns of pixels. Change a few, and the answer flips. That's called an adversarial example.\n\nThe term predates the stop sign study. In a 2014 paper, Ian Goodfellow, Jonathon Shlens and Christian Szegedy described adversarial examples as inputs formed by applying small but intentionally worst-case perturbations, so that the model outputs an incorrect answer with high confidence. Their best-known figure shows a photo of a panda that a network labels \"panda\" with 57.7% confidence. After adding a carefully computed layer of noise, invisible to a person, the same network says \"gibbon\" with 99.3% confidence.\n\nWhy does this happen? The authors argue the main cause is that these networks behave in largely linear ways, so many tiny changes, each too small to notice, add up to a large change in the output. Whatever the exact cause, the lesson for a user is the same: a model's answer can rest on features a human would never use.\n\nThis is also why a high test score is not the whole story. The stop sign classifier scored 91% on its normal test set. Clean test images measure ordinary accuracy; they don't measure what happens when someone changes the input on purpose.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/1412.6572",
+        "linkedCardIndices": [
+          51,
+          52,
+          53,
+          56
+        ],
+        "chapterId": "stop_sign"
+      },
+      {
+        "name": "Testing AI against tricks",
+        "textDescription": "That's why road-sign AI gets tested against tricks like this. The stop sign paper was partly about how to test. Noting the lack of a standardised method, the researchers proposed a two-stage evaluation for physical attacks.\n\nStage one is a lab test: the stickered sign is photographed with the camera kept at various distances and angles. Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to simulate what a vehicle's camera sees, and checked every captured frame. An attack that works on one perfect photo may fail on the road; this one held up in 84.8% of the video frames.\n\nThe authors state their goal plainly: to inform research on building robust vision models and to raise awareness of the risks that future physical learning systems might face. Publishing the attack is how defenders learn what to test for.\n\nFor you, the takeaway is a question to ask whenever someone quotes an AI accuracy number: accurate on what? A score on clean test images is one measure. How the system behaves when inputs are damaged, unusual or deliberately manipulated is another, and for anything that acts in the physical world, it's the one that matters. So look again at this sign.",
+        "videoURL": null,
+        "externalLinkURL": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "linkedCardIndices": [
+          54,
+          55,
+          58,
+          48
+        ],
+        "chapterId": "stop_sign"
       }
     ]
   }

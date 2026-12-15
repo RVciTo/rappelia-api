@@ -55,7 +55,7 @@ for ch in chapters_src:
         front, back, hint, link = c
         w = f'{cid} card {i}'
         for s in (front, back, hint): check_text(w, s)
-        if not (front.endswith('?') or front.split()[0] in ('Name', 'Complete', 'Finish', 'Explain')):
+        if not (front.rstrip('"').endswith('?') or front.split()[0] in ('Name', 'Complete', 'Finish', 'Explain')):
             problems.append(f'{w}: front not a question: {front[:50]}')
         if len(back.split()) > 30: problems.append(f'{w}: back {len(back.split())} words')
         if len(hint) > 60: problems.append(f'{w}: hint {len(hint)} chars')

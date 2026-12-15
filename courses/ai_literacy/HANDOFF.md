@@ -10,9 +10,9 @@ before Hervé validates the public words (merging `main` publishes to every user
 | - | --- | --- | --: | --: | --- |
 | 1 | `next_word` | 201-nextWord-EN | 16 | 3 | written, sources checked |
 | 2 | `six_cases` | 202-sixCases-EN | 15 | 3 | written, sources checked |
-| 3 | `strawberry` | 203-strawberry-EN | | | next |
-| 4 | `stop_sign` | 204-stopSign-EN | | | to do |
-| 5 | `two_numbers` | 205-twoNumbers-EN | | | to do |
+| 3 | `strawberry` | 203-strawberry-EN | 14 | 3 | written, sources checked |
+| 4 | `stop_sign` | 204-stopSign-EN | 14 | 3 | written, sources checked |
+| 5 | `two_numbers` | 205-twoNumbers-EN | | | next |
 | 6 | `grown_not_built` | 206-grownNotBuilt-EN | | | to do |
 
 Chapters 7 to 18 wait on content-factory `courses/ai-literacy/CHAPTERS.md` and
