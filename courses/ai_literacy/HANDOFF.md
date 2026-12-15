@@ -27,8 +27,9 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | 13 | ch14 | `detectors_human_essays` | 214 | written, video pending |
 | 14 | ch15 | `jackrabbits` | 215 | written, video pending |
 | 15 | ch16 | `who_gains_most` | 216 | written, video pending |
-| 16, 18 | ch17, ch18 | | 217, 218 | in progress |
+| 16 | ch17 | `race_without_finishing` | 217 | written, video pending |
 | 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
+| 18 | ch18 | `bridge_inside` | 218 | written, video pending |
 
 Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
 

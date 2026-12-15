@@ -8,7 +8,7 @@ CHAPTER = {
     "meta": {
         "id": "strawberry",
         "order": 2,
-        "title": "How many R's in strawberry?",
+        "title": "Why AI said strawberry has two R's",
         "videoId": "203-strawberry-EN",
         "videoURL": None,
         "summary": "In 2024, top chatbots said strawberry has two R's. The answer is three. The model never sees those letters: text is first cut into tokens, and to GPT-4o \"strawberry\" in your question is one token, ID 101830. Asking it to spell the word out first usually helps.",

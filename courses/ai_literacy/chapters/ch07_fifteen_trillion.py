@@ -66,7 +66,7 @@ CHAPTER = {
                 "April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly "
                 "available sources\", and that neither the pretraining nor the fine-tuning data includes Meta user data.\n\n"
                 "Pretraining is the first step in making a chatbot. The model reads a vast amount of text and, at every position, "
-                "learns to predict the next word piece. It is the same mechanism as in Your chatbot is predicting: score every piece, pick "
+                "learns to predict the next word piece. It is the same mechanism as in the first chapter's video: score every piece, pick "
                 "a likely one. Pretraining is where those odds come from.\n\n"
                 "Because everything is learned from the data, the data sets the limits. A model has a knowledge cutoff, the date "
                 "its training text stops. For Llama 3, Meta gives March 2023 for the smaller 8B model and December 2023 for the "

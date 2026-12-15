@@ -7,7 +7,7 @@ CHAPTER = {
     "meta": {
         "id": "next_word",
         "order": 1,
-        "title": "Your chatbot is predicting",
+        "title": "Your chatbot isn't answering, it's predicting",
         "videoId": "201-nextWord-EN",
         "videoURL": None,
         "summary": "A chatbot doesn't look up an answer: it predicts. It scores every word piece it knows (about 200,000 for GPT-4o), picks a likely one and repeats, one piece at a time. That's why it sounds fluent, and why it can be fluently wrong.",
@@ -100,7 +100,7 @@ CHAPTER = {
                 "OpenAI's help page warns that red, Red and red with a leading space can be encoded differently, and that a token "
                 "ID from one model should not be assumed for another.\n\n"
                 "Why it matters: the model never handles your text as letters, or even as words. It handles IDs from this list "
-                "of about 200,000 pieces. That's the root of the strawberry mistake (see the chapter How many R's in strawberry?), and the reason chatbot services "
+                "of about 200,000 pieces. That's the root of the strawberry mistake (see the chapter Why AI said strawberry has two R's), and the reason chatbot services "
                 "count usage, limits and costs in tokens rather than words."
             ),
         },

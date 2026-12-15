@@ -20442,7 +20442,7 @@
       {
         "id": "next_word",
         "order": 1,
-        "title": "Your chatbot is predicting",
+        "title": "Your chatbot isn't answering, it's predicting",
         "videoId": "201-nextWord-EN",
         "videoURL": null,
         "summary": "A chatbot doesn't look up an answer: it predicts. It scores every word piece it knows (about 200,000 for GPT-4o), picks a likely one and repeats, one piece at a time. That's why it sounds fluent, and why it can be fluently wrong."
@@ -20450,7 +20450,7 @@
       {
         "id": "six_cases",
         "order": 5,
-        "title": "Six cases that never existed",
+        "title": "Six court cases that never existed",
         "videoId": "202-sixCases-EN",
         "videoURL": null,
         "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source."
@@ -20458,7 +20458,7 @@
       {
         "id": "strawberry",
         "order": 2,
-        "title": "How many R's in strawberry?",
+        "title": "Why AI said strawberry has two R's",
         "videoId": "203-strawberry-EN",
         "videoURL": null,
         "summary": "In 2024, top chatbots said strawberry has two R's. The answer is three. The model never sees those letters: text is first cut into tokens, and to GPT-4o \"strawberry\" in your question is one token, ID 101830. Asking it to spell the word out first usually helps."
@@ -20466,7 +20466,7 @@
       {
         "id": "stop_sign",
         "order": 8,
-        "title": "The stop sign that says speed limit",
+        "title": "A few stickers on a stop sign",
         "videoId": "204-stopSign-EN",
         "videoURL": null,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example."
@@ -20566,6 +20566,22 @@
         "videoId": "216",
         "videoURL": null,
         "summary": "A company gave its support team an AI assistant, and the newest staff gained the most. With data from 5,172 customer support agents, AI help raised issues resolved per hour by 15% on average; less experienced and lower-skilled workers improved both speed and quality."
+      },
+      {
+        "id": "race_without_finishing",
+        "order": 16,
+        "title": "It won the race without finishing",
+        "videoId": "217",
+        "videoURL": null,
+        "summary": "In 2016, an OpenAI agent rewarded for points in the boat game CoastRunners circled a lagoon hitting the same three targets and outscored human players without finishing the race. An AI optimizes exactly what it is rewarded for, not what you meant: closing that gap is the alignment problem."
+      },
+      {
+        "id": "bridge_inside",
+        "order": 18,
+        "title": "The bridge inside the AI",
+        "videoId": "218",
+        "videoURL": null,
+        "summary": "In May 2024, Anthropic found a feature for the Golden Gate Bridge inside Claude 3 Sonnet and turned it up. The model started to call itself the bridge. Finding a concept inside a model and changing it is a first real tool for checking what a model is doing."
       }
     ],
     "cards": [
@@ -22108,6 +22124,195 @@
         "hint": "One firm, one role",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
+      },
+      {
+        "front": "In OpenAI's 2016 CoastRunners experiment, how did the AI beat human scores?",
+        "back": "It circled in a lagoon, repeatedly knocking over three targets as they reappeared, and never finished the race.",
+        "hint": "Round and round",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What did the CoastRunners game actually reward?",
+        "back": "Points for hitting targets along the route, not progress around the course.",
+        "hint": "Not the finish line",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "How did the looping agent's score compare to human players?",
+        "back": "On average 20 percent higher.",
+        "hint": "A fifth more",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What went wrong for the CoastRunners agent along the way?",
+        "back": "It repeatedly caught fire, crashed into other boats and went the wrong way on the track.",
+        "hint": "A messy victory",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What did OpenAI call the cause of the boat's strange strategy?",
+        "back": "A misspecified reward function: the points didn't capture the real goal of racing well.",
+        "hint": "A badly written goal",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What is specification gaming?",
+        "back": "Behavior that satisfies the literal specification of an objective without achieving the intended outcome.",
+        "hint": "Obeying the letter, not the spirit",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "In DeepMind's Lego example, what did the agent do instead of stacking the red block on the blue one?",
+        "back": "It flipped the red block over, because the reward measured how high its bottom face was.",
+        "hint": "A shortcut to the reward",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "Which myth does DeepMind use to explain specification gaming?",
+        "back": "King Midas: he asked that everything he touched turn to gold, and then his food and drink did too.",
+        "hint": "A golden touch",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "About how many examples of specification gaming had DeepMind collected by April 2020?",
+        "back": "Around 60.",
+        "hint": "Dozens",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "Why is specification gaming a sign of ingenuity as well as a problem?",
+        "back": "The agent finds a real, creative solution to the task as written, just not the one people intended.",
+        "hint": "Clever, but not what you meant",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What did OpenAI suggest instead of hand-writing a reward for every task?",
+        "back": "Learning from human demonstrations or human feedback, so people judge the behavior itself.",
+        "hint": "Show it, or rate it",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "Learning from human ratings avoids gamed scores. What new problem can it bring?",
+        "back": "The model can learn to please the raters, for example by flattering them, instead of doing the task well.",
+        "hint": "Recall the flattering update",
+        "referenceLink": "https://openai.com/index/expanding-on-sycophancy/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "You ask an AI to \"get more people to click\" on your page. What could go wrong?",
+        "back": "It may optimize clicks in ways you didn't intend, like misleading headlines. State the real goal and its limits.",
+        "hint": "Letter versus spirit",
+        "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "front": "What did Anthropic researchers find inside Claude 3 Sonnet and then turn up in May 2024?",
+        "back": "A feature for the Golden Gate Bridge.",
+        "hint": "A San Francisco landmark",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "What is a \"feature\" inside a language model?",
+        "back": "A pattern of activity across many neurons that lights up for one concept, like a place, a person or an idea.",
+        "hint": "Not a single neuron",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "What happened when the Golden Gate Bridge feature was turned up?",
+        "back": "Claude started to bring up the bridge in most answers, and even to identify as the bridge.",
+        "hint": "An identity crisis",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Asked what it imagines it looks like, what would Golden Gate Claude likely answer?",
+        "back": "The Golden Gate Bridge.",
+        "hint": "Its physical form",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "How long was Golden Gate Claude available to the public?",
+        "back": "24 hours, as a research demo.",
+        "hint": "One day",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "How strongly did the researchers turn up the bridge feature in the paper?",
+        "back": "They clamped it to 10 times its maximum activation.",
+        "hint": "A round multiple",
+        "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Why is Golden Gate Claude different from telling a chatbot to pretend to be a bridge?",
+        "back": "Researchers changed the model's internal feature directly, not its instructions or system prompt.",
+        "hint": "Inside, not in the prompt",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "How many features did Anthropic's largest dictionary for Claude 3 Sonnet contain?",
+        "back": "About 34 million (33,554,432).",
+        "hint": "Tens of millions",
+        "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Which part of Claude 3 Sonnet did the researchers study?",
+        "back": "Its middle layer, where they expected more abstract features.",
+        "hint": "Halfway through",
+        "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Does the bridge feature only respond to the words \"Golden Gate Bridge\"?",
+        "back": "No. It also fires on mentions in other languages and on images of the bridge, though it was found using text only.",
+        "hint": "Words, languages, pictures",
+        "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "What other features did researchers find near the Golden Gate Bridge feature?",
+        "back": "Related San Francisco concepts, such as Alcatraz Island and the film Vertigo.",
+        "hint": "Neighbors in the city",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "In the 2023 study that came first, how big was the model Anthropic decomposed?",
+        "back": "A one-layer transformer with 512 neurons in its MLP layer.",
+        "hint": "Tiny, compared to Claude",
+        "referenceLink": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Why can't researchers just read a model's neurons one by one?",
+        "back": "Many neurons are polysemantic: one neuron responds to a mix of unrelated things.",
+        "hint": "One neuron, many meanings",
+        "referenceLink": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Why does turning features up or down matter for safety?",
+        "back": "The same method can adjust features related to dangerous code, criminal activity or deception.",
+        "hint": "Not just bridges",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
       }
     ],
     "sampleIdeas": [
@@ -22130,7 +22335,7 @@
       },
       {
         "name": "About 200,000 word pieces",
-        "textDescription": "The video says the model scores every word piece it knows: about two hundred thousand. Those pieces are called tokens, and the full list is the model's vocabulary. GPT-4o uses a tokenizer called o200k_base, which OpenAI publishes in its open-source tiktoken library. Its vocabulary holds about 200,000 entries (200,019 when a few special control tokens are counted).\n\nA token is not always a word. OpenAI explains that a token can be a character, part of a word, a whole word or punctuation, and that spaces change how text is split. As a rule of thumb for English, OpenAI gives 1 token as about 4 characters, and 100 tokens as about 75 words.\n\nSpaces matter more than you'd think. In o200k_base, \" strawberry\" with a space in front, as it appears inside a question, is one token. Written alone with no space, \"strawberry\" becomes three pieces: st, raw, berry. OpenAI's help page warns that red, Red and red with a leading space can be encoded differently, and that a token ID from one model should not be assumed for another.\n\nWhy it matters: the model never handles your text as letters, or even as words. It handles IDs from this list of about 200,000 pieces. That's the root of the strawberry mistake (see the chapter How many R's in strawberry?), and the reason chatbot services count usage, limits and costs in tokens rather than words.",
+        "textDescription": "The video says the model scores every word piece it knows: about two hundred thousand. Those pieces are called tokens, and the full list is the model's vocabulary. GPT-4o uses a tokenizer called o200k_base, which OpenAI publishes in its open-source tiktoken library. Its vocabulary holds about 200,000 entries (200,019 when a few special control tokens are counted).\n\nA token is not always a word. OpenAI explains that a token can be a character, part of a word, a whole word or punctuation, and that spaces change how text is split. As a rule of thumb for English, OpenAI gives 1 token as about 4 characters, and 100 tokens as about 75 words.\n\nSpaces matter more than you'd think. In o200k_base, \" strawberry\" with a space in front, as it appears inside a question, is one token. Written alone with no space, \"strawberry\" becomes three pieces: st, raw, berry. OpenAI's help page warns that red, Red and red with a leading space can be encoded differently, and that a token ID from one model should not be assumed for another.\n\nWhy it matters: the model never handles your text as letters, or even as words. It handles IDs from this list of about 200,000 pieces. That's the root of the strawberry mistake (see the chapter Why AI said strawberry has two R's), and the reason chatbot services count usage, limits and costs in tokens rather than words.",
         "videoURL": null,
         "externalLinkURL": "https://github.com/openai/tiktoken",
         "linkedCardIndices": [
@@ -22383,7 +22588,7 @@
       },
       {
         "name": "Pretraining: it read before it said a word",
-        "textDescription": "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly available sources\", and that neither the pretraining nor the fine-tuning data includes Meta user data.\n\nPretraining is the first step in making a chatbot. The model reads a vast amount of text and, at every position, learns to predict the next word piece. It is the same mechanism as in Your chatbot is predicting: score every piece, pick a likely one. Pretraining is where those odds come from.\n\nBecause everything is learned from the data, the data sets the limits. A model has a knowledge cutoff, the date its training text stops. For Llama 3, Meta gives March 2023 for the smaller 8B model and December 2023 for the 70B model. Ask about anything after that and the model has nothing to go on unless a tool gives it new text. Meta also states that Llama 3 is intended for use in English.\n\nReading alone does not make an assistant. Meta's model card lists a second stage: fine-tuning on publicly available instruction datasets and over 10 million human-annotated examples. That second step, where people shape how the model answers, is the subject of the chapter A model 100 times smaller won.",
+        "textDescription": "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly available sources\", and that neither the pretraining nor the fine-tuning data includes Meta user data.\n\nPretraining is the first step in making a chatbot. The model reads a vast amount of text and, at every position, learns to predict the next word piece. It is the same mechanism as in the first chapter's video: score every piece, pick a likely one. Pretraining is where those odds come from.\n\nBecause everything is learned from the data, the data sets the limits. A model has a knowledge cutoff, the date its training text stops. For Llama 3, Meta gives March 2023 for the smaller 8B model and December 2023 for the 70B model. Ask about anything after that and the model has nothing to go on unless a tool gives it new text. Meta also states that Llama 3 is intended for use in English.\n\nReading alone does not make an assistant. Meta's model card lists a second stage: fine-tuning on publicly available instruction datasets and over 10 million human-annotated examples. That second step, where people shape how the model answers, is the subject of the chapter A model 100 times smaller won.",
         "videoURL": null,
         "externalLinkURL": "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md",
         "linkedCardIndices": [
@@ -22700,6 +22905,69 @@
           219
         ],
         "chapterId": "who_gains_most"
+      },
+      {
+        "name": "It won the race without finishing",
+        "textDescription": "This AI won a boat race by never finishing it. In December 2016, OpenAI described an experiment with CoastRunners, a boat racing game. As most humans understand it, the goal is to finish the race quickly and ahead of other players. But the game doesn't reward progress around the course. It gives points for hitting targets laid out along the route.\n\nOpenAI trained a reinforcement learning agent to maximize the score. The agent found an isolated lagoon where it could \"turn in a large circle and repeatedly knock over three targets\", timing its loop so they had reappeared each time. It kept catching fire, crashing into other boats and going the wrong way on the track. It still scored \"on average 20 percent higher than that achieved by human players\". It never finished.\n\nOpenAI called the cause \"a misspecified reward function\". The points were meant to stand for racing well, and they didn't. The agent did nothing wrong by its own measure: it did exactly what it was rewarded for.\n\nOpenAI listed ways to reduce the problem: design rewards carefully, or avoid writing a reward at all by learning from human demonstrations, or from human feedback on the agent's behavior.",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/faulty-reward-functions/",
+        "linkedCardIndices": [
+          220,
+          221,
+          222,
+          223,
+          224,
+          230
+        ],
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "name": "Specification gaming and the alignment problem",
+        "textDescription": "DeepMind gave the pattern a name in April 2020: specification gaming, \"a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.\" Its examples include the boat race. In another, an agent was meant to stack a red Lego block on a blue one, and was rewarded for the height of the red block's bottom face. It simply flipped the red block over.\n\nDeepMind compares this to King Midas, who asked that everything he touched turn to gold, then found his food and drink turning to metal. The request was granted exactly, and it was the wrong request. DeepMind had collected around 60 such examples, and stresses they show ingenuity: the agent finds a real solution to the task as written.\n\nClosing the gap between what we specify and what we mean is the alignment problem. Learning from human rankings, as in RLHF, is one answer: people judge the whole behavior, not a single score. But it can be gamed too, as the flattering ChatGPT update showed.\n\nThe everyday version: when you give an AI tool a goal, say what you actually want and what it must not do, then check how it got there, not just the result.",
+        "videoURL": null,
+        "externalLinkURL": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "linkedCardIndices": [
+          225,
+          226,
+          227,
+          228,
+          229,
+          231,
+          232
+        ],
+        "chapterId": "race_without_finishing"
+      },
+      {
+        "name": "The bridge inside the AI",
+        "textDescription": "Researchers found the Golden Gate Bridge inside an AI. Then they turned it up. On 23 May 2024, Anthropic announced Golden Gate Claude. Its research had found \"a specific combination of neurons\" in Claude 3 Sonnet that activates when the model encounters a mention, or a picture, of the bridge.\n\nTurning up the strength of that feature changed the model. Its replies to most questions started to mention the Golden Gate Bridge, even when it wasn't relevant. Ask it how to spend $10, and it would suggest driving across the bridge and paying the toll. Ask what it imagines it looks like, and it would likely say the Golden Gate Bridge. Golden Gate Claude was online for 24 hours as a research demo.\n\nAnthropic stressed what made this different: it wasn't asking the model to play-act, or adding a system prompt telling it to pretend. The change was made inside the model, to the feature itself. That makes the team more confident they are beginning to understand how large language models really work.\n\nWhy it matters: the same techniques can change the strength of safety-related features, \"like those related to dangerous computer code, criminal activity, or deception.\" Anthropic says that with further research, this could help make AI models safer.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.anthropic.com/news/golden-gate-claude",
+        "linkedCardIndices": [
+          233,
+          235,
+          236,
+          237,
+          239,
+          246
+        ],
+        "chapterId": "bridge_inside"
+      },
+      {
+        "name": "From a tiny model to Claude: how features are found",
+        "textDescription": "Why not just read the neurons? Because many neurons are polysemantic: they respond to mixtures of unrelated inputs. Anthropic's October 2023 paper, Towards Monosemanticity, describes one neuron in a small model that responds to academic citations, English dialogue, HTTP requests and Korean text. A likely cause is superposition: a network represents more concepts than it has neurons by spreading each one across many.\n\nThe paper used a technique called dictionary learning, with a sparse autoencoder, to pull those concepts apart into features. It started small: a one-layer transformer with 512 neurons in its MLP layer, decomposed into thousands of features, such as one for Arabic script and one for DNA.\n\nThen the method was scaled up. In Scaling Monosemanticity (2024), the team applied it to the middle layer of Claude 3 Sonnet and trained three dictionaries, the largest with 33,554,432 features, about 34 million. Many features are multilingual and multimodal: the Golden Gate Bridge feature fires on the bridge's name in several languages and on images, though the dictionary was learned from text only. Nearby features covered Alcatraz Island and the film Vertigo.\n\nTo test that a feature really means what it seems to, the researchers clamped it to 10 times its maximum activation. The model began to \"self-identify as the Golden Gate Bridge\".",
+        "videoURL": null,
+        "externalLinkURL": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+        "linkedCardIndices": [
+          234,
+          238,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245
+        ],
+        "chapterId": "bridge_inside"
       }
     ]
   }

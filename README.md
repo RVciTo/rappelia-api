@@ -173,7 +173,7 @@ Top-level, next to `cards` and `sampleIdeas`:
   {
     "id": "next_word",
     "order": 1,
-    "title": "Your chatbot is predicting",
+    "title": "Your chatbot isn't answering, it's predicting",
     "videoId": "201-nextWord-EN",
     "videoURL": null,
     "summary": "A chatbot doesn't look up an answer: it predicts. ..."
@@ -213,6 +213,13 @@ Rules (checked by `scripts/validate.py`):
   existing `linkedCardIndices` stay valid. Card order does not follow chapter
   order; group by `chapterId`, sort chapters by `order`.
 - `videoURL`, `externalLinkURL` and `referenceLink` are `null` or `https://`.
+- **Publishing a video** sets that chapter's `videoURL` and changes nothing else:
+  not its `id`, `order`, `title`, `summary`, nor any card or note. An app can then
+  treat a `videoURL` change as "video now available", never as new content.
+- A chapter `id` is what a link to a chapter uses (for example
+  `.../deck/ai_literacy_course?chapter=<chapterId>`), so it stays URL-safe and is never renamed.
+- `videoId` may be a bare number (`"207"`) while the video is planned; it becomes the
+  project folder name (`207-<name>-EN`) when the video is rendered.
 
 Editorial contract for a chapter (from the order of 15 Dec 2026, https://github.com/RVciTo/rappelia-api/issues/11):
 the video is the source of truth. Its facts, numbers and examples appear in the
