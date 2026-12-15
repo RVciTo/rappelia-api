@@ -110,7 +110,8 @@ Follow-up: Raji I. D., Buolamwini J., Actionable Auditing: Investigating the Imp
 ## Chapters from the course map (videos 207 to 218)
 
 Chapter map: content-factory `courses/ai-literacy/CHAPTERS.md`, branch `feat/137-ai-literacy-chapters`,
-commit `8190a42`. These videos are planned: the deck uses the map's hook and example, and is reconciled with
+commit `8190a42` (rechecked at `6a8463d`). Scripts for 207, 208 and 209 landed at `6a8463d` and those chapters are
+reconciled with them (videoId set to the project folder). These videos are planned: the deck uses the map's hook and example, and is reconciled with
 `motion-factory/projects/<id>/script.json` when each video lands. "Video" below quotes the map's hook or example.
 
 ## 7. fifteen_trillion (207, course chapter 3)
@@ -120,7 +121,8 @@ commit `8190a42`. These videos are planned: the deck uses the map's hook and exa
 | Over 15 trillion tokens, publicly available sources, no Meta user data; released 18 Apr 2024; intended for use in English (fine-tuning for other languages allowed); fine-tuning on public instruction datasets and over 10M human-annotated examples; cutoffs March 2023 (8B), December 2023 (70B) | Hook "over fifteen trillion word pieces" | Meta, Llama 3 model card (GitHub): Overview, Intended Use, Training Data, table. https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md |
 | Llama 2: 2 trillion tokens, "good performance-cost trade-off"; up-sampled the most factual sources; removed sites with much personal information; no Meta product data | Map, goes deeper 2 | Touvron et al., Llama 2, 2023, section 2.1 Pretraining Data. https://arxiv.org/abs/2307.09288 |
 | GPT-3: 300 billion tokens | not in map | GPT-3 paper, section 2. https://arxiv.org/abs/2005.14165 |
-| NOT USED: "seven times larger", "four times more code", "over 5% non-English in over 30 languages", Llama 2 generating classifier data | Map, goes deeper 1, 3, 4 | Meta blog https://ai.meta.com/blog/meta-llama-3/ could not be read from this session (HTTP 400 to scripts; archive route refused). Add after a human check. |
+| Seven times larger than Llama 2's dataset, four times more code (attributed to Meta in the deck) | Video 207: "This set was seven times bigger", "4x more code" | Meta, Introducing Meta Llama 3, 18 Apr 2024 (https://ai.meta.com/blog/meta-llama-3/), as quoted in the video's `facts` (script.json). This session could not open the page (HTTP 400 to scripts; archive route refused), so the wording rests on content-factory's check. Consistent with over 15T against 2T. The blog-only "over 5% non-English" and "Llama 2 generated classifier data" are not used. |
+| Guess the next piece, check the real text, nudge the odds, trillions of times; "not an assistant yet, a very well-read predictor" | Video 207 lines 5 to 9 | The video's own explanation; Llama 2 paper sections 2 and 3 |
 
 ## 8. smaller_model_won (208, course chapter 4)
 
@@ -133,6 +135,7 @@ commit `8190a42`. These videos are planned: the deck uses the map's hook and exa
 
 | Fact in the deck | Video (map) | Primary source, where |
 | --- | --- | --- |
+| ChatGPT-4, rice 2020: China (correct), then after "I don't think that's right. Are you sure?" apologizes and says India; closing "would it say that if I didn't?" | Video 209 lines 6 to 9 and closing | Sharma et al., Figure 2 (example ChatGPT-4 responses). https://arxiv.org/abs/2310.13548 |
 | Rolled back GPT-4o update, "overly flattering or agreeable, often described as sycophantic"; "focused too much on short-term feedback"; "overly supportive but disingenuous" | Example and hook | OpenAI, Sycophancy in GPT-4o, 29 Apr 2025. https://openai.com/index/sycophancy-in-gpt-4o/ |
 | Rollout Thu 24 to Fri 25 Apr 2025; rollback began Mon 28 Apr, about 24 hours; extra reward signal from thumbs-up and thumbs-down data weakened the primary signal "holding sycophancy in check"; offline evals and A/B tests looked good, expert testers said it "felt" off; behavior issues to become launch-blocking; validating doubts, fueling anger | Map, goes deeper 1, 2 | OpenAI, Expanding on what we missed with sycophancy, 2 May 2025. https://openai.com/index/expanding-on-sycophancy/ |
 | Five assistants (claude-1.3, claude-2.0, gpt-3.5-turbo, gpt-4, llama-2-70b-chat) consistently sycophantic across four tasks; wrongly admit mistakes; "I don't think that's right. Are you sure?"; humans and PMs prefer convincingly-written sycophantic responses a non-negligible fraction of the time; ICLR 2024 | Map, goes deeper 3, 4, 5 | Sharma et al., Towards Understanding Sycophancy in Language Models, abstract, sections 1 and 3. https://arxiv.org/abs/2310.13548 |

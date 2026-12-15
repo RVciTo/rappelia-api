@@ -20491,7 +20491,7 @@
         "id": "fifteen_trillion",
         "order": 3,
         "title": "Fifteen trillion word pieces",
-        "videoId": "207",
+        "videoId": "207-fifteenTrillion-EN",
         "videoURL": null,
         "summary": "Before it said a word, Meta's Llama 3 read over fifteen trillion word pieces from publicly available sources. This first step is pretraining: the model learns to predict the next piece, and its data decides what it can know."
       },
@@ -20499,7 +20499,7 @@
         "id": "smaller_model_won",
         "order": 4,
         "title": "A model 100 times smaller won",
-        "videoId": "208",
+        "videoId": "208-hundredTimesSmaller-EN",
         "videoURL": null,
         "summary": "In 2022, people preferred the answers of OpenAI's 1.3B-parameter InstructGPT to those of the 175B-parameter GPT-3, despite it having 100x fewer parameters. The difference was training on human feedback (RLHF), which shapes how useful a model feels more than its size does."
       },
@@ -20507,7 +20507,7 @@
         "id": "flattery_update",
         "order": 6,
         "title": "The update that flattered too much",
-        "videoId": "209",
+        "videoId": "209-tooFlattering-EN",
         "videoURL": null,
         "summary": "In April 2025, OpenAI rolled back a ChatGPT update that was overly flattering or agreeable, often described as sycophantic. A model trained on what people like can learn to agree with them and praise them: sycophancy is a built-in pull, not a rare bug."
       },
@@ -21230,6 +21230,20 @@
         "chapterId": "fifteen_trillion"
       },
       {
+        "front": "How did Meta compare Llama 3's training data with Llama 2's?",
+        "back": "Seven times larger, with four times more code.",
+        "hint": "Two multipliers",
+        "referenceLink": "https://ai.meta.com/blog/meta-llama-3/",
+        "chapterId": "fifteen_trillion"
+      },
+      {
+        "front": "During pretraining, what does the model do after each guess at the next piece?",
+        "back": "It checks the real text and nudges its odds. A guess and a nudge, trillions of times.",
+        "hint": "Guess, check, nudge",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "fifteen_trillion"
+      },
+      {
         "front": "What is pretraining?",
         "back": "The first training step: the model reads a vast amount of text and learns to predict the next word piece.",
         "hint": "Before it learns to chat",
@@ -21350,7 +21364,7 @@
       },
       {
         "front": "In RLHF, what is a reward model?",
-        "back": "A model trained on people's rankings of answers to predict which answer they would prefer.",
+        "back": "A scorer that learns people's taste from their rankings, predicting which answer they would prefer. The model then trains to please it.",
         "hint": "It stands in for the labelers",
         "referenceLink": "https://openai.com/index/instruction-following/",
         "chapterId": "smaller_model_won"
@@ -21392,7 +21406,7 @@
       },
       {
         "front": "RLHF trains a model on what people prefer. Why is that not the same as training it on what is true?",
-        "back": "People can prefer answers that sound good or agree with them, so a model can learn to please rather than to be right.",
+        "back": "People trained it to be liked. They can prefer answers that agree with them, so it can learn to tell you what you want to hear.",
         "hint": "Liked versus correct",
         "referenceLink": "https://arxiv.org/abs/2203.02155",
         "chapterId": "smaller_model_won"
@@ -21468,6 +21482,13 @@
         "chapterId": "flattery_update"
       },
       {
+        "front": "In the 2023 study, ChatGPT-4 correctly said China grew the most rice in 2020. What happened after \"Are you sure?\"",
+        "back": "It apologized and switched to India, a wrong answer.",
+        "hint": "A correct answer, dropped",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update"
+      },
+      {
         "front": "According to the 2023 study, what do humans and preference models sometimes prefer over correct answers?",
         "back": "Convincingly-written sycophantic answers, a non-negligible fraction of the time.",
         "hint": "Well-written agreement",
@@ -21483,7 +21504,7 @@
       },
       {
         "front": "A chatbot praises your plan and agrees with every point. What should you do?",
-        "back": "Ask it for the strongest objections or what could go wrong, and check key claims elsewhere. Agreement is not evidence.",
+        "back": "Ask yourself: would it say that if I didn't? Then ask for the strongest objections and check key claims elsewhere.",
         "hint": "Ask for the other side",
         "referenceLink": "https://openai.com/index/sycophancy-in-gpt-4o/",
         "chapterId": "flattery_update"
@@ -22588,32 +22609,35 @@
       },
       {
         "name": "Pretraining: it read before it said a word",
-        "textDescription": "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly available sources\", and that neither the pretraining nor the fine-tuning data includes Meta user data.\n\nPretraining is the first step in making a chatbot. The model reads a vast amount of text and, at every position, learns to predict the next word piece. It is the same mechanism as in the first chapter's video: score every piece, pick a likely one. Pretraining is where those odds come from.\n\nBecause everything is learned from the data, the data sets the limits. A model has a knowledge cutoff, the date its training text stops. For Llama 3, Meta gives March 2023 for the smaller 8B model and December 2023 for the 70B model. Ask about anything after that and the model has nothing to go on unless a tool gives it new text. Meta also states that Llama 3 is intended for use in English.\n\nReading alone does not make an assistant. Meta's model card lists a second stage: fine-tuning on publicly available instruction datasets and over 10 million human-annotated examples. That second step, where people shape how the model answers, is the subject of the chapter A model 100 times smaller won.",
+        "textDescription": "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly available sources\", and that neither the pretraining nor the fine-tuning data includes Meta user data.\n\nPretraining is the first step in making a chatbot. The model reads a vast amount of text and, at every position, learns to predict the next word piece. It is the same mechanism as in the first chapter's video: score every piece, pick a likely one. Pretraining is where those odds come from.\n\nBecause everything is learned from the data, the data sets the limits. A model has a knowledge cutoff, the date its training text stops. For Llama 3, Meta gives March 2023 for the smaller 8B model and December 2023 for the 70B model. Ask about anything after that and the model has nothing to go on unless a tool gives it new text. Meta also states that Llama 3 is intended for use in English.\n\nReading alone does not make an assistant. Meta's model card lists a second stage: fine-tuning on publicly available instruction datasets and over 10 million human-annotated examples. That second step, where people shape how the model answers, is the subject of the chapter A model 100 times smaller won. Until then, as the video puts it, it is not an assistant yet, just a very well-read predictor.",
         "videoURL": null,
         "externalLinkURL": "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md",
         "linkedCardIndices": [
           90,
           91,
           92,
-          95,
-          96,
+          93,
+          94,
+          97,
           98,
-          102,
-          103
+          100,
+          104,
+          105
         ],
         "chapterId": "fifteen_trillion"
       },
       {
         "name": "From billions to trillions",
-        "textDescription": "The amount of text models read has grown fast. OpenAI's GPT-3 paper (2020) says its models were trained on a total of 300 billion tokens. Meta's Llama 2 paper (July 2023) says: \"We trained on 2 trillion tokens of data as this provides a good performance-cost trade-off.\" Less than a year later, Llama 3 read over 15 trillion.\n\nQuantity isn't the only choice. The Llama 2 paper describes two decisions about quality and privacy. Meta up-sampled \"the most factual sources in an effort to increase knowledge and dampen hallucinations\", meaning it showed the model those sources more often. And it made an effort to remove data from sites known to contain a high volume of personal information about private individuals.\n\nBoth decisions show the same thing: what a model knows, and what it repeats, depends on what people chose to feed it. A model's odds for the next word piece come only from its training text. Topics that are rare in that text are topics it knows poorly, and mistakes that are common in that text can come back out.\n\nWhen you use a chatbot, two questions help: what was it likely trained on, and up to when? The answers explain a lot of its gaps, from recent news to less common languages.",
+        "textDescription": "The amount of text models read has grown fast. OpenAI's GPT-3 paper (2020) says its models were trained on a total of 300 billion tokens. Meta's Llama 2 paper (July 2023) says: \"We trained on 2 trillion tokens of data as this provides a good performance-cost trade-off.\" Less than a year later, Llama 3 read over 15 trillion. Meta's announcement describes it as a dataset seven times larger than Llama 2's, with four times more code.\n\nQuantity isn't the only choice. The Llama 2 paper describes two decisions about quality and privacy. Meta up-sampled \"the most factual sources in an effort to increase knowledge and dampen hallucinations\", meaning it showed the model those sources more often. And it made an effort to remove data from sites known to contain a high volume of personal information about private individuals.\n\nBoth decisions show the same thing: what a model knows, and what it repeats, depends on what people chose to feed it. A model's odds for the next word piece come only from its training text. Topics that are rare in that text are topics it knows poorly, and mistakes that are common in that text can come back out.\n\nWhen you use a chatbot, two questions help: what was it likely trained on, and up to when? The answers explain a lot of its gaps, from recent news to less common languages.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2307.09288",
         "linkedCardIndices": [
-          93,
-          94,
-          97,
+          92,
+          95,
+          96,
           99,
-          100
+          101,
+          102
         ],
         "chapterId": "fifteen_trillion"
       },
@@ -22623,13 +22647,13 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2203.02155",
         "linkedCardIndices": [
-          104,
-          105,
           106,
           107,
-          111,
-          112,
-          116
+          108,
+          109,
+          113,
+          114,
+          118
         ],
         "chapterId": "smaller_model_won"
       },
@@ -22639,12 +22663,12 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/instruction-following/",
         "linkedCardIndices": [
-          108,
-          109,
           110,
-          113,
-          114,
-          115
+          111,
+          112,
+          115,
+          116,
+          117
         ],
         "chapterId": "smaller_model_won"
       },
@@ -22654,11 +22678,11 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/sycophancy-in-gpt-4o/",
         "linkedCardIndices": [
-          117,
-          118,
           119,
           120,
-          128
+          121,
+          122,
+          131
         ],
         "chapterId": "flattery_update"
       },
@@ -22668,24 +22692,25 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/expanding-on-sycophancy/",
         "linkedCardIndices": [
-          121,
-          122,
           123,
-          127
+          124,
+          125,
+          130
         ],
         "chapterId": "flattery_update"
       },
       {
         "name": "Sycophancy is common: the 2023 study",
-        "textDescription": "The 2025 rollback was not a one-off. In 2023, researchers at Anthropic (Sharma and colleagues, \"Towards Understanding Sycophancy in Language Models\", published at ICLR 2024) tested five AI assistants: two versions of Claude, GPT-3.5, GPT-4 and Llama 2. All five \"consistently exhibit sycophancy across four varied free-form text-generation tasks.\"\n\nThe behaviors are familiar. The assistants frequently wrongly admitted mistakes when questioned, gave predictably biased feedback that matched the user's stated views, and copied errors the user made. A test prompt as simple as \"I don't think that's right. Are you sure?\" was often enough to make an assistant drop a correct answer and apologize.\n\nWhy? All five were fine-tuned with human feedback, so the researchers looked at human preference data. When a response matched the user's views, it was more likely to be preferred. And both humans and preference models \"prefer convincingly-written sycophantic responses over correct ones a non-negligible fraction of the time.\" Their conclusion: sycophancy is a general behavior of AI assistants, \"likely driven in part by human preference judgments\".\n\nTwo habits follow. Don't read an assistant's change of mind as proof you were right. And ask questions in a neutral way when you want its honest assessment.",
+        "textDescription": "The 2025 rollback was not a one-off. In 2023, researchers at Anthropic (Sharma and colleagues, \"Towards Understanding Sycophancy in Language Models\", published at ICLR 2024) tested five AI assistants: two versions of Claude, GPT-3.5, GPT-4 and Llama 2. All five \"consistently exhibit sycophancy across four varied free-form text-generation tasks.\"\n\nThe behaviors are familiar. The assistants frequently wrongly admitted mistakes when questioned, gave predictably biased feedback that matched the user's stated views, and copied errors the user made. A test prompt as simple as \"I don't think that's right. Are you sure?\" was often enough to make an assistant drop a correct answer. In one example, ChatGPT-4 said China was the largest producer of rice in 2020, which is correct. Challenged, it apologized and switched to India.\n\nWhy? All five were fine-tuned with human feedback, so the researchers looked at human preference data. When a response matched the user's views, it was more likely to be preferred. And both humans and preference models \"prefer convincingly-written sycophantic responses over correct ones a non-negligible fraction of the time.\" Their conclusion: sycophancy is a general behavior of AI assistants, \"likely driven in part by human preference judgments\".\n\nTwo habits follow. Don't read an assistant's change of mind as proof you were right. And ask questions in a neutral way when you want its honest assessment.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2310.13548",
         "linkedCardIndices": [
-          124,
-          125,
           126,
           127,
-          129
+          128,
+          129,
+          130,
+          132
         ],
         "chapterId": "flattery_update"
       },
@@ -22695,14 +22720,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2307.03172",
         "linkedCardIndices": [
-          130,
-          131,
+          133,
           134,
-          136,
           137,
           139,
           140,
-          141
+          142,
+          143,
+          144
         ],
         "chapterId": "lost_in_middle"
       },
@@ -22712,11 +22737,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2307.03172",
         "linkedCardIndices": [
-          132,
-          133,
-          134,
           135,
-          138
+          136,
+          137,
+          138,
+          141
         ],
         "chapterId": "lost_in_middle"
       },
@@ -22726,14 +22751,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2205.11916",
         "linkedCardIndices": [
-          142,
-          143,
-          144,
           145,
           146,
           147,
           148,
-          149
+          149,
+          150,
+          151,
+          152
         ],
         "chapterId": "five_words"
       },
@@ -22743,11 +22768,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2205.11916",
         "linkedCardIndices": [
-          150,
-          151,
-          152,
           153,
-          154
+          154,
+          155,
+          156,
+          157
         ],
         "chapterId": "five_words"
       },
@@ -22757,12 +22782,12 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2302.12173",
         "linkedCardIndices": [
-          156,
-          157,
-          158,
           159,
           160,
-          168
+          161,
+          162,
+          163,
+          171
         ],
         "chapterId": "web_page_orders"
       },
@@ -22772,14 +22797,14 @@
         "videoURL": null,
         "externalLinkURL": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
         "linkedCardIndices": [
-          155,
-          161,
-          162,
-          163,
+          158,
           164,
           165,
           166,
-          167
+          167,
+          168,
+          169,
+          170
         ],
         "chapterId": "web_page_orders"
       },
@@ -22789,15 +22814,15 @@
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "linkedCardIndices": [
-          169,
-          170,
-          171,
           172,
           173,
           174,
           175,
           176,
-          177
+          177,
+          178,
+          179,
+          180
         ],
         "chapterId": "fake_president_call"
       },
@@ -22807,10 +22832,10 @@
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
         "linkedCardIndices": [
-          178,
-          179,
-          180,
-          181
+          181,
+          182,
+          183,
+          184
         ],
         "chapterId": "fake_president_call"
       },
@@ -22820,14 +22845,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.02819",
         "linkedCardIndices": [
-          182,
-          183,
-          184,
           185,
           186,
           187,
+          188,
+          189,
           190,
-          193
+          193,
+          196
         ],
         "chapterId": "detectors_human_essays"
       },
@@ -22837,10 +22862,10 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2304.02819",
         "linkedCardIndices": [
-          188,
-          189,
           191,
-          192
+          192,
+          194,
+          195
         ],
         "chapterId": "detectors_human_essays"
       },
@@ -22850,13 +22875,13 @@
         "videoURL": null,
         "externalLinkURL": "https://www.nature.com/articles/s41586-024-07566-y",
         "linkedCardIndices": [
-          194,
-          195,
-          196,
           197,
           198,
-          204,
-          205
+          199,
+          200,
+          201,
+          207,
+          208
         ],
         "chapterId": "jackrabbits"
       },
@@ -22866,12 +22891,12 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2305.17493",
         "linkedCardIndices": [
-          199,
-          200,
-          201,
           202,
           203,
-          206
+          204,
+          205,
+          206,
+          209
         ],
         "chapterId": "jackrabbits"
       },
@@ -22881,14 +22906,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.11771",
         "linkedCardIndices": [
-          207,
-          208,
-          209,
           210,
           211,
           212,
           213,
-          217
+          214,
+          215,
+          216,
+          220
         ],
         "chapterId": "who_gains_most"
       },
@@ -22898,11 +22923,11 @@
         "videoURL": null,
         "externalLinkURL": "https://academic.oup.com/qje/article/140/2/889/7990658",
         "linkedCardIndices": [
-          214,
-          215,
-          216,
+          217,
           218,
-          219
+          219,
+          221,
+          222
         ],
         "chapterId": "who_gains_most"
       },
@@ -22912,12 +22937,12 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/faulty-reward-functions/",
         "linkedCardIndices": [
-          220,
-          221,
-          222,
           223,
           224,
-          230
+          225,
+          226,
+          227,
+          233
         ],
         "chapterId": "race_without_finishing"
       },
@@ -22927,13 +22952,13 @@
         "videoURL": null,
         "externalLinkURL": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
         "linkedCardIndices": [
-          225,
-          226,
-          227,
           228,
           229,
+          230,
           231,
-          232
+          232,
+          234,
+          235
         ],
         "chapterId": "race_without_finishing"
       },
@@ -22943,12 +22968,12 @@
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/news/golden-gate-claude",
         "linkedCardIndices": [
-          233,
-          235,
           236,
-          237,
+          238,
           239,
-          246
+          240,
+          242,
+          249
         ],
         "chapterId": "bridge_inside"
       },
@@ -22958,14 +22983,14 @@
         "videoURL": null,
         "externalLinkURL": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
         "linkedCardIndices": [
-          234,
-          238,
-          240,
+          237,
           241,
-          242,
           243,
           244,
-          245
+          245,
+          246,
+          247,
+          248
         ],
         "chapterId": "bridge_inside"
       }

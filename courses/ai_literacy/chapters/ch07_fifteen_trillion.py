@@ -1,6 +1,7 @@
 L3 = "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md"
 L2 = "https://arxiv.org/abs/2307.09288"
 GPT3 = "https://arxiv.org/abs/2005.14165"
+L3BLOG = "https://ai.meta.com/blog/meta-llama-3/"
 IGPTBLOG = "https://openai.com/index/instruction-following/"
 
 CHAPTER = {
@@ -8,7 +9,7 @@ CHAPTER = {
         "id": "fifteen_trillion",
         "order": 3,
         "title": "Fifteen trillion word pieces",
-        "videoId": "207",
+        "videoId": "207-fifteenTrillion-EN",
         "videoURL": None,
         "summary": "Before it said a word, Meta's Llama 3 read over fifteen trillion word pieces from publicly available sources. This first step is pretraining: the model learns to predict the next piece, and its data decides what it can know.",
     },
@@ -19,6 +20,12 @@ CHAPTER = {
         ("Where did Llama 3's pretraining data come from, according to Meta?",
          "Publicly available sources. Meta says it included no Meta user data.",
          "Not Meta's own users", L3),
+        ("How did Meta compare Llama 3's training data with Llama 2's?",
+         "Seven times larger, with four times more code.",
+         "Two multipliers", L3BLOG),
+        ("During pretraining, what does the model do after each guess at the next piece?",
+         "It checks the real text and nudges its odds. A guess and a nudge, trillions of times.",
+         "Guess, check, nudge", GPT3),
         ("What is pretraining?",
          "The first training step: the model reads a vast amount of text and learns to predict the next word piece.",
          "Before it learns to chat", GPT3),
@@ -60,7 +67,7 @@ CHAPTER = {
         {
             "name": "Pretraining: it read before it said a word",
             "link": L3,
-            "cards": [0, 1, 2, 5, 6, 8, 12, 13],
+            "cards": [0, 1, 2, 3, 4, 7, 8, 10, 14, 15],
             "text": (
                 "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 "
                 "April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly "
@@ -74,17 +81,19 @@ CHAPTER = {
                 "Meta also states that Llama 3 is intended for use in English.\n\n"
                 "Reading alone does not make an assistant. Meta's model card lists a second stage: fine-tuning on publicly "
                 "available instruction datasets and over 10 million human-annotated examples. That second step, where people "
-                "shape how the model answers, is the subject of the chapter A model 100 times smaller won."
+                "shape how the model answers, is the subject of the chapter A model 100 times smaller won. Until then, as the video "
+                "puts it, it is not an assistant yet, just a very well-read predictor."
             ),
         },
         {
             "name": "From billions to trillions",
             "link": L2,
-            "cards": [3, 4, 7, 9, 10],
+            "cards": [2, 5, 6, 9, 11, 12],
             "text": (
                 "The amount of text models read has grown fast. OpenAI's GPT-3 paper (2020) says its models were trained on a "
                 "total of 300 billion tokens. Meta's Llama 2 paper (July 2023) says: \"We trained on 2 trillion tokens of data as "
-                "this provides a good performance-cost trade-off.\" Less than a year later, Llama 3 read over 15 trillion.\n\n"
+                "this provides a good performance-cost trade-off.\" Less than a year later, Llama 3 read over 15 trillion. Meta's announcement describes it as a dataset seven "
+                "times larger than Llama 2's, with four times more code.\n\n"
                 "Quantity isn't the only choice. The Llama 2 paper describes two decisions about quality and privacy. Meta "
                 "up-sampled \"the most factual sources in an effort to increase knowledge and dampen hallucinations\", meaning it "
                 "showed the model those sources more often. And it made an effort to remove data from sites known to contain a "

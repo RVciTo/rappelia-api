@@ -14,10 +14,10 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | --: | --- | --- | --- | --- |
 | 1 | ch01 | `next_word` | 201-nextWord-EN | written, video rendered |
 | 2 | ch03 | `strawberry` | 203-strawberry-EN | written, video rendered |
-| 3 | ch07 | `fifteen_trillion` | 207 | written, video pending |
-| 4 | ch08 | `smaller_model_won` | 208 | written, video pending |
+| 3 | ch07 | `fifteen_trillion` | 207-fifteenTrillion-EN | written, reconciled with script.json |
+| 4 | ch08 | `smaller_model_won` | 208-hundredTimesSmaller-EN | written, reconciled with script.json |
 | 5 | ch02 | `six_cases` | 202-sixCases-EN | written, video rendered |
-| 6 | ch09 | `flattery_update` | 209 | written, video pending |
+| 6 | ch09 | `flattery_update` | 209-tooFlattering-EN | written, reconciled with script.json |
 | 7 | ch10 | `lost_in_middle` | 210 | written, video pending |
 | 8 | ch04 | `stop_sign` | 204-stopSign-EN | written, video rendered |
 | 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
@@ -56,6 +56,8 @@ wording and numbers with it, and set `videoId` to the project folder name (for e
 - The deck is in no collection yet (Explore lists it by category). Adding it to a collection is a
   separate public-words change.
 - Chapter `videoURL` stays `null` until each Short is published.
-- Chapter 3 (207) does not use the Llama 3 blog facts in the map (seven times larger, four times more code,
-  over 5% non-English, Llama 2 helping filter data): the blog could not be read from this session. The chapter
-  uses Meta's model card instead. A human check of https://ai.meta.com/blog/meta-llama-3/ can add them.
+- Chapter 3 (207): "seven times larger" and "four times more code" come from Meta's Llama 3 blog, which this
+  session could not open (scripts get HTTP 400). They are in the rendered video, so the deck keeps them,
+  attributed to Meta; a reviewer can confirm them at https://ai.meta.com/blog/meta-llama-3/ in a browser.
+- Three links refuse scripted checks but open in a browser: the OUP page of the QJE paper (403), the CourtListener
+  docket (403 at the end of the run, 200 earlier) and the Meta blog (400).
