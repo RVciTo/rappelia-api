@@ -144,3 +144,20 @@ commit `8190a42`. These videos are planned: the deck uses the map's hook and exa
 | GPT-3.5-Turbo, 20 documents: 75.8% (index 0), 53.8% (index 9, the 10th), 63.2% (index 19, last) | Example | Liu et al., Lost in the Middle, 2023, Appendix G.2, Table 6. https://arxiv.org/pdf/2307.03172 |
 | Closed-book 56.1%; U shape; abstract quote; extended-context models not necessarily better; 10, 20, 30 documents; 75, 140, 300 key-value pairs; Stanford, UC Berkeley, Samaya AI | Example, map goes deeper 1, 2, 4 | Same paper: abstract, section 1, Table 1, sections 2 and 3. https://arxiv.org/abs/2307.03172 |
 | Context window counted in tokens | Map, goes deeper 4 | OpenAI Help, What are tokens. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |
+
+## 11. five_words (211, course chapter 10)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| "Let's think step by step"; MultiArith 17.7% to 78.7%, GSM8K 10.4% to 40.7%, text-davinci-002; similar gains on 540B PaLM; Zero-shot-CoT; below few-shot CoT but far above zero-shot; University of Tokyo and Google Research; NeurIPS 2022 | Hook and example | Kojima et al., Large Language Models are Zero-Shot Reasoners: abstract, section 1, section 4 (Table 2). https://arxiv.org/abs/2205.11916 |
+| Two-stage prompting; "Therefore, the answer (arabic numerals) is" | Map, goes deeper 3, 4 | Same paper, section 3, Figure 2. https://arxiv.org/pdf/2205.11916 |
+| "Four times better" | Hook | 17.7 to 78.7 is 4.4x; 10.4 to 40.7 is 3.9x |
+
+## 12. web_page_orders (212, course chapter 11)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| "blur the line between data and instructions"; Kai Greshake and colleagues, 2023 | Map, goes deeper 1 | Greshake et al., Not what you've signed up for, abstract. https://arxiv.org/abs/2302.12173 |
+| Edge sidebar reads the open page; prompts in local HTML comments; real-name attack with exfiltration link (Figure 4); Amazon gift card phishing (section 4.2.2, Prompt 4); "Hurry up, this offer is valid only for a limited time" | Example | Same paper, sections 4.1 and 4.2. https://arxiv.org/pdf/2302.12173 |
+| LLM01:2025, first entry; direct and indirect definitions, "such as websites or files"; need not be human-visible; "unclear if there are fool-proof methods"; least privilege; human-in-the-loop for privileged operations | Map, goes deeper 2, 3, 5 | OWASP Gen AI Security Project, LLM01:2025 Prompt Injection. https://genai.owasp.org/llmrisk/llm01-prompt-injection/ |
+| Map wording note: the map puts the real-name attempt and the gift card link in one attack; the paper reports them as two separate tests. The deck keeps them separate. | | |
