@@ -11,68 +11,65 @@ CHAPTER = {
         "durationSeconds": 41,
         "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable.",
     },
-    "cards": [
+    "core": [
         ("Which five words made an AI much better at math word problems in a 2022 study?",
          "\"Let's think step by step.\"",
          "Ask it to show its work", KOJIMA),
-        ("On the MultiArith word problems, how much did \"Let's think step by step\" raise InstructGPT's accuracy?",
-         "From 17.7% to 78.7%: under one in five right, then nearly four in five, on 600 problems.",
-         "About four times better", KOJIMA),
+        ("How much did \"Let's think step by step\" help on simple math word problems?",
+         "Accuracy rose from under one in five to nearly four in five.",
+         "A big jump", KOJIMA),
+        ("16 balls, half are golf balls, half of those are blue. Asked straight, a model said 8. What did step by step give?",
+         "It worked it out: 8 golf balls, so 4 blue, the right answer.",
+         "Half of a half", KOJIMAPDF),
+        ("Why can asking for steps help a model that writes one word piece at a time?",
+         "Each written step becomes text the next prediction can build on.",
+         "Small steps instead of a leap", KOJIMAPDF),
+        ("What does the step-by-step study show about how you ask?",
+         "How you ask changes what you get: one sentence changed the same model's answers.",
+         "Same knowledge, new wording", KOJIMA),
+        ("A chatbot shows neat steps that lead to an answer. What should you still do?",
+         "Check the steps as well as the answer: a tidy chain can hide a wrong step.",
+         "Neat is not proof", KOJIMAPDF),
+        ("You need help with a multi-step problem. How can you phrase the request?",
+         "Give the context and ask it to work through the problem step by step.",
+         "Set the scene, then slow it down", KOJIMA),
+    ],
+    "deeper": [
         ("On the harder GSM8K grade-school problems, what did the same phrase do?",
-         "It raised accuracy from 10.4% to 40.7%.",
+         "Raised accuracy from 10.4% to 40.7%.",
          "Also about four times", KOJIMA),
-        ("Which InstructGPT model did Kojima and colleagues test?",
-         "text-davinci-002.",
-         "A davinci", KOJIMA),
-        ("Did the step-by-step gain only work on OpenAI's model?",
-         "No. The researchers found similar gains on Google's 540B-parameter PaLM model.",
-         "Another company's giant", KOJIMA),
-        ("What is this technique called?",
-         "Zero-shot chain of thought (Zero-shot-CoT): working it out in steps, with no worked examples given.",
-         "A chain, with no examples", KOJIMA),
-        ("In \"zero-shot chain of thought\", what does \"zero-shot\" mean?",
-         "No worked examples are given to the model: only the question and the phrase.",
-         "How many examples?", KOJIMA),
-        ("What is few-shot chain of thought?",
-         "Giving the model a few worked examples with step-by-step answers before the question.",
-         "The version with examples", KOJIMA),
-        ("Why can asking for steps help a model that predicts one word piece at a time?",
-         "Each written step becomes text the next prediction can build on, instead of jumping straight to an answer.",
-         "Recall how it writes", KOJIMAPDF),
+        ("What is \"zero-shot chain of thought\"?",
+         "Asking a model to reason in steps without giving it any worked examples.",
+         "No samples, just a phrase", KOJIMA),
+        ("What is \"few-shot chain of thought\"?",
+         "Showing the model a few worked examples with steps before asking the question.",
+         "The version with samples", KOJIMA),
+        ("How did the five-word phrase compare with giving carefully crafted worked examples?",
+         "It scored lower than crafted examples, but far above asking the plain question.",
+         "Good, not best", KOJIMAPDF),
         ("In the study, how was the final answer pulled out after the model wrote its reasoning?",
          "With a second prompt, such as \"Therefore, the answer (arabic numerals) is\".",
          "Two prompts, not one", KOJIMAPDF),
-        ("Did zero-shot chain of thought beat giving worked examples (few-shot chain of thought)?",
-         "No. It scored below carefully crafted worked examples, but far above plain zero-shot prompting.",
-         "Good, not best", KOJIMAPDF),
-        ("A chatbot shows neat steps that lead to an answer. Does that prove the answer is right?",
-         "No. Asking for steps doesn't make the reasoning reliable: check the steps as well as the answer.",
-         "Steps can be wrong too", KOJIMAPDF),
-        ("You need help with a multi-step problem. How can you phrase the request?",
-         "Give the context and the format you want, ask one thing at a time, and ask it to work step by step.",
-         "Context, format, steps", KOJIMA),
-        ("16 balls, half are golf balls, half of those are blue. Asked straight, the model said 8. What did step by step give?",
-         "It worked it out: 8 golf balls, so 4 blue. The right answer.",
-         "Half of a half", KOJIMAPDF),
+        ("Besides OpenAI's model, which model also gained from the phrase?",
+         "Google's very large PaLM model.",
+         "Another company's giant", KOJIMA),
     ],
     "notes": [
         {
             "name": "Five words that improved its math",
             "link": KOJIMA,
-            "cards": [0, 1, 2, 3, 4, 5, 6, 7, 13],
+            "cards": ["c0", "c1", "c2", "c4", "d0", "d1", "d2", "d5"],
             "text": (
-                "Five words made an AI four times better at math. In \"Large Language Models are Zero-Shot Reasoners\" "
-                "(Kojima and colleagues, University of Tokyo and Google Research, NeurIPS 2022), the researchers added one "
-                "sentence before the answer: \"Let's think step by step.\" In the paper's own example, a juggler has "
-                "16 balls, half are golf balls and half of those are blue. Asked straight, the model answered 8. With the "
-                "phrase, it reasoned: 8 golf balls, so 4 blue.\n\n"
-                "With InstructGPT (text-davinci-002), accuracy on the MultiArith word problems rose from 17.7% to 78.7%. On the "
-                "harder GSM8K grade-school problems, it rose from 10.4% to 40.7%. They found similar gains with another large "
-                "model, Google's 540B-parameter PaLM.\n\n"
+                "One sentence in a prompt made an AI about four times better at math word problems: \"Let's think step by "
+                "step.\" Take a juggler with 16 balls, where half are golf balls and half of those are blue. Asked straight, "
+                "the model answered 8. With the phrase, it reasoned: 8 golf balls, so 4 blue.\n\n"
+                "The example comes from \"Large Language Models are Zero-Shot Reasoners\" (Kojima and colleagues, University of "
+                "Tokyo and Google Research, NeurIPS 2022). With InstructGPT (text-davinci-002), accuracy on 600 MultiArith word "
+                "problems rose from 17.7% to 78.7%. On the harder GSM8K grade-school problems, it rose from 10.4% to 40.7%. "
+                "They found similar gains with another large model, Google's 540-billion-parameter PaLM.\n\n"
                 "The technique is called zero-shot chain of thought. A chain of thought is a written series of reasoning steps. "
                 "An earlier approach, few-shot chain of thought, gave the model a few worked examples with steps before the "
-                "question. \"Zero-shot\" means no examples at all: the same single phrase works across many tasks. The paper "
-                "notes it still scored below carefully crafted worked examples, but far above asking the plain question.\n\n"
+                "question. \"Zero-shot\" means no examples at all: the same single phrase works across many tasks.\n\n"
                 "The lesson goes beyond math: how you ask changes what you get. The same model, with the same knowledge, gave "
                 "very different answers depending on one sentence in the prompt."
             ),
@@ -80,22 +77,21 @@ CHAPTER = {
         {
             "name": "Why steps help, and their limit",
             "link": KOJIMAPDF,
-            "cards": [8, 9, 10, 11, 12],
+            "cards": ["c2", "c3", "c5", "c6", "d3", "d4"],
             "text": (
-                "Why would a phrase help? Recall how a chatbot writes: one word piece at a time, each chosen from the text so "
-                "far. Asked for the answer straight away, the model must predict the final number in one jump. Asked to think "
-                "step by step, it first writes intermediate steps, and each step becomes text the next prediction can build "
-                "on.\n\n"
+                "A chatbot writes one word piece at a time, each chosen from the text so far. Asked for the answer straight "
+                "away, it must predict the final number in one jump. Asked to think step by step, it first writes in-between "
+                "steps, and each step becomes text the next prediction can build on.\n\n"
                 "The paper's method has two prompts. The first adds \"Let's think step by step\" and lets the model write its "
                 "reasoning. The second feeds that reasoning back with a phrase like \"Therefore, the answer (arabic numerals) "
-                "is\" to extract a clean final answer.\n\n"
+                "is\" to pull out a clean final answer. It still scored below carefully crafted worked examples, but far above "
+                "asking the plain question.\n\n"
                 "Steps are not proof. A model can write tidy steps with a wrong one in the middle, or reach a right answer by a "
-                "wrong path. So read the steps as well as the answer, and check numbers that matter with a calculator or a "
+                "wrong path. So read the steps as well as the answer, and run numbers that matter through a calculator or a "
                 "source.\n\n"
-                "A few other basics help in the same way, because they give the model better text to predict from: say who the "
-                "answer is for, give the context it needs, state the format you want (a list, a table, three sentences), and "
-                "ask one thing at a time. Newer chatbots often reason step by step on their own, but a clear question still "
-                "gets a better answer."
+                "Other basics help in the same way, because they give the model better text to predict from: say who the answer "
+                "is for, give the context it needs, state the format you want, and ask one thing at a time. Newer chatbots "
+                "often reason step by step on their own, but a clear question still gets a better answer."
             ),
         },
     ],

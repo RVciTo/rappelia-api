@@ -128,6 +128,7 @@ Top-level: `[Deck, Deck, ...]`. Each deck object:
 | `front` | `string` |    ✅    | Question/prompt. One idea per card. Avoid lists — split them up.   |
 | `back`  | `string` |    ✅    | Answer. Self-contained — readable without seeing the front.        |
 | `hint`  | `string` |    optional    | Short nudge (≤ ~60 chars). May be omitted (the app treats it as optional), but prefer to write one. |
+| `tier`  | `string` |    optional    | `"core"` or `"deeper"`. Used by chaptered decks (§3.3): `core` is the plain set a learner starts with, `deeper` the go-deeper set tied to the notes. Today's app ignores it. If one card of a deck has a `tier`, every card must. |
 | `referenceLink` | `string \| null` | optional | Full `https://` URL of the primary source for this card's fact. Ignored by the Explore import today; read by the app's file-import decoder (`CardExport`). |
 | `chapterId` | `string` | only in chaptered decks | The `id` of the card's chapter (§3.3). Must not appear in a deck without `chapters`. |
 
@@ -198,17 +199,22 @@ in a chaptered deck looks like this:
 
 ```json
 {
-  "front": "About how many word pieces can GPT-4o's tokenizer choose from?",
-  "back": "About 200,000. GPT-4o's tokenizer, o200k_base, has a vocabulary of about 200,000 tokens.",
-  "hint": "The tokenizer's name holds a clue",
+  "front": "About how many different word pieces can GPT-4o choose from?",
+  "back": "About 200,000.",
+  "hint": "More than in a big dictionary",
   "referenceLink": "https://github.com/openai/tiktoken",
-  "chapterId": "next_word"
+  "chapterId": "next_word",
+  "tier": "deeper"
 }
 ```
 
 Rules (checked by `scripts/validate.py`):
 
 - Each chapter has **10 to 20 cards** and **2 to 4 ideas**.
+- Cards carry a `tier` (optional field, but all or none in a deck). With tiers, each chapter has
+  **6 to 8 `core` cards** (the video's idea, its key example and what to do, in plain words) and
+  at least one `deeper` card (drawn from the notes: numbers, names, mechanisms). An app can show
+  the core set first and offer the rest as "go deeper"; today's app ignores the key.
 - A note's `linkedCardIndices` point only to cards of its own chapter.
 - Indices stay deck-wide (into the one `cards` array), as for any deck.
 - New chapters append their cards and ideas at the **end** of the arrays, so
@@ -222,6 +228,12 @@ Rules (checked by `scripts/validate.py`):
   `.../deck/ai_literacy_course?chapter=<chapterId>`), so it stays URL-safe and is never renamed.
 - `videoId` may be a bare number (`"207"`) while the video is planned; it becomes the
   project folder name (`207-<name>-EN`) when the video is rendered.
+
+Card and note hygiene (persona panel read of 15 Dec 2026, `courses/ai_literacy/reads/2026-12-15-deck-words/READ.md`,
+enforced by `courses/ai_literacy/build.py`): one fact per back, no list cards, no yes/no cards, no hint that
+gives the answer away, no card about the video's props or wording; plain words before jargon, and no jargon
+word as the answer to recall; a note opens with a plain paragraph, never refers to "the video" or to another
+chapter, and a chapter says "check it" at most once.
 
 Editorial contract for a chapter (from the order of 15 Dec 2026, https://github.com/RVciTo/rappelia-api/issues/11):
 the video is the source of truth. Its facts, numbers and examples appear in the
@@ -237,8 +249,8 @@ cards and notes in the video's own words, so a viewer recognises them. Notes run
 checkout of the Rappelia app, compiles them with `swiftc` and decodes
 `rappelia/sample_decks.json`. It needs macOS with Swift and the app repo at
 `~/Code/rappelia` (or pass its path). All of these decoders read known keys
-only, so unknown keys (`chapters`, `chapterId`, `referenceLink` on the Explore
-path) are ignored.
+only, so unknown keys (`chapters`, `chapterId`, `tier`, `referenceLink` on the
+Explore path) are ignored.
 
 ---
 

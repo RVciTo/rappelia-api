@@ -12,111 +12,110 @@ CHAPTER = {
         "durationSeconds": 39,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example.",
     },
-    "cards": [
-        ("In the 2018 study, what did researchers put on a real stop sign?",
-         "A few black and white stickers.",
-         "Two colors, small pieces", EYK),
-        ("What did the AI read the stickered stop sign as?",
+    "core": [
+        ("In a 2018 study, what did a few black and white stickers make a road-sign AI read a stop sign as?",
          "Speed Limit 45.",
          "A different road sign", EYK),
-        ("In the lab photos, how often was the stickered stop sign read as Speed Limit 45?",
-         "Every time: 100% of the lab images.",
-         "Think all or nothing", EYK),
-        ("Filmed from a moving car, in what share of video frames was the AI still fooled?",
-         "84.8% of the frames, most of them.",
-         "A large majority", EYK),
-        ("Why did the researchers make the stickers look like graffiti?",
-         "Graffiti is common vandalism on real signs, so most people expect it and ignore it.",
-         "What people are used to seeing", EYK),
-        ("Was the AI fooled in the study part of a car on sale?",
-         "No. It was a road-sign classifier built by the researchers, not a car on sale.",
-         "Read the small print on screen", EYK),
+        ("Why did a few stickers flip the AI's answer?",
+         "It had learned fragile pixel patterns instead of what a sign means. Change a few pixels and the answer flips.",
+         "It doesn't see like we do", EYK),
+        ("How often did the stickers fool the road-sign AI in lab photos?",
+         "Every time.",
+         "All or nothing", EYK),
         ("What is an adversarial example?",
-         "An input changed on purpose, often only slightly, so that an AI gets it wrong, sometimes with high confidence.",
-         "The video's name for this trick", GF),
-        ("According to the video, why did a few stickers flip the AI's answer?",
-         "It wasn't seeing a sign the way we do. It had learned fragile patterns of pixels: change a few, and the answer flips.",
-         "Patterns, not meaning", EYK),
-        ("In a classic 2014 example, a nearly invisible change made an image AI call a panda what?",
+         "An input changed on purpose, often only slightly, so that an AI gets it wrong.",
+         "A deliberate trick", GF),
+        ("Why were the stickers made to look like graffiti?",
+         "People are used to graffiti on signs, so they ignore it.",
+         "Hiding in plain sight", EYK),
+        ("What kind of AI did the stop sign researchers fool?",
+         "A road-sign reader built for research, not one in a car on sale.",
+         "Lab, not showroom", EYK),
+        ("A company says its camera AI is 99% accurate. What should you ask next?",
+         "How it does when someone tampers with the input on purpose, not just on clean test images.",
+         "Accurate on what?", CVPR),
+    ],
+    "deeper": [
+        ("Filmed from a moving car, in what share of video frames was the stickered sign still misread?",
+         "84.8% of the frames.",
+         "Most, not all", EYK),
+        ("In a classic 2014 example, what did a nearly invisible change make an image AI call a panda?",
          "A gibbon, with 99.3% confidence.",
          "Another animal", GF),
-        ("What two kinds of test did the stop sign researchers use?",
-         "A lab test with the camera at various distances and angles, and a field test driving a car towards the sign.",
-         "Indoors and on the road", CVPR),
-        ("Why does road-sign AI get tested against tricks like the stickers?",
-         "Because small physical changes can make it misread a sign, which matters for any vision system that acts on what it sees.",
-         "The video's closing reason", CVPR),
-        ("The attacked classifier scored 91% on its normal test set. What does the sticker result show about such a score?",
-         "A high score on clean test images doesn't show the model resists deliberate tricks.",
-         "Clean tests versus attacks", EYK),
-        ("Besides road signs, what everyday object did the same researchers fool with a single sticker?",
-         "A microwave, which an image classifier then labeled as a phone.",
+        ("Why do tiny changes add up to a big error, according to the 2014 panda paper?",
+         "The networks respond in largely straight-line ways, so many tiny nudges stack into a large change.",
+         "Small pushes, same direction", GF),
+        ("Why did the researchers also test from a moving car, not just with photos?",
+         "A trick that works on one perfect photo may fail on the road.",
+         "Lab versus street", CVPR),
+        ("Besides road signs, what did the same researchers fool with a single sticker?",
+         "A microwave, which an image AI then labeled a phone.",
          "Something in a kitchen", EYK),
-        ("A company says its camera AI is 99% accurate. Based on the stop sign study, what should you ask next?",
-         "How it was tested against deliberate tampering and in real-world conditions, not just on clean test images.",
-         "What did the 99% leave out?", CVPR),
+        ("Why do researchers publish attacks like the stop sign stickers?",
+         "So defenders learn what to test for and can build sturdier vision systems.",
+         "Know the attack", CVPR),
+        ("What does the stop sign study not show?",
+         "That every car on the road can be fooled: the stickers were made for one research reader.",
+         "Mind the limits", EYK),
     ],
     "notes": [
         {
             "name": "The stop sign study",
             "link": EYK,
-            "cards": [0, 1, 2, 3, 4, 5, 12],
+            "cards": ["c0", "c2", "c4", "c5", "d0", "d4", "d6"],
             "text": (
-                "To this AI, a stop sign says speed limit. In a study presented at CVPR 2018, Kevin Eykholt and colleagues "
-                "put a few black and white stickers on a real stop sign. To us, it just looks like graffiti. To the road-sign "
-                "classifier they attacked, it read Speed Limit 45.\n\n"
-                "The numbers in the video come straight from the paper's abstract. In the lab, the stickered sign was "
-                "misclassified as the target in 100% of the images. Filmed from a moving vehicle, it was still fooled in 84.8% "
-                "of the captured video frames. In the researchers' baseline drive-by, the clean sign was read as a stop sign "
-                "in every frame.\n\n"
-                "The graffiti look was deliberate. The paper says the researchers shaped the stickers to resemble graffiti, "
-                "which they describe as commonplace vandalism on the street that most humans expect and ignore. They also "
-                "showed the method beyond signs: a pre-trained image classifier misread a microwave as a phone after a single "
-                "sticker was added.\n\n"
-                "Two limits keep the claim honest. The AI was a research road-sign classifier, not a car on sale, as the video "
-                "notes on screen. And the stickers were computed for that classifier. The study shows that a vision model can "
-                "be fooled this way in the physical world, not that every car on the road can be."
+                "A few black and white stickers made a road-sign AI read a real stop sign as Speed Limit 45. To a person, the "
+                "stickers just look like graffiti.\n\n"
+                "The study, presented at the CVPR conference in 2018 by Kevin Eykholt and colleagues, attacked a road-sign "
+                "classifier, a program that names the sign in a photo. In the lab, the stickered sign was read as Speed Limit "
+                "45 in 100% of the images. Filmed from a moving vehicle, it was still misread in 84.8% of the captured frames. In a "
+                "drive-by with the clean sign, it was read correctly in every frame.\n\n"
+                "The graffiti look was deliberate: the researchers describe graffiti as commonplace vandalism that most people "
+                "expect and ignore. They also showed the method beyond signs: an image classifier read a microwave as a phone "
+                "after a single sticker was added.\n\n"
+                "Two limits keep the claim honest. The AI was a research classifier, not a car on sale. And the stickers were "
+                "computed for that classifier. The study shows that a vision model can be fooled this way in the physical "
+                "world, not that every car on the road can be."
             ),
         },
         {
             "name": "Adversarial examples: why small changes flip answers",
             "link": GF,
-            "cards": [6, 7, 8, 11],
+            "cards": ["c1", "c3", "d1", "d2"],
             "text": (
-                "The video's explanation: the AI wasn't seeing a sign the way we do. It learned fragile patterns of pixels. "
-                "Change a few, and the answer flips. That's called an adversarial example.\n\n"
+                "The AI wasn't seeing a sign the way we do. It had learned fragile patterns of pixels: change a few, and its "
+                "answer flips. An input changed on purpose to cause this is called an adversarial example.\n\n"
                 "The term predates the stop sign study. In a 2014 paper, Ian Goodfellow, Jonathon Shlens and Christian Szegedy "
-                "described adversarial examples as inputs formed by applying small but intentionally worst-case perturbations, "
-                "so that the model outputs an incorrect answer with high confidence. Their best-known figure shows a photo of a "
-                "panda that a network labels \"panda\" with 57.7% confidence. After adding a carefully computed layer of noise, "
-                "invisible to a person, the same network says \"gibbon\" with 99.3% confidence.\n\n"
-                "Why does this happen? The authors argue the main cause is that these networks behave in largely linear ways, "
-                "so many tiny changes, each too small to notice, add up to a large change in the output. Whatever the exact "
-                "cause, the lesson for a user is the same: a model's answer can rest on features a human would never use.\n\n"
-                "This is also why a high test score is not the whole story. The stop sign classifier scored 91% on its normal "
-                "test set. Clean test images measure ordinary accuracy; they don't measure what happens when someone changes "
-                "the input on purpose."
+                "described inputs made with small but deliberately worst-case changes, so that the model gives a wrong answer "
+                "with high confidence. Their best-known figure shows a photo of a panda that a network labels \"panda\" with "
+                "57.7% confidence. After adding a carefully computed layer of noise, invisible to a person, the same network "
+                "says \"gibbon\" with 99.3% confidence.\n\n"
+                "The authors argue the main cause is that these networks behave in largely linear, straight-line ways: many "
+                "tiny changes, each too small to notice, add up to a large change in the output. Whatever the exact cause, a "
+                "model's answer can rest on details a person would never use.\n\n"
+                "That is also why a high test score is not the whole story. The stop sign classifier scored 91% on its normal "
+                "test images. Clean test images measure ordinary accuracy, not what happens when someone changes the input on "
+                "purpose."
             ),
         },
         {
             "name": "Testing AI against tricks",
             "link": CVPR,
-            "cards": [9, 10, 13, 3],
+            "cards": ["c6", "d0", "d3", "d5"],
             "text": (
-                "That's why road-sign AI gets tested against tricks like this. The stop sign paper was partly about how to "
-                "test. Noting the lack of a standardized method, the researchers proposed a two-stage evaluation for physical "
-                "attacks.\n\n"
-                "Stage one is a lab test: the stickered sign is photographed with the camera kept at various distances and "
-                "angles. Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to "
-                "simulate what a vehicle's camera sees, and checked every captured frame. An attack that works on one perfect "
-                "photo may fail on the road; this one held up in 84.8% of the video frames.\n\n"
+                "An AI that acts on what it sees has to be tested against tricks, not just against clean photos. The stop sign "
+                "paper was partly about how to do that. Noting the lack of a standard method, the researchers proposed a "
+                "two-stage test for physical attacks.\n\n"
+                "Stage one is a lab test: the stickered sign is photographed with the camera at various distances and angles. "
+                "Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to simulate "
+                "what a vehicle's camera sees, and checked every captured frame. An attack that works on one perfect photo may "
+                "fail on the road; this one held up in 84.8% of the captured frames.\n\n"
                 "The authors state their goal plainly: to inform research on building robust vision models and to raise "
                 "awareness of the risks that future physical learning systems might face. Publishing the attack is how "
                 "defenders learn what to test for.\n\n"
-                "For you, the takeaway is a question to ask whenever someone quotes an AI accuracy number: accurate on what? A "
-                "score on clean test images is one measure. How the system behaves when inputs are damaged, unusual or "
-                "deliberately manipulated is another, and for anything that acts in the physical world, it's the one that "
-                "matters. So look again at this sign."
+                "Whenever someone quotes an AI accuracy number, ask: accurate on what? A score on clean test images is one "
+                "measure. How the system behaves when inputs are damaged, unusual or deliberately manipulated is another, and "
+                "for anything that acts in the physical world, it's the one that matters."
             ),
         },
     ],

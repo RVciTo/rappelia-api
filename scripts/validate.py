@@ -21,6 +21,9 @@ REQUIRED_CHAPTER = {'id', 'order', 'title', 'videoId', 'videoURL', 'summary'}
 # Editorial contract for chaptered (video course) decks, see README section 3.3.
 CHAPTER_CARDS = (10, 20)
 CHAPTER_IDEAS = (2, 4)
+# Optional card `tier` (README section 3.1): "core" (the plain set) or "deeper" (go-deeper, tied to notes).
+ALLOWED_TIER = {'core', 'deeper'}
+CHAPTER_CORE = (6, 8)
 ALLOWED_COLOR = {'blue', 'green', 'orange', 'pink', 'purple', 'red', 'yellow', 'indigo',
                  'teal', 'mint', 'cyan', 'brown'}
 
@@ -85,7 +88,19 @@ def check_chapters(d, sid, errors):
         for k in s.get('linkedCardIndices', []):
             if isinstance(k, int) and 0 <= k < len(cards) and cards[k].get('chapterId') != cid:
                 errors.append(f'{sid} idea[{j}]: links card {k} from another chapter')
+    tiered = any('tier' in c for c in cards)
+    if tiered:
+        for j, c in enumerate(cards):
+            if 'tier' not in c:
+                errors.append(f'{sid} card[{j}]: missing tier (every card of a tiered deck has one)')
     for cid in ids:
+        if tiered:
+            core = sum(1 for c in cards if c.get('chapterId') == cid and c.get('tier') == 'core')
+            deeper = sum(1 for c in cards if c.get('chapterId') == cid and c.get('tier') == 'deeper')
+            if not CHAPTER_CORE[0] <= core <= CHAPTER_CORE[1]:
+                errors.append(f'{sid} chapter {cid}: {core} core cards (want {CHAPTER_CORE[0]}-{CHAPTER_CORE[1]})')
+            if deeper < 1:
+                errors.append(f'{sid} chapter {cid}: no deeper cards')
         nc = sum(1 for c in cards if c.get('chapterId') == cid)
         ni = sum(1 for s in ideas if s.get('chapterId') == cid)
         if not CHAPTER_CARDS[0] <= nc <= CHAPTER_CARDS[1]:
@@ -125,6 +140,8 @@ def main(argv):
                 errors.append(f'{sid} card[{j}]: hint must be a string')
             if 'referenceLink' in c and not is_url_or_none(c['referenceLink']):
                 errors.append(f'{sid} card[{j}]: referenceLink must be null or an https URL')
+            if 'tier' in c and c['tier'] not in ALLOWED_TIER:
+                errors.append(f'{sid} card[{j}]: tier must be one of {sorted(ALLOWED_TIER)}, got {c["tier"]!r}')
         for j, s in enumerate(d.get('sampleIdeas', [])):
             if REQUIRED_IDEA - s.keys():
                 errors.append(f'{sid} idea[{j}]: missing {REQUIRED_IDEA - s.keys()}')

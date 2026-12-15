@@ -33,6 +33,13 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 
 Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
 
+Each chapter has a **core** set of 6 to 8 plain cards (the video's idea, its key example and what to do) and a
+**go-deeper** set drawn from the notes. Every card carries `"tier": "core"` or `"tier": "deeper"` (README §3.1,
+checked by `scripts/validate.py`). `build.py` also enforces the card and note hygiene of the panel read of
+15 Dec 2026 (`reads/2026-12-15-deck-words/READ.md`): it fails on yes/no fronts, list-shaped backs, hints that
+repeat a word of the answer, "the video" or a chapter reference in the text, "sycophancy", jargon as an answer,
+"check it" more than once per chapter, and notes over 4 paragraphs or with a first paragraph over 70 words.
+
 All 18 videos are rendered. Chapters 207 to 218 match `motion-factory/projects/<videoId>/script.json` at
 content-factory `1fa007d`: every number and example a viewer hears or reads on screen is in the chapter's cards or
 notes, in the same words. When a script changes, reconcile the chapter again and refresh `durationSeconds`.
@@ -43,7 +50,8 @@ notes, in the same words. When a script changes, reconcile the chapter again and
    text) and its script JSON (`script.json` next to it, or `motion-factory/scripts/ai-literacy/<videoId>.json`
    for 201 to 206). The video is the source of truth: reuse its words and numbers.
 2. Read every primary source it cites; log each number in `SOURCES.md`.
-3. Add `chapters/chNN_<id>.py` (next free NN; never insert in the middle). 10 to 20 cards, 2 to 4 notes of
+3. Add `chapters/chNN_<id>.py` (next free NN; never insert in the middle). `core` (6 to 8) and `deeper` card lists,
+   10 to 20 cards in all; notes link cards by key (`c0`, `d3`). 2 to 4 notes of
    150 to 400 words, one `externalLinkURL` per note, unique in the deck.
    Set `durationSeconds` to the video's length in whole seconds (rounded), from the last row for that video
    in content-factory `motion-factory/PRODUCTION-LOG.md`.

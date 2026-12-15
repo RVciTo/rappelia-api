@@ -219,3 +219,24 @@ project folder). These videos are planned: the deck uses the map's hook and exam
 | Feature definition; nearby features Alcatraz Island, Vertigo; "I am the Golden Gate Bridge" | not in map | Anthropic, Mapping the Mind of a Large Language Model. https://www.anthropic.com/research/mapping-mind-language-model |
 | 4 Oct 2023; polysemantic neurons (citations, English dialogue, HTTP requests, Korean text); superposition; dictionary learning with a sparse autoencoder; one-layer transformer, 512-neuron MLP; Arabic script and DNA features | not in map | Bricken et al., Towards Monosemanticity. https://transformer-circuits.pub/2023/monosemantic-features/index.html |
 | Video wording (218-bridgeInside-EN at `1fa007d`): "millions of features"; "A feature is a pattern for one idea. It works like a dial"; "ten times its maximum"; "started to say it was the Golden Gate Bridge"; "check what's inside an AI, not only what it says". The video no longer says "grown, not built" or uses the terms 34M, activation or interpretability; the deck keeps 34 million and activation in its goes-deeper cards and notes | Video 218 lines 2 to 7 | Golden Gate Claude and Scaling Monosemanticity above |
+
+## Rework after the panel read of 15 Dec 2026
+
+Order: https://github.com/RVciTo/rappelia-api/issues/11 (panel read in `reads/2026-12-15-deck-words/READ.md`).
+Sources added or rechecked on 15 Dec 2026. Abstracts read through the arXiv API; tokens run locally with tiktoken.
+
+| Fact in the deck | Chapter | Primary source, where |
+| --- | --- | --- |
+| Always taking the top-scoring piece gives text that is "bland and strangely repetitive"; most chat apps add chance to each pick ("usually") | next_word | Holtzman et al., The Curious Case of Neural Text Degeneration, 2019, abstract. https://arxiv.org/abs/1904.09751 |
+| Independent view: as generated text became "more fluent and coherent", generation stayed "prone to hallucinate unintended text" | next_word | Ji et al. (HKUST), Survey of Hallucination in Natural Language Generation, 2022, abstract. https://arxiv.org/abs/2202.03629 |
+| " strawberry" (leading space) = one token 101830; "strawberry" alone = st, raw, berry; in "How many R's are in strawberry?" the word is token 101830; "s-t-r-a-w-b-e-r-r-y" = 10 tokens | strawberry, next_word | tiktoken `o200k_base`, run locally on 15 Dec 2026. The deck now says why both counts are right (the space) and calls tokenization the likely cause, not a proven one. |
+| Same text, up to 15 times more tokens in some languages; costs: price, processing time, context room | strawberry | Petrov, La Malfa, Torr, Bibi (Oxford), Language Model Tokenizers Introduce Unfairness Between Languages, NeurIPS 2023, abstract. https://arxiv.org/abs/2305.15425 |
+| C4 audit: unexpected sources (patents, US military sites), machine-generated text, benchmark examples; blocklist filtering "disproportionately removes text from and about minority individuals" | fifteen_trillion | Dodge et al. (Allen Institute for AI, University of Washington), Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus, 2021, abstract. https://arxiv.org/abs/2104.08758 |
+| Independent view of RLHF: open problems and fundamental limitations; a multi-faceted approach, auditing and disclosure | smaller_model_won | Casper et al. (MIT and others), Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback, 2023, abstract. https://arxiv.org/abs/2307.15217 |
+| 60 Minutes, 13 December 2026: interviewer Ross Douthat; quote "It's a little bit more like growing a plant than it is like designing a bridge" | grown_not_built | CBS News transcript, byline Ross Douthat, Graham Messick, Alex Ortiz, 13 December 2026; Douthat is the speaker of every question in the transcript (19 turns). https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/ |
+| Independent view of interpretability: reverse engineering into human-understandable concepts; challenges of scalability, automation, comprehensive interpretation | grown_not_built | Bereska and Gavves (University of Amsterdam), Mechanistic Interpretability for AI Safety: A Review, 2024, abstract. https://arxiv.org/abs/2404.14082 |
+| Independent team: sparse autoencoders find interpretable, monosemantic features in language models; finer causal localisation on the indirect object identification task | bridge_inside | Cunningham, Ewart, Riggs, Huben, Sharkey, Sparse Autoencoders Find Highly Interpretable Features in Language Models, 2023, abstract. https://arxiv.org/abs/2309.08600 |
+
+Wording changes from the read, not new facts: "sycophancy" is written "flattery" everywhere (OpenAI's own phrase
+"overly flattering or agreeable" is kept as the quote); "feature" comes after "a pattern inside the model";
+"interpretability" comes after its plain meaning and is never the answer to a card.
