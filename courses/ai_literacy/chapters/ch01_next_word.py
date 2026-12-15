@@ -4,6 +4,7 @@ OAI_TOK = "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-t
 GPT4 = "https://arxiv.org/abs/2303.08774"
 SAMPLE = "https://arxiv.org/abs/1904.09751"
 JI = "https://arxiv.org/abs/2202.03629"
+TC = "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"
 
 CHAPTER = {
     "meta": {
@@ -13,123 +14,122 @@ CHAPTER = {
         "videoId": "201-nextWord-EN",
         "videoURL": None,
         "durationSeconds": 42,
-        "summary": "A chatbot doesn't look up an answer: it predicts. It writes one word piece at a time (a short word, or a chunk of a longer one), each time picking a likely next piece. That's why it sounds fluent, and why it can be fluently wrong.",
+        "summary": "Finish this: \"The capital of France is...\" A chatbot does the same. On its own, it doesn't look up an answer: it predicts. It reads and writes text in chunks (\"strawberry\" can be \"st\", \"raw\", \"berry\"), called tokens, and each time it picks a likely next chunk. That's why it sounds fluent, and why it can be fluently wrong.",
     },
     "core": [
-        ("What is a word piece, in the way a chatbot reads and writes?",
-         "A short word or a chunk of a longer one. A chatbot handles text in these pieces.",
-         "Sometimes smaller than a word", OAI_TOK),
-        ("When a chatbot replies, what is it doing instead of looking up an answer?",
-         "Predicting: it writes the reply one word piece at a time, picking a likely next piece each time.",
-         "Not search, but a forecast", GPT3),
-        ("Before it writes its next word piece, what does a chatbot give every piece it knows?",
-         "A score for how likely that piece is to come next.",
-         "A number for each candidate", GPT3),
-        ("\"The capital of France is...\" Which word piece gets the top score?",
+        ("Finish this: \"The capital of France is...\" Which next word does a chatbot score highest?",
          "Paris, so Paris usually comes next.",
-         "Finish the sentence yourself", GPT3),
-        ("After a chatbot picks a word piece, what happens next?",
-         "It adds the piece to the text and repeats the same step for the following piece, until the reply is done.",
-         "Score, pick, and then...", GPT3),
-        ("Why does a chatbot sound so fluent?",
-         "Each piece it writes is a likely next piece, learned from huge amounts of human writing.",
-         "Where its odds come from", GPT3),
-        ("Why can a chatbot sound sure and still be wrong?",
-         "It picks what is likely to come next, not what has been checked as true.",
-         "Probable is not the same as...", GPT4),
-        ("A chatbot gives you a date and a quote for a report, in a confident tone. What should you do before using them?",
-         "Confirm each one in a source you can open. A confident tone says nothing about accuracy.",
-         "Sounding sure is not evidence", GPT4),
+         "Finish it in your head", GPT3),
+        ("On its own, with no search tool, how does a chatbot produce a reply?",
+         "It predicts: it picks a likely next chunk of text, adds it to the reply, then repeats.",
+         "Think of autocomplete", GPT3),
+        ("Next time a chatbot sounds fluent and sure, what should you remember?",
+         "It is predicting. Smooth, likely text is not proof that the answer is true.",
+         "Think about how it writes", GPT4),
+        ("A chatbot reads \"strawberry\" in chunks such as \"st\", \"raw\", \"berry\". What are these chunks called?",
+         "Tokens. A token is a chunk of text: a short word or part of a longer one.",
+         "Like coins at an arcade", OAI_TOK),
+        ("Where did a chatbot learn which chunk tends to come next?",
+         "From training: it read billions of words of human writing and learned which chunks follow which.",
+         "Before you ever typed", GPT3),
+        ("Why can the same question get a different reply each time?",
+         "Chat apps add a little chance to each pick, so a less likely chunk sometimes wins.",
+         "Why isn't it a vending machine?", SAMPLE),
     ],
     "deeper": [
-        ("Why does a chatbot pick the top-scoring piece only most of the time?",
-         "Most chat apps add a little chance to each pick, so a less likely piece sometimes wins.",
-         "Why one question can get new replies", SAMPLE),
-        ("What goes wrong if a model always takes the single top-scoring piece?",
+        ("What goes wrong if a model always takes the top-scoring chunk?",
          "Its text tends to become bland and strangely repetitive.",
          "Too safe a choice", SAMPLE),
-        ("Where does a chatbot's sense of which piece comes next come from?",
-         "From training: it read huge amounts of text and learned which pieces tend to follow which.",
-         "Before you ever typed a word", GPT3),
-        ("A chatbot's help page talks about tokens. What is a token?",
-         "The makers' name for a word piece, the unit a model reads and writes.",
-         "Same thing, the technical word", OAI_TOK),
-        ("About how many different word pieces can GPT-4o choose from?",
+        ("About how many different tokens can GPT-4o choose from?",
          "About 200,000.",
-         "More than in a big dictionary", TIK),
-        ("Why can the same word be cut into different word pieces?",
-         "What comes before it changes the cut: \" strawberry\" with a space in front is one piece in GPT-4o, alone it is three.",
-         "Look at what sits ahead of the word", TIK),
+         "The size of its menu", TIK),
+        ("Why can the same word be cut into different tokens?",
+         "What comes before it changes the cut: \" strawberry\" with a space in front is one token in GPT-4o.",
+         "Mid-sentence or alone?", TIK),
         ("Why do chatbot services count usage and limits in tokens rather than words?",
-         "Because the model reads and writes word pieces, not words, so that is the unit of its work.",
-         "Think about what it really handles", OAI_TOK),
-        ("What did OpenAI's own GPT-4 report (2023) warn about the model?",
-         "That it is not fully reliable: it can make up facts and make reasoning errors.",
-         "The makers' own warning", GPT4),
-        ("In a 2022 review of research on AI text generation, what problem stayed even as the text got smoother?",
+         "Tokens are the unit the model reads and writes, so they measure its work.",
+         "Think of a meter", OAI_TOK),
+        ("Why does counting the letters in a word trip a chatbot up?",
+         "It handles a number for each chunk, so the letters inside a chunk are hidden from it.",
+         "What does it actually receive?", TC),
+        ("In the score, pick and repeat loop, which step checks that a sentence is true?",
+         "None: nothing in the loop, by itself, checks the facts.",
+         "Look for a missing step", GPT3),
+        ("What warning do chatbot makers themselves give about their models?",
+         "That a model can make up facts and make reasoning errors, so it is not fully reliable.",
+         "Read their own report", GPT4),
+        ("As AI text got smoother, what problem did a review of the research find stayed?",
          "The systems still tended to produce made-up content.",
-         "Smooth is not the same as sound", JI),
+         "Smooth is not sound", JI),
     ],
     "notes": [
         {
             "name": "Score, pick, repeat: how a chatbot writes",
             "link": GPT3,
-            "cards": ["c1", "c2", "c3", "c4", "c5", "d0", "d1", "d2"],
+            "cards": ["c0", "c1", "c4", "c5", "d0", "d5"],
             "text": (
-                "A chatbot writes its reply one word piece at a time. A word piece is a short word or a chunk of a longer one: "
-                "\"straw\" and \"berry\" can be two pieces of one word. For each new piece, the model scores every piece it "
-                "knows for how likely it is to come next, picks a likely one, adds it to the text and starts again.\n\n"
-                "Take \"The capital of France is...\". Paris gets the top score, so Paris usually comes next. Usually, not "
-                "always: most chat apps add a little chance to each pick, so a less likely piece sometimes wins. That is why "
-                "the same question can get a slightly different reply each time. Researchers found that always taking the top "
-                "piece tends to give text that is \"bland and strangely repetitive\" (Holtzman and colleagues, 2019).\n\n"
-                "The scores come from training. Before anyone chats with it, the model reads a huge amount of text and learns "
-                "which pieces tend to follow which. OpenAI's 2020 paper on GPT-3 calls this kind of model autoregressive: it "
-                "predicts each next piece from the pieces before it. All GPT-3 models were trained on a total of 300 billion "
-                "tokens, the technical name for word pieces.\n\n"
-                "Everything a chatbot writes comes out of this loop. A reply sounds natural because each piece was a likely "
-                "next piece. Nothing in the loop, by itself, checks that the sentence is true."
+                "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something "
+                "similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk "
+                "of text it knows a score for how likely it is to come next, picks a likely one, adds it to the reply and "
+                "starts again.\n\n"
+                "Paris gets the top score, so Paris usually comes next. Usually, not always: most chat apps add a little "
+                "chance to each pick, so a less likely chunk sometimes wins. That is why the same question can get a slightly "
+                "different reply each time. Researchers found that always taking the top chunk tends to give text that is "
+                "\"bland and strangely repetitive\".\n\n"
+                "The scores come from training. Before anyone chats with it, the model reads billions of words of human "
+                "writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it "
+                "predicts each next chunk from the chunks before it.\n\n"
+                "Everything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely "
+                "next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\n"
+                "Sources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: "
+                "https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, "
+                "2019: https://arxiv.org/abs/1904.09751"
             ),
         },
         {
-            "name": "About 200,000 word pieces",
+            "name": "Chunks called tokens",
             "link": TIK,
-            "cards": ["c0", "d3", "d4", "d5", "d6"],
+            "cards": ["c3", "d1", "d2", "d3", "d4"],
             "text": (
-                "The full list of word pieces a model can use is its vocabulary. GPT-4o's list has about 200,000 pieces. Its "
-                "makers call a word piece a token, and the tool that cuts text into tokens a tokenizer.\n\n"
-                "GPT-4o's tokenizer is called o200k_base, and OpenAI publishes it in its open-source tiktoken library. Its "
-                "vocabulary holds 200,019 entries when a few special control tokens are counted. A token is not always a word: "
-                "OpenAI's help page says it can be a single character, part of a word, a whole word or punctuation. As a rule "
-                "of thumb for English, OpenAI gives one token as about 4 characters, and 100 tokens as about 75 words.\n\n"
+                "Chatbots don't read text letter by letter, or even word by word. They read it in chunks. Written on its own, "
+                "\"strawberry\" is cut into \"st\", \"raw\", \"berry\". These chunks are called tokens. A token can be a "
+                "single character, part of a word, a whole word or a punctuation mark.\n\n"
+                "The full list of tokens a model can use is its vocabulary. GPT-4o's has about 200,000. Each token on the "
+                "list has a number, and the model only ever handles those numbers. As a rule of thumb for English, OpenAI "
+                "gives one token as about 4 characters, and 100 tokens as about 75 words.\n\n"
                 "What comes before a word changes how it is cut. Inside a sentence, \" strawberry\" with its space in front is "
-                "one token in GPT-4o's tokenizer. Written alone with no space, \"strawberry\" becomes three: st, raw, berry. "
-                "OpenAI warns that red, Red and red with a space in front can each be encoded differently, and that token "
-                "numbers differ from one model to another.\n\n"
-                "The model never handles your text as letters, or even as words: it handles numbers from this list. That is "
-                "why counting letters trips chatbots up, and why chatbot services count usage, limits and costs in tokens "
-                "rather than words."
+                "a single token in GPT-4o. Written alone, with no space, it becomes the three chunks above. A capital letter "
+                "can change the cut too, and each model has its own list, so token numbers differ from one model to "
+                "another.\n\n"
+                "Because the model handles numbers for chunks, not letters, counting the letters in a word trips it up. And "
+                "because tokens are its unit of work, chatbot services count usage, limits and costs in tokens rather than "
+                "words.\n\n"
+                "Sources: OpenAI's tiktoken library, which holds GPT-4o's tokenizer, o200k_base (200,019 entries counting "
+                "special tokens): https://github.com/openai/tiktoken; OpenAI Help Center, What are tokens and how to count "
+                "them: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
             ),
         },
         {
             "name": "Fluent is not true",
             "link": JI,
-            "cards": ["c6", "c7", "d7", "d8"],
+            "cards": ["c2", "d6", "d7"],
             "text": (
                 "A chatbot can sound right and be wrong in the same confident tone. Its sentences read well because it learned "
-                "from huge amounts of human writing which pieces tend to follow which. Those odds reward what sounds like a "
-                "good answer. They don't, on their own, guarantee a correct one.\n\n"
+                "from huge amounts of human writing which chunks tend to follow which. Those odds reward what sounds like a "
+                "good answer. On their own, they don't guarantee a correct one.\n\n"
                 "Two questions show both sides. Asked \"What is a black hole?\", a chatbot gives a smooth, correct answer: a "
                 "region of space where gravity is so strong that not even light can escape. Asked \"How many r's are in "
-                "strawberry?\", top chatbots said two in 2024, as TechCrunch reported for GPT-4o and Claude. The answer is "
-                "three. Both replies came out of the same loop.\n\n"
-                "The makers say so too. In its GPT-4 technical report (2023), OpenAI wrote that GPT-4 \"still is not fully "
-                "reliable\" and that it \"hallucinates\" facts and makes reasoning errors. Independent researchers reached the "
-                "same point from the outside: a 2022 review of research on AI text generation, by Ziwei Ji and colleagues at "
-                "the Hong Kong University of Science and Technology, found that as the text became more fluent and coherent, "
-                "the systems stayed prone to producing made-up content.\n\n"
-                "So treat a chatbot's tone as a sign of style, not of accuracy. When the answer matters (a date, a name, a "
-                "quote, a number), confirm it in a source you can open."
+                "strawberry?\", top chatbots said two. The answer is three. Both replies came out of the same loop.\n\n"
+                "The makers say so too. OpenAI's technical report on GPT-4 says the model \"still is not fully reliable\" and "
+                "that it \"hallucinates\" facts and makes reasoning errors. Independent researchers reached the same point from "
+                "the outside: a review of research on AI text generation found that as the text became more fluent and "
+                "coherent, the systems stayed prone to producing made-up content.\n\n"
+                "So read a chatbot's tone as a sign of style, not of accuracy. A confident tone is not proof: when a "
+                "date, a name or a number matters, it is worth a second look.\n\n"
+                "Sources: OpenAI, GPT-4 Technical Report, 2023: https://arxiv.org/abs/2303.08774; Ji and colleagues (Hong "
+                "Kong University of Science and Technology), Survey of Hallucination in Natural Language Generation, 2022: "
+                "https://arxiv.org/abs/2202.03629; TechCrunch, Why AI can't spell 'strawberry', 27 August 2024: "
+                "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"
             ),
         },
     ],

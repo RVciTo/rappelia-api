@@ -235,6 +235,17 @@ gives the answer away, no card about the video's props or wording; plain words b
 word as the answer to recall; a note opens with a plain paragraph, never refers to "the video" or to another
 chapter, and a chapter says "check it" at most once.
 
+Round 3 of the same read (also in that `READ.md`, and QA on PR 12), enforced by `build.py` too:
+- A chapter's core set opens with the concrete example the viewer remembers, then the idea; the "what to do"
+  card is third at most. No core card recalls a quote or a speaker ("according to", "who said"), and no core
+  card holds a year. The generic "find and open the source yourself" card sits in the core of one chapter only.
+- A hint shares no content word with its back (compared by stem) and holds no number in any form: no digit,
+  number word, fraction or quantifier ("About one in five", "Nearly every one", "All or nothing" are refused).
+- The token is pictured before it is named, with one spelling of the split everywhere: `"st", "raw", "berry"`.
+- A note's body stays plain: people, years and paper titles go to a closing paragraph that starts
+  `Sources: ` and holds the links (the note's `externalLinkURL` among them). Word and paragraph limits count the
+  body only; the `Sources:` paragraph is the one place a URL may appear in `textDescription`.
+
 Editorial contract for a chapter (from the order of 15 Dec 2026, https://github.com/RVciTo/rappelia-api/issues/11):
 the video is the source of truth. Its facts, numbers and examples appear in the
 cards and notes in the video's own words, so a viewer recognises them. Notes run
@@ -362,7 +373,7 @@ A passing run prints a single `OK:` line. Any other output blocks the commit.
 - **Backs are self-contained.** A user reading only the back should understand the answer without re-reading the front.
 - **Hints nudge, never give away.** ≤ ~60 characters.
 - **No PII, no copyrighted excerpts, no scraped content.** Original or properly licensed only.
-- **No URLs in `front`/`back`/`hint`.** URLs go in `sampleIdeas[*].externalLinkURL` / `videoURL`.
+- **No URLs in `front`/`back`/`hint`.** URLs go in `sampleIdeas[*].externalLinkURL` / `videoURL` (and, in chaptered decks, in a note's closing `Sources:` paragraph, §3.3).
 - **No emoji in `stableId`, `id`, `category`, `tags`.** Plain ASCII.
 - **No trailing whitespace, no `\r\n`.** LF line endings.
 - **UTF-8 only.** Curly quotes are fine.

@@ -40,6 +40,14 @@ checked by `scripts/validate.py`). `build.py` also enforces the card and note hy
 repeat a word of the answer, "the video" or a chapter reference in the text, "sycophancy", jargon as an answer,
 "check it" more than once per chapter, and notes over 4 paragraphs or with a first paragraph over 70 words.
 
+Round 3 (15 Dec 2026, the round 2 re-read and QA in `reads/2026-12-15-deck-words/READ.md`), also enforced by
+`build.py`: each core set opens with the video's example, then the idea, with the "what to do" card third at
+most; no core card recalls a quote, a speaker or a year; the generic "find and open the source" card is in the
+core of `six_cases` only; a hint shares no word (by stem) with its back and holds no number, number word or
+quantifier; chunks are pictured, then named "token", and the strawberry split is always `"st", "raw", "berry"`;
+a note body names no person, year or paper title: those go in a closing `Sources: ` paragraph with the links.
+Near-duplicates were merged (token, fluent and sure-but-wrong, the score-pick-repeat loop, bridge and plant).
+
 All 18 videos are rendered. Chapters 207 to 218 match `motion-factory/projects/<videoId>/script.json` at
 content-factory `1fa007d`: every number and example a viewer hears or reads on screen is in the chapter's cards or
 notes, in the same words. When a script changes, reconcile the chapter again and refresh `durationSeconds`.
