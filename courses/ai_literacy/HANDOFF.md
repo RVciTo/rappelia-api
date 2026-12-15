@@ -18,11 +18,11 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | 4 | ch08 | `smaller_model_won` | 208-hundredTimesSmaller-EN | written, reconciled with script.json |
 | 5 | ch02 | `six_cases` | 202-sixCases-EN | written, video rendered |
 | 6 | ch09 | `flattery_update` | 209-tooFlattering-EN | written, reconciled with script.json |
-| 7 | ch10 | `lost_in_middle` | 210 | written, video pending |
+| 7 | ch10 | `lost_in_middle` | 210-lostInTheMiddle-EN | written, reconciled with script.json |
 | 8 | ch04 | `stop_sign` | 204-stopSign-EN | written, video rendered |
 | 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
-| 10 | ch11 | `five_words` | 211 | written, video pending |
-| 11 | ch12 | `web_page_orders` | 212 | written, video pending |
+| 10 | ch11 | `five_words` | 211-stepByStep-EN | written, reconciled with script.json |
+| 11 | ch12 | `web_page_orders` | 212-hiddenOrders-EN | written, reconciled with script.json |
 | 12 | ch13 | `fake_president_call` | 213 | written, video pending |
 | 13 | ch14 | `detectors_human_essays` | 214 | written, video pending |
 | 14 | ch15 | `jackrabbits` | 215 | written, video pending |

@@ -6,7 +6,7 @@ CHAPTER = {
         "id": "five_words",
         "order": 10,
         "title": "Five words that improved its math",
-        "videoId": "211",
+        "videoId": "211-stepByStep-EN",
         "videoURL": None,
         "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable.",
     },
@@ -15,7 +15,7 @@ CHAPTER = {
          "\"Let's think step by step.\"",
          "Ask it to show its work", KOJIMA),
         ("On the MultiArith word problems, how much did \"Let's think step by step\" raise InstructGPT's accuracy?",
-         "From 17.7% to 78.7%.",
+         "From 17.7% to 78.7%: under one in five right, then nearly four in five, on 600 problems.",
          "About four times better", KOJIMA),
         ("On the harder GSM8K grade-school problems, what did the same phrase do?",
          "It raised accuracy from 10.4% to 40.7%.",
@@ -50,16 +50,21 @@ CHAPTER = {
         ("You need help with a multi-step problem. How can you phrase the request?",
          "Give the context and the format you want, ask one thing at a time, and ask it to work step by step.",
          "Context, format, steps", KOJIMA),
+        ("16 balls, half are golf balls, half of those are blue. Asked straight, the model said 8. What did step by step give?",
+         "It worked it out: 8 golf balls, so 4 blue. The right answer.",
+         "Half of a half", KOJIMAPDF),
     ],
     "notes": [
         {
             "name": "Five words that improved its math",
             "link": KOJIMA,
-            "cards": [0, 1, 2, 3, 4, 5, 6, 7],
+            "cards": [0, 1, 2, 3, 4, 5, 6, 7, 13],
             "text": (
                 "Five words made an AI four times better at math. In \"Large Language Models are Zero-Shot Reasoners\" "
                 "(Kojima and colleagues, University of Tokyo and Google Research, NeurIPS 2022), the researchers added one "
-                "sentence before the answer: \"Let's think step by step.\"\n\n"
+                "sentence before the answer: \"Let's think step by step.\" In the paper's own example, a juggler has "
+                "16 balls, half are golf balls and half of those are blue. Asked straight, the model answered 8. With the "
+                "phrase, it reasoned: 8 golf balls, so 4 blue.\n\n"
                 "With InstructGPT (text-davinci-002), accuracy on the MultiArith word problems rose from 17.7% to 78.7%. On the "
                 "harder GSM8K grade-school problems, it rose from 10.4% to 40.7%. They found similar gains with another large "
                 "model, Google's 540B-parameter PaLM.\n\n"

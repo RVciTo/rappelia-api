@@ -20515,7 +20515,7 @@
         "id": "lost_in_middle",
         "order": 7,
         "title": "Lost in the middle",
-        "videoId": "210",
+        "videoId": "210-lostInTheMiddle-EN",
         "videoURL": null,
         "summary": "Put the answer in the middle, and your AI is more likely to miss it. Given 20 documents, GPT-3.5-Turbo was right 75.8% of the time when the answer's document came first, but 53.8% when it sat in the middle: lower than with no documents at all."
       },
@@ -20523,7 +20523,7 @@
         "id": "five_words",
         "order": 10,
         "title": "Five words that improved its math",
-        "videoId": "211",
+        "videoId": "211-stepByStep-EN",
         "videoURL": null,
         "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable."
       },
@@ -20531,7 +20531,7 @@
         "id": "web_page_orders",
         "order": 11,
         "title": "A web page can give your AI orders",
-        "videoId": "212",
+        "videoId": "212-hiddenOrders-EN",
         "videoURL": null,
         "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection."
       },
@@ -21601,6 +21601,13 @@
         "chapterId": "lost_in_middle"
       },
       {
+        "front": "You ask a chatbot about a long document. What question should you keep in mind?",
+        "back": "Where is the answer? A fact in the middle of a long input is the most likely to be missed.",
+        "hint": "The video's closing question",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle"
+      },
+      {
         "front": "Which five words made an AI much better at math word problems in a 2022 study?",
         "back": "\"Let's think step by step.\"",
         "hint": "Ask it to show its work",
@@ -21609,7 +21616,7 @@
       },
       {
         "front": "On the MultiArith word problems, how much did \"Let's think step by step\" raise InstructGPT's accuracy?",
-        "back": "From 17.7% to 78.7%.",
+        "back": "From 17.7% to 78.7%: under one in five right, then nearly four in five, on 600 problems.",
         "hint": "About four times better",
         "referenceLink": "https://arxiv.org/abs/2205.11916",
         "chapterId": "five_words"
@@ -21689,6 +21696,13 @@
         "back": "Give the context and the format you want, ask one thing at a time, and ask it to work step by step.",
         "hint": "Context, format, steps",
         "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words"
+      },
+      {
+        "front": "16 balls, half are golf balls, half of those are blue. Asked straight, the model said 8. What did step by step give?",
+        "back": "It worked it out: 8 golf balls, so 4 blue. The right answer.",
+        "hint": "Half of a half",
+        "referenceLink": "https://arxiv.org/pdf/2205.11916",
         "chapterId": "five_words"
       },
       {
@@ -21787,6 +21801,13 @@
         "back": "Treat it as unverified, possibly planted by the page. Don't click or enter details; check the source yourself.",
         "hint": "Who wrote that suggestion?",
         "referenceLink": "https://arxiv.org/pdf/2302.12173",
+        "chapterId": "web_page_orders"
+      },
+      {
+        "front": "Before your AI assistant reads a web page for you, what question should you ask?",
+        "back": "Who else is giving it orders? Anything on the page can carry instructions the AI may follow.",
+        "hint": "The video's closing question",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
         "chapterId": "web_page_orders"
       },
       {
@@ -22727,7 +22748,8 @@
           140,
           142,
           143,
-          144
+          144,
+          145
         ],
         "chapterId": "lost_in_middle"
       },
@@ -22747,18 +22769,19 @@
       },
       {
         "name": "Five words that improved its math",
-        "textDescription": "Five words made an AI four times better at math. In \"Large Language Models are Zero-Shot Reasoners\" (Kojima and colleagues, University of Tokyo and Google Research, NeurIPS 2022), the researchers added one sentence before the answer: \"Let's think step by step.\"\n\nWith InstructGPT (text-davinci-002), accuracy on the MultiArith word problems rose from 17.7% to 78.7%. On the harder GSM8K grade-school problems, it rose from 10.4% to 40.7%. They found similar gains with another large model, Google's 540B-parameter PaLM.\n\nThe technique is called zero-shot chain of thought. A chain of thought is a written series of reasoning steps. An earlier approach, few-shot chain of thought, gave the model a few worked examples with steps before the question. \"Zero-shot\" means no examples at all: the same single phrase works across many tasks. The paper notes it still scored below carefully crafted worked examples, but far above asking the plain question.\n\nThe lesson goes beyond math: how you ask changes what you get. The same model, with the same knowledge, gave very different answers depending on one sentence in the prompt.",
+        "textDescription": "Five words made an AI four times better at math. In \"Large Language Models are Zero-Shot Reasoners\" (Kojima and colleagues, University of Tokyo and Google Research, NeurIPS 2022), the researchers added one sentence before the answer: \"Let's think step by step.\" In the paper's own example, a juggler has 16 balls, half are golf balls and half of those are blue. Asked straight, the model answered 8. With the phrase, it reasoned: 8 golf balls, so 4 blue.\n\nWith InstructGPT (text-davinci-002), accuracy on the MultiArith word problems rose from 17.7% to 78.7%. On the harder GSM8K grade-school problems, it rose from 10.4% to 40.7%. They found similar gains with another large model, Google's 540B-parameter PaLM.\n\nThe technique is called zero-shot chain of thought. A chain of thought is a written series of reasoning steps. An earlier approach, few-shot chain of thought, gave the model a few worked examples with steps before the question. \"Zero-shot\" means no examples at all: the same single phrase works across many tasks. The paper notes it still scored below carefully crafted worked examples, but far above asking the plain question.\n\nThe lesson goes beyond math: how you ask changes what you get. The same model, with the same knowledge, gave very different answers depending on one sentence in the prompt.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2205.11916",
         "linkedCardIndices": [
-          145,
           146,
           147,
           148,
           149,
           150,
           151,
-          152
+          152,
+          153,
+          159
         ],
         "chapterId": "five_words"
       },
@@ -22768,11 +22791,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2205.11916",
         "linkedCardIndices": [
-          153,
           154,
           155,
           156,
-          157
+          157,
+          158
         ],
         "chapterId": "five_words"
       },
@@ -22782,12 +22805,13 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2302.12173",
         "linkedCardIndices": [
-          159,
-          160,
           161,
           162,
           163,
-          171
+          164,
+          165,
+          173,
+          174
         ],
         "chapterId": "web_page_orders"
       },
@@ -22797,14 +22821,14 @@
         "videoURL": null,
         "externalLinkURL": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
         "linkedCardIndices": [
-          158,
-          164,
-          165,
+          160,
           166,
           167,
           168,
           169,
-          170
+          170,
+          171,
+          172
         ],
         "chapterId": "web_page_orders"
       },
@@ -22814,15 +22838,15 @@
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "linkedCardIndices": [
-          172,
-          173,
-          174,
           175,
           176,
           177,
           178,
           179,
-          180
+          180,
+          181,
+          182,
+          183
         ],
         "chapterId": "fake_president_call"
       },
@@ -22832,10 +22856,10 @@
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
         "linkedCardIndices": [
-          181,
-          182,
-          183,
-          184
+          184,
+          185,
+          186,
+          187
         ],
         "chapterId": "fake_president_call"
       },
@@ -22845,14 +22869,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.02819",
         "linkedCardIndices": [
-          185,
-          186,
-          187,
           188,
           189,
           190,
+          191,
+          192,
           193,
-          196
+          196,
+          199
         ],
         "chapterId": "detectors_human_essays"
       },
@@ -22862,10 +22886,10 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2304.02819",
         "linkedCardIndices": [
-          191,
-          192,
           194,
-          195
+          195,
+          197,
+          198
         ],
         "chapterId": "detectors_human_essays"
       },
@@ -22875,13 +22899,13 @@
         "videoURL": null,
         "externalLinkURL": "https://www.nature.com/articles/s41586-024-07566-y",
         "linkedCardIndices": [
-          197,
-          198,
-          199,
           200,
           201,
-          207,
-          208
+          202,
+          203,
+          204,
+          210,
+          211
         ],
         "chapterId": "jackrabbits"
       },
@@ -22891,12 +22915,12 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2305.17493",
         "linkedCardIndices": [
-          202,
-          203,
-          204,
           205,
           206,
-          209
+          207,
+          208,
+          209,
+          212
         ],
         "chapterId": "jackrabbits"
       },
@@ -22906,14 +22930,14 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.11771",
         "linkedCardIndices": [
-          210,
-          211,
-          212,
           213,
           214,
           215,
           216,
-          220
+          217,
+          218,
+          219,
+          223
         ],
         "chapterId": "who_gains_most"
       },
@@ -22923,11 +22947,11 @@
         "videoURL": null,
         "externalLinkURL": "https://academic.oup.com/qje/article/140/2/889/7990658",
         "linkedCardIndices": [
-          217,
-          218,
-          219,
+          220,
           221,
-          222
+          222,
+          224,
+          225
         ],
         "chapterId": "who_gains_most"
       },
@@ -22937,12 +22961,12 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/faulty-reward-functions/",
         "linkedCardIndices": [
-          223,
-          224,
-          225,
           226,
           227,
-          233
+          228,
+          229,
+          230,
+          236
         ],
         "chapterId": "race_without_finishing"
       },
@@ -22952,13 +22976,13 @@
         "videoURL": null,
         "externalLinkURL": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
         "linkedCardIndices": [
-          228,
-          229,
-          230,
           231,
           232,
+          233,
           234,
-          235
+          235,
+          237,
+          238
         ],
         "chapterId": "race_without_finishing"
       },
@@ -22968,12 +22992,12 @@
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/news/golden-gate-claude",
         "linkedCardIndices": [
-          236,
-          238,
           239,
-          240,
+          241,
           242,
-          249
+          243,
+          245,
+          252
         ],
         "chapterId": "bridge_inside"
       },
@@ -22983,14 +23007,14 @@
         "videoURL": null,
         "externalLinkURL": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
         "linkedCardIndices": [
-          237,
-          241,
-          243,
+          240,
           244,
-          245,
           246,
           247,
-          248
+          248,
+          249,
+          250,
+          251
         ],
         "chapterId": "bridge_inside"
       }

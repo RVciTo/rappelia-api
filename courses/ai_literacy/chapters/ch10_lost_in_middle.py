@@ -7,7 +7,7 @@ CHAPTER = {
         "id": "lost_in_middle",
         "order": 7,
         "title": "Lost in the middle",
-        "videoId": "210",
+        "videoId": "210-lostInTheMiddle-EN",
         "videoURL": None,
         "summary": "Put the answer in the middle, and your AI is more likely to miss it. Given 20 documents, GPT-3.5-Turbo was right 75.8% of the time when the answer's document came first, but 53.8% when it sat in the middle: lower than with no documents at all.",
     },
@@ -48,12 +48,15 @@ CHAPTER = {
         ("A chatbot says a long document doesn't mention something. Can you rely on that?",
          "Not fully: models miss information in the middle of long inputs more often. Search the document yourself.",
          "Lost where?", LOST),
+        ("You ask a chatbot about a long document. What question should you keep in mind?",
+         "Where is the answer? A fact in the middle of a long input is the most likely to be missed.",
+         "The video's closing question", LOST),
     ],
     "notes": [
         {
             "name": "Lost in the middle",
             "link": LOST,
-            "cards": [0, 1, 4, 6, 7, 9, 10, 11],
+            "cards": [0, 1, 4, 6, 7, 9, 10, 11, 12],
             "text": (
                 "Put the answer in the middle, and your AI is more likely to miss it. That is the finding of Lost in the Middle "
                 "(2023), by Nelson F. Liu and colleagues at Stanford University, UC Berkeley and Samaya AI.\n\n"

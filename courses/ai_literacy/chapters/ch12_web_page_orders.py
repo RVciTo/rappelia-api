@@ -7,7 +7,7 @@ CHAPTER = {
         "id": "web_page_orders",
         "order": 11,
         "title": "A web page can give your AI orders",
-        "videoId": "212",
+        "videoId": "212-hiddenOrders-EN",
         "videoURL": None,
         "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection.",
     },
@@ -54,12 +54,15 @@ CHAPTER = {
         ("After a chatbot reads a web page for you, it suggests a link to \"claim a reward\". What should you do?",
          "Treat it as unverified, possibly planted by the page. Don't click or enter details; check the source yourself.",
          "Who wrote that suggestion?", GRESHAKEPDF),
+        ("Before your AI assistant reads a web page for you, what question should you ask?",
+         "Who else is giving it orders? Anything on the page can carry instructions the AI may follow.",
+         "The video's closing question", GRESHAKE),
     ],
     "notes": [
         {
             "name": "A web page can give your AI orders",
             "link": GRESHAKE,
-            "cards": [1, 2, 3, 4, 5, 13],
+            "cards": [1, 2, 3, 4, 5, 13, 14],
             "text": (
                 "A web page can hide orders for your AI. In 2023, Kai Greshake and colleagues published \"Not what you've "
                 "signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". Their "

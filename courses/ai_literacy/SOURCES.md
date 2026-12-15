@@ -110,8 +110,8 @@ Follow-up: Raji I. D., Buolamwini J., Actionable Auditing: Investigating the Imp
 ## Chapters from the course map (videos 207 to 218)
 
 Chapter map: content-factory `courses/ai-literacy/CHAPTERS.md`, branch `feat/137-ai-literacy-chapters`,
-commit `8190a42` (rechecked at `6a8463d`). Scripts for 207, 208 and 209 landed at `6a8463d` and those chapters are
-reconciled with them (videoId set to the project folder). These videos are planned: the deck uses the map's hook and example, and is reconciled with
+commit `8190a42` (rechecked at `6a8463d`). Scripts for 207 to 212 have landed and those chapters are reconciled with them (videoId set to the
+project folder). These videos are planned: the deck uses the map's hook and example, and is reconciled with
 `motion-factory/projects/<id>/script.json` when each video lands. "Video" below quotes the map's hook or example.
 
 ## 7. fifteen_trillion (207, course chapter 3)
@@ -153,6 +153,7 @@ reconciled with them (videoId set to the project folder). These videos are plann
 | Fact in the deck | Video (map) | Primary source, where |
 | --- | --- | --- |
 | "Let's think step by step"; MultiArith 17.7% to 78.7%, GSM8K 10.4% to 40.7%, text-davinci-002; similar gains on 540B PaLM; Zero-shot-CoT; below few-shot CoT but far above zero-shot; University of Tokyo and Google Research; NeurIPS 2022 | Hook and example | Kojima et al., Large Language Models are Zero-Shot Reasoners: abstract, section 1, section 4 (Table 2). https://arxiv.org/abs/2205.11916 |
+| Juggler example: 16 balls, half golf, half of those blue; plain answer 8 (wrong), step by step 8 then 4 (right); MultiArith has 600 problems | Video 211 lines 3 to 6 | Same paper, Figure 1 (c) and (d); dataset table. https://arxiv.org/pdf/2205.11916 |
 | Two-stage prompting; "Therefore, the answer (arabic numerals) is" | Map, goes deeper 3, 4 | Same paper, section 3, Figure 2. https://arxiv.org/pdf/2205.11916 |
 | "Four times better" | Hook | 17.7 to 78.7 is 4.4x; 10.4 to 40.7 is 3.9x |
 
