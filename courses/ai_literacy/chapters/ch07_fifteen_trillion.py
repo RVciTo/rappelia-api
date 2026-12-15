@@ -11,6 +11,7 @@ CHAPTER = {
         "title": "Fifteen trillion word pieces",
         "videoId": "207-fifteenTrillion-EN",
         "videoURL": None,
+        "durationSeconds": 38,
         "summary": "Before it said a word, Meta's Llama 3 read over fifteen trillion word pieces from publicly available sources. This first step is pretraining: the model learns to predict the next piece, and its data decides what it can know.",
     },
     "cards": [
@@ -32,9 +33,6 @@ CHAPTER = {
         ("How many tokens was Llama 2 (2023) trained on?",
          "2 trillion tokens.",
          "Llama 3's predecessor, a single digit", L2),
-        ("How many tokens were OpenAI's GPT-3 models trained on in 2020?",
-         "300 billion tokens.",
-         "Hundreds of billions", GPT3),
         ("What is a model's knowledge cutoff?",
          "The date its training data stops. It knows nothing about events after it unless it is given new information.",
          "Think of a last page", L3),
@@ -67,7 +65,7 @@ CHAPTER = {
         {
             "name": "Pretraining: it read before it said a word",
             "link": L3,
-            "cards": [0, 1, 2, 3, 4, 7, 8, 10, 14, 15],
+            "cards": [0, 1, 2, 3, 4, 6, 7, 9, 13, 14],
             "text": (
                 "Before it said a word, this AI read over fifteen trillion word pieces. The AI is Meta's Llama 3, released on 18 "
                 "April 2024. Its model card states that it \"was pretrained on over 15 trillion tokens of data from publicly "
@@ -88,7 +86,7 @@ CHAPTER = {
         {
             "name": "From billions to trillions",
             "link": L2,
-            "cards": [2, 5, 6, 9, 11, 12],
+            "cards": [2, 5, 8, 10, 11],
             "text": (
                 "The amount of text models read has grown fast. OpenAI's GPT-3 paper (2020) says its models were trained on a "
                 "total of 300 billion tokens. Meta's Llama 2 paper (July 2023) says: \"We trained on 2 trillion tokens of data as "

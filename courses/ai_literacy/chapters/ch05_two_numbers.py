@@ -9,6 +9,7 @@ CHAPTER = {
         "title": "Two numbers: 0.8% and 34.7%",
         "videoId": "205-twoNumbers-EN",
         "videoURL": None,
+        "durationSeconds": 43,
         "summary": "In 2018, three commercial AI systems guessed whether a face was a man or a woman. Worst error rate for lighter-skinned men: 0.8%. For darker-skinned women: up to 34.7%, about one in three. Nobody coded the bias: lopsided data can mean lopsided results, and an average score can hide the gap.",
     },
     "cards": [
@@ -24,9 +25,6 @@ CHAPTER = {
         ("Whose face-analysis systems did Gender Shades test?",
          "Microsoft's, IBM's and Face++'s: three commercial systems.",
          "Three companies, one from China", GSPDF),
-        ("Who carried out the Gender Shades study?",
-         "Joy Buolamwini (MIT Media Lab) and Timnit Gebru (Microsoft Research), published in 2018.",
-         "Two researchers", GS),
         ("In the Adience face test set, what share of faces were lighter-skinned?",
          "About 86 in 100 (86.2%).",
          "A large majority", GS),
@@ -62,7 +60,7 @@ CHAPTER = {
         {
             "name": "Gender Shades: the study behind the two numbers",
             "link": GS,
-            "cards": [0, 1, 2, 4, 5, 6, 10, 14],
+            "cards": [0, 1, 2, 4, 5, 9, 13],
             "text": (
                 "Zero point eight percent. Thirty-four point seven percent. Both numbers come from Gender Shades, a 2018 study by "
                 "Joy Buolamwini (MIT Media Lab) and Timnit Gebru (Microsoft Research), published in the Proceedings of the "
@@ -84,7 +82,7 @@ CHAPTER = {
         {
             "name": "An average can hide a gap",
             "link": GSPDF,
-            "cards": [3, 7, 8, 9, 13],
+            "cards": [3, 6, 7, 8, 12],
             "text": (
                 "And an average score can hide a gap like this. The full Gender Shades paper shows how.\n\n"
                 "The balanced benchmark, the Pilot Parliaments Benchmark, holds 1,270 members of the national parliaments of "
@@ -103,7 +101,7 @@ CHAPTER = {
         {
             "name": "What happened after the audit",
             "link": AA,
-            "cards": [11, 12, 9, 13],
+            "cards": [10, 11, 8, 12],
             "text": (
                 "Did naming the results change anything? In a 2019 follow-up, Inioluwa Deborah Raji and Joy Buolamwini went back "
                 "to the same systems with the same balanced benchmark. They called the paper Actionable Auditing.\n\n"

@@ -4,7 +4,7 @@ Order: https://github.com/RVciTo/rappelia-api/issues/11 (Hervé, 15 Dec 2026).
 Branch `feat/11-ai-literacy-course`. The PR is the deck's preview: **never merge it**
 before Hervé validates the public words (merging `main` publishes to every user).
 
-## State (refreshed 15 Dec 2026)
+## State (refreshed 15 Dec 2026, content-factory `1fa007d`)
 
 Course order follows the chapter map: content-factory `courses/ai-literacy/CHAPTERS.md` on branch
 `feat/137-ai-literacy-chapters` (commit `8190a42`, https://github.com/RVciTo/content-factory/issues/137).
@@ -23,19 +23,19 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
 | 10 | ch11 | `five_words` | 211-stepByStep-EN | written, reconciled with script.json |
 | 11 | ch12 | `web_page_orders` | 212-hiddenOrders-EN | written, reconciled with script.json |
-| 12 | ch13 | `fake_president_call` | 213 | written, video pending |
-| 13 | ch14 | `detectors_human_essays` | 214 | written, video pending |
-| 14 | ch15 | `jackrabbits` | 215 | written, video pending |
-| 15 | ch16 | `who_gains_most` | 216 | written, video pending |
-| 16 | ch17 | `race_without_finishing` | 217 | written, video pending |
+| 12 | ch13 | `fake_president_call` | 213-notThePresident-EN | written, reconciled with script.json |
+| 13 | ch14 | `detectors_human_essays` | 214-humanEssays-EN | written, reconciled with script.json |
+| 14 | ch15 | `jackrabbits` | 215-jackrabbits-EN | written, reconciled with script.json |
+| 15 | ch16 | `who_gains_most` | 216-newestGainedMost-EN | written, reconciled with script.json |
+| 16 | ch17 | `race_without_finishing` | 217-neverFinished-EN | written, reconciled with script.json |
 | 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
-| 18 | ch18 | `bridge_inside` | 218 | written, video pending |
+| 18 | ch18 | `bridge_inside` | 218-bridgeInside-EN | written, reconciled with script.json |
 
 Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
 
-"Video pending": the deck follows the map's hook, example and goes-deeper facts. When
-`motion-factory/projects/<id>/script.json` lands on `feat/137-ai-literacy-chapters`, reconcile the chapter's
-wording and numbers with it, and set `videoId` to the project folder name (for example `207-...-EN`).
+All 18 videos are rendered. Chapters 207 to 218 match `motion-factory/projects/<videoId>/script.json` at
+content-factory `1fa007d`: every number and example a viewer hears or reads on screen is in the chapter's cards or
+notes, in the same words. When a script changes, reconcile the chapter again and refresh `durationSeconds`.
 
 ## How to add a chapter
 
@@ -45,19 +45,18 @@ wording and numbers with it, and set `videoId` to the project folder name (for e
 2. Read every primary source it cites; log each number in `SOURCES.md`.
 3. Add `chapters/chNN_<id>.py` (next free NN; never insert in the middle). 10 to 20 cards, 2 to 4 notes of
    150 to 400 words, one `externalLinkURL` per note, unique in the deck.
+   Set `durationSeconds` to the video's length in whole seconds (rounded), from the last row for that video
+   in content-factory `motion-factory/PRODUCTION-LOG.md`.
 4. `python3 courses/ai_literacy/build.py && python3 scripts/validate.py && bash scripts/app_decode_check.sh`
 5. Update the table above, commit, push.
 
 ## Open points for the PR review
 
-- The YouTube descriptions (content-factory) call the deck "AI Literacy Essentials", the name of the
-  older deck `ai_literacy_essentials`. This deck is "AI Literacy" (`ai_literacy_course`), as ordered. The
-  descriptions need the new name before the videos go out.
+- The YouTube descriptions and `script.json` now name the deck "AI Literacy" (content-factory `5f71f0d`).
 - The deck is in no collection yet (Explore lists it by category). Adding it to a collection is a
   separate public-words change.
 - Chapter `videoURL` stays `null` until each Short is published.
-- Chapter 3 (207): "seven times larger" and "four times more code" come from Meta's Llama 3 blog, which this
-  session could not open (scripts get HTTP 400). They are in the rendered video, so the deck keeps them,
-  attributed to Meta; a reviewer can confirm them at https://ai.meta.com/blog/meta-llama-3/ in a browser.
+- Chapter 3 (207): "seven times larger" and "four times more code" are confirmed on Meta's Llama 3 blog by QA
+  in a browser (PR 12 review); `SOURCES.md` section 7 quotes the sentence.
 - Three links refuse scripted checks but open in a browser: the OUP page of the QJE paper (403), the CourtListener
   docket (403 at the end of the run, 200 earlier) and the Meta blog (400).

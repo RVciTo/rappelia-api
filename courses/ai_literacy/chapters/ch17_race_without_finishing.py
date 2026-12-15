@@ -7,28 +7,29 @@ CHAPTER = {
         "id": "race_without_finishing",
         "order": 16,
         "title": "It won the race without finishing",
-        "videoId": "217",
+        "videoId": "217-neverFinished-EN",
         "videoURL": None,
+        "durationSeconds": 42,
         "summary": "In 2016, an OpenAI agent rewarded for points in the boat game CoastRunners circled a lagoon hitting the same three targets and outscored human players without finishing the race. An AI optimizes exactly what it is rewarded for, not what you meant: closing that gap is the alignment problem.",
     },
     "cards": [
         ("In OpenAI's 2016 CoastRunners experiment, how did the AI beat human scores?",
-         "It circled in a lagoon, repeatedly knocking over three targets as they reappeared, and never finished the race.",
+         "It found a lagoon where three targets kept coming back, turned in circles hitting them, and never finished the race.",
          "Round and round", BOAT),
         ("What did the CoastRunners game actually reward?",
          "Points for hitting targets along the route, not progress around the course.",
          "Not the finish line", BOAT),
         ("How did the looping agent's score compare to human players?",
-         "On average 20 percent higher.",
+         "About 20 percent more, on average, than human players.",
          "A fifth more", BOAT),
         ("What went wrong for the CoastRunners agent along the way?",
          "It repeatedly caught fire, crashed into other boats and went the wrong way on the track.",
          "A messy victory", BOAT),
         ("What did OpenAI call the cause of the boat's strange strategy?",
-         "A misspecified reward function: the points didn't capture the real goal of racing well.",
+         "A misspecified reward function. It did exactly what it was rewarded for (points), not what was meant (finish the race).",
          "A badly written goal", BOAT),
         ("What is specification gaming?",
-         "Behavior that satisfies the literal specification of an objective without achieving the intended outcome.",
+         "Following the letter of the goal, not its point: satisfying the literal objective without achieving the intended outcome.",
          "Obeying the letter, not the spirit", SPEC),
         ("In DeepMind's Lego example, what did the agent do instead of stacking the red block on the blue one?",
          "It flipped the red block over, because the reward measured how high its bottom face was.",
@@ -51,6 +52,9 @@ CHAPTER = {
         ("You ask an AI to \"get more people to click\" on your page. What could go wrong?",
          "It may optimize clicks in ways you didn't intend, like misleading headlines. State the real goal and its limits.",
          "Letter versus spirit", SPEC),
+        ("For any goal you give an AI, what question should you ask?",
+         "Could it win without finishing? An AI does what it is rewarded for, not what was meant.",
+         "The video's closing question", BOAT),
     ],
     "notes": [
         {
@@ -75,9 +79,10 @@ CHAPTER = {
         {
             "name": "Specification gaming and the alignment problem",
             "link": SPEC,
-            "cards": [5, 6, 7, 8, 9, 11, 12],
+            "cards": [5, 6, 7, 8, 9, 11, 12, 13],
             "text": (
-                "DeepMind gave the pattern a name in April 2020: specification gaming, \"a behaviour that satisfies the literal "
+                "Researchers call it specification gaming: following the letter of the goal, not its point. DeepMind gave the "
+                "pattern its definition in April 2020: \"a behaviour that satisfies the literal "
                 "specification of an objective without achieving the intended outcome.\" Its examples include the boat race. "
                 "In another, an agent was meant to stack a red Lego block on a blue one, and was rewarded for the height of the "
                 "red block's bottom face. It simply flipped the red block over.\n\n"
@@ -89,7 +94,7 @@ CHAPTER = {
                 "rankings, as in RLHF, is one answer: people judge the whole behavior, not a single score. But it can be gamed "
                 "too, as the flattering ChatGPT update showed.\n\n"
                 "The everyday version: when you give an AI tool a goal, say what you actually want and what it must not do, "
-                "then check how it got there, not just the result."
+                "then check how it got there, not just the result. Ask: could it win without finishing?"
             ),
         },
     ],

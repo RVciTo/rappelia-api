@@ -9,6 +9,7 @@ CHAPTER = {
         "title": "A web page can give your AI orders",
         "videoId": "212-hiddenOrders-EN",
         "videoURL": None,
+        "durationSeconds": 39,
         "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection.",
     },
     "cards": [
@@ -28,7 +29,7 @@ CHAPTER = {
          "That they had won a free Amazon gift card, with a link to claim it: a phishing scam.",
          "A prize that isn't real", GRESHAKEPDF),
         ("According to Greshake and colleagues, what line do AI-integrated apps blur?",
-         "The line between data and instructions.",
+         "The line between data and instructions: the AI can't reliably tell the page's text from your request.",
          "What it reads versus what it obeys", GRESHAKE),
         ("What is direct prompt injection?",
          "When what the user types directly changes the model's behavior in unintended ways.",
@@ -54,9 +55,9 @@ CHAPTER = {
         ("After a chatbot reads a web page for you, it suggests a link to \"claim a reward\". What should you do?",
          "Treat it as unverified, possibly planted by the page. Don't click or enter details; check the source yourself.",
          "Who wrote that suggestion?", GRESHAKEPDF),
-        ("Before your AI assistant reads a web page for you, what question should you ask?",
-         "Who else is giving it orders? Anything on the page can carry instructions the AI may follow.",
-         "The video's closing question", GRESHAKE),
+        ("When an AI reads a web page for you, what should you check?",
+         "What it does next. Anything on the page can carry instructions the AI may follow.",
+         "The video's closing advice", GRESHAKE),
     ],
     "notes": [
         {

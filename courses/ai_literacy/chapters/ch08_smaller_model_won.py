@@ -8,6 +8,7 @@ CHAPTER = {
         "title": "A model 100 times smaller won",
         "videoId": "208-hundredTimesSmaller-EN",
         "videoURL": None,
+        "durationSeconds": 44,
         "summary": "In 2022, people preferred the answers of OpenAI's 1.3B-parameter InstructGPT to those of the 175B-parameter GPT-3, despite it having 100x fewer parameters. The difference was training on human feedback (RLHF), which shapes how useful a model feels more than its size does.",
     },
     "cards": [

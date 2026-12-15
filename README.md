@@ -176,6 +176,7 @@ Top-level, next to `cards` and `sampleIdeas`:
     "title": "Your chatbot isn't answering, it's predicting",
     "videoId": "201-nextWord-EN",
     "videoURL": null,
+    "durationSeconds": 42,
     "summary": "A chatbot doesn't look up an answer: it predicts. ..."
   }
 ]
@@ -188,6 +189,7 @@ Top-level, next to `cards` and `sampleIdeas`:
 | `title`    | `string`         |    ✅    | User-facing chapter title, in the deck's language. |
 | `videoId`  | `string`         |    ✅    | The video's production id in content-factory (`motion-factory/projects/<videoId>`), for traceability. Not user-facing. |
 | `videoURL` | `string \| null` |    ✅    | Full `https://` URL of the published video, or `null` until it is published. The key is always present. |
+| `durationSeconds` | `int`     |    ❌    | Length of the rendered video in whole seconds (rounded), from content-factory `motion-factory/PRODUCTION-LOG.md`, last row for that video. The app reads it as an optional `Int`. |
 | `summary`  | `string`         |    ✅    | 1 to 3 sentences, user-facing: the chapter's one idea, in the video's words. |
 
 Every card and every idea in a chaptered deck carries `"chapterId": "<chapter id>"`,

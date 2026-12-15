@@ -72,6 +72,9 @@ def check_chapters(d, sid, errors):
                 errors.append(f'{sid} chapter[{k}]: {key} must be a non-empty string')
         if not is_url_or_none(ch.get('videoURL')):
             errors.append(f'{sid} chapter[{k}]: videoURL must be null or an https URL')
+        dur = ch.get('durationSeconds')
+        if dur is not None and (not isinstance(dur, int) or isinstance(dur, bool) or dur <= 0):
+            errors.append(f'{sid} chapter[{k}]: durationSeconds must be a positive integer, got {dur!r}')
     for j, c in enumerate(cards):
         if c.get('chapterId') not in ids:
             errors.append(f'{sid} card[{j}]: chapterId {c.get("chapterId")!r} is not a chapter id')

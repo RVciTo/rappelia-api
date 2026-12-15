@@ -9,6 +9,7 @@ CHAPTER = {
         "title": "Six court cases that never existed",
         "videoId": "202-sixCases-EN",
         "videoURL": None,
+        "durationSeconds": 42,
         "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source.",
     },
     "cards": [

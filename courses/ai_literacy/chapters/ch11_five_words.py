@@ -8,6 +8,7 @@ CHAPTER = {
         "title": "Five words that improved its math",
         "videoId": "211-stepByStep-EN",
         "videoURL": None,
+        "durationSeconds": 41,
         "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable.",
     },
     "cards": [
@@ -27,7 +28,7 @@ CHAPTER = {
          "No. The researchers found similar gains on Google's 540B-parameter PaLM model.",
          "Another company's giant", KOJIMA),
         ("What is this technique called?",
-         "Zero-shot chain of thought (Zero-shot-CoT).",
+         "Zero-shot chain of thought (Zero-shot-CoT): working it out in steps, with no worked examples given.",
          "A chain, with no examples", KOJIMA),
         ("In \"zero-shot chain of thought\", what does \"zero-shot\" mean?",
          "No worked examples are given to the model: only the question and the phrase.",

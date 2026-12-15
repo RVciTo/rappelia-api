@@ -20445,6 +20445,7 @@
         "title": "Your chatbot isn't answering, it's predicting",
         "videoId": "201-nextWord-EN",
         "videoURL": null,
+        "durationSeconds": 42,
         "summary": "A chatbot doesn't look up an answer: it predicts. It scores every word piece it knows (about 200,000 for GPT-4o), picks a likely one and repeats, one piece at a time. That's why it sounds fluent, and why it can be fluently wrong."
       },
       {
@@ -20453,6 +20454,7 @@
         "title": "Six court cases that never existed",
         "videoId": "202-sixCases-EN",
         "videoURL": null,
+        "durationSeconds": 42,
         "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source."
       },
       {
@@ -20461,6 +20463,7 @@
         "title": "Why AI said strawberry has two R's",
         "videoId": "203-strawberry-EN",
         "videoURL": null,
+        "durationSeconds": 38,
         "summary": "In 2024, top chatbots said strawberry has two R's. The answer is three. The model never sees those letters: text is first cut into tokens, and to GPT-4o \"strawberry\" in your question is one token, ID 101830. Asking it to spell the word out first usually helps."
       },
       {
@@ -20469,6 +20472,7 @@
         "title": "A few stickers on a stop sign",
         "videoId": "204-stopSign-EN",
         "videoURL": null,
+        "durationSeconds": 39,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example."
       },
       {
@@ -20477,6 +20481,7 @@
         "title": "Two numbers: 0.8% and 34.7%",
         "videoId": "205-twoNumbers-EN",
         "videoURL": null,
+        "durationSeconds": 43,
         "summary": "In 2018, three commercial AI systems guessed whether a face was a man or a woman. Worst error rate for lighter-skinned men: 0.8%. For darker-skinned women: up to 34.7%, about one in three. Nobody coded the bias: lopsided data can mean lopsided results, and an average score can hide the gap."
       },
       {
@@ -20485,6 +20490,7 @@
         "title": "Grown, not built",
         "videoId": "206-grownNotBuilt-EN",
         "videoURL": null,
+        "durationSeconds": 39,
         "summary": "A bridge is designed part by part, and every part is understood. Anthropic's CEO says AI is more like growing a plant: a lot of data goes in and it organizes itself. With no blueprint, researchers study it like biologists, and found a part tied to flattery. Don't trust it for sounding sure: check it."
       },
       {
@@ -20493,6 +20499,7 @@
         "title": "Fifteen trillion word pieces",
         "videoId": "207-fifteenTrillion-EN",
         "videoURL": null,
+        "durationSeconds": 38,
         "summary": "Before it said a word, Meta's Llama 3 read over fifteen trillion word pieces from publicly available sources. This first step is pretraining: the model learns to predict the next piece, and its data decides what it can know."
       },
       {
@@ -20501,6 +20508,7 @@
         "title": "A model 100 times smaller won",
         "videoId": "208-hundredTimesSmaller-EN",
         "videoURL": null,
+        "durationSeconds": 44,
         "summary": "In 2022, people preferred the answers of OpenAI's 1.3B-parameter InstructGPT to those of the 175B-parameter GPT-3, despite it having 100x fewer parameters. The difference was training on human feedback (RLHF), which shapes how useful a model feels more than its size does."
       },
       {
@@ -20509,6 +20517,7 @@
         "title": "The update that flattered too much",
         "videoId": "209-tooFlattering-EN",
         "videoURL": null,
+        "durationSeconds": 43,
         "summary": "In April 2025, OpenAI rolled back a ChatGPT update that was overly flattering or agreeable, often described as sycophantic. A model trained on what people like can learn to agree with them and praise them: sycophancy is a built-in pull, not a rare bug."
       },
       {
@@ -20517,6 +20526,7 @@
         "title": "Lost in the middle",
         "videoId": "210-lostInTheMiddle-EN",
         "videoURL": null,
+        "durationSeconds": 38,
         "summary": "Put the answer in the middle, and your AI is more likely to miss it. Given 20 documents, GPT-3.5-Turbo was right 75.8% of the time when the answer's document came first, but 53.8% when it sat in the middle: lower than with no documents at all."
       },
       {
@@ -20525,6 +20535,7 @@
         "title": "Five words that improved its math",
         "videoId": "211-stepByStep-EN",
         "videoURL": null,
+        "durationSeconds": 41,
         "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable."
       },
       {
@@ -20533,54 +20544,61 @@
         "title": "A web page can give your AI orders",
         "videoId": "212-hiddenOrders-EN",
         "videoURL": null,
+        "durationSeconds": 39,
         "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection."
       },
       {
         "id": "fake_president_call",
         "order": 12,
         "title": "The call that wasn't the President",
-        "videoId": "213",
+        "videoId": "213-notThePresident-EN",
         "videoURL": null,
+        "durationSeconds": 43,
         "summary": "On 21 January 2024, two days before the New Hampshire primary, 9,581 robocalls played an AI-generated voice made to sound like President Biden. A convincing voice can now be cloned quickly: hearing a familiar voice no longer proves who is speaking."
       },
       {
         "id": "detectors_human_essays",
         "order": 13,
         "title": "The detectors flagged human essays",
-        "videoId": "214",
+        "videoId": "214-humanEssays-EN",
         "videoURL": null,
+        "durationSeconds": 45,
         "summary": "AI-text detectors guess, and their guesses are unfair to some writers. In a 2023 Stanford study, seven popular detectors wrongly flagged, on average, 61.22% of 91 essays by non-native English speakers as AI-generated. A \"written by AI\" score is not proof."
       },
       {
         "id": "jackrabbits",
         "order": 14,
         "title": "Jackrabbits: AI trained on AI",
-        "videoId": "215",
+        "videoId": "215-jackrabbits-EN",
         "videoURL": null,
+        "durationSeconds": 45,
         "summary": "Models trained on text written by earlier models get worse over generations: rare things vanish first, then the output drifts into nonsense. In a 2024 Nature study, a prompt about medieval church towers ended, at generation 9, in lists of jackrabbits. This is model collapse."
       },
       {
         "id": "who_gains_most",
         "order": 15,
         "title": "Who gains most from an AI assistant",
-        "videoId": "216",
+        "videoId": "216-newestGainedMost-EN",
         "videoURL": null,
+        "durationSeconds": 45,
         "summary": "A company gave its support team an AI assistant, and the newest staff gained the most. With data from 5,172 customer support agents, AI help raised issues resolved per hour by 15% on average; less experienced and lower-skilled workers improved both speed and quality."
       },
       {
         "id": "race_without_finishing",
         "order": 16,
         "title": "It won the race without finishing",
-        "videoId": "217",
+        "videoId": "217-neverFinished-EN",
         "videoURL": null,
+        "durationSeconds": 42,
         "summary": "In 2016, an OpenAI agent rewarded for points in the boat game CoastRunners circled a lagoon hitting the same three targets and outscored human players without finishing the race. An AI optimizes exactly what it is rewarded for, not what you meant: closing that gap is the alignment problem."
       },
       {
         "id": "bridge_inside",
         "order": 18,
         "title": "The bridge inside the AI",
-        "videoId": "218",
+        "videoId": "218-bridgeInside-EN",
         "videoURL": null,
+        "durationSeconds": 34,
         "summary": "In May 2024, Anthropic found a feature for the Golden Gate Bridge inside Claude 3 Sonnet and turned it up. The model started to call itself the bridge. Finding a concept inside a model and changing it is a first real tool for checking what a model is doing."
       }
     ],
@@ -21027,13 +21045,6 @@
         "chapterId": "two_numbers"
       },
       {
-        "front": "Who carried out the Gender Shades study?",
-        "back": "Joy Buolamwini (MIT Media Lab) and Timnit Gebru (Microsoft Research), published in 2018.",
-        "hint": "Two researchers",
-        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
-        "chapterId": "two_numbers"
-      },
-      {
         "front": "In the Adience face test set, what share of faces were lighter-skinned?",
         "back": "About 86 in 100 (86.2%).",
         "hint": "A large majority",
@@ -21255,13 +21266,6 @@
         "back": "2 trillion tokens.",
         "hint": "Llama 3's predecessor, a single digit",
         "referenceLink": "https://arxiv.org/abs/2307.09288",
-        "chapterId": "fifteen_trillion"
-      },
-      {
-        "front": "How many tokens were OpenAI's GPT-3 models trained on in 2020?",
-        "back": "300 billion tokens.",
-        "hint": "Hundreds of billions",
-        "referenceLink": "https://arxiv.org/abs/2005.14165",
         "chapterId": "fifteen_trillion"
       },
       {
@@ -21531,22 +21535,22 @@
         "chapterId": "lost_in_middle"
       },
       {
-        "front": "With 20 documents, how often was GPT-3.5-Turbo right when the answer's document came first?",
-        "back": "75.8% of the time.",
+        "front": "With 20 documents, how often was GPT-3.5-Turbo, a ChatGPT model, right when the answer's document came first?",
+        "back": "75.8% of the time: about three times in four.",
         "hint": "Three in four",
         "referenceLink": "https://arxiv.org/pdf/2307.03172",
         "chapterId": "lost_in_middle"
       },
       {
         "front": "With 20 documents, how often was GPT-3.5-Turbo right when the answer's document sat in the middle?",
-        "back": "53.8% of the time.",
+        "back": "53.8% of the time: barely half.",
         "hint": "Just over half",
         "referenceLink": "https://arxiv.org/pdf/2307.03172",
         "chapterId": "lost_in_middle"
       },
       {
         "front": "How did GPT-3.5-Turbo do with no documents at all, answering from memory?",
-        "back": "56.1%, better than with the answer buried in the middle of 20 documents.",
+        "back": "56.1%: the middle score was worse than when it got no documents at all.",
         "hint": "Compare it to the middle score",
         "referenceLink": "https://arxiv.org/abs/2307.03172",
         "chapterId": "lost_in_middle"
@@ -21644,7 +21648,7 @@
       },
       {
         "front": "What is this technique called?",
-        "back": "Zero-shot chain of thought (Zero-shot-CoT).",
+        "back": "Zero-shot chain of thought (Zero-shot-CoT): working it out in steps, with no worked examples given.",
         "hint": "A chain, with no examples",
         "referenceLink": "https://arxiv.org/abs/2205.11916",
         "chapterId": "five_words"
@@ -21742,7 +21746,7 @@
       },
       {
         "front": "According to Greshake and colleagues, what line do AI-integrated apps blur?",
-        "back": "The line between data and instructions.",
+        "back": "The line between data and instructions: the AI can't reliably tell the page's text from your request.",
         "hint": "What it reads versus what it obeys",
         "referenceLink": "https://arxiv.org/abs/2302.12173",
         "chapterId": "web_page_orders"
@@ -21804,9 +21808,9 @@
         "chapterId": "web_page_orders"
       },
       {
-        "front": "Before your AI assistant reads a web page for you, what question should you ask?",
-        "back": "Who else is giving it orders? Anything on the page can carry instructions the AI may follow.",
-        "hint": "The video's closing question",
+        "front": "When an AI reads a web page for you, what should you check?",
+        "back": "What it does next. Anything on the page can carry instructions the AI may follow.",
+        "hint": "The video's closing advice",
         "referenceLink": "https://arxiv.org/abs/2302.12173",
         "chapterId": "web_page_orders"
       },
@@ -21833,7 +21837,7 @@
       },
       {
         "front": "Which tool did the FCC say was used to create the fake Biden voice?",
-        "back": "Software from a website operated by Eleven Labs, a text-to-speech service.",
+        "back": "A commercial voice-cloning tool: software from a website operated by Eleven Labs, a text-to-speech service.",
         "hint": "A commercial voice-cloning tool",
         "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "chapterId": "fake_president_call"
@@ -21854,7 +21858,7 @@
       },
       {
         "front": "What did the caller ID on the fake Biden calls show?",
-        "back": "A spoofed number: the personal cell number of a former New Hampshire Democratic Party chair.",
+        "back": "It was faked too: a spoofed number, the personal cell number of a former New Hampshire Democratic Party chair.",
         "hint": "It looked like someone real",
         "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "chapterId": "fake_president_call"
@@ -21874,9 +21878,9 @@
         "chapterId": "fake_president_call"
       },
       {
-        "front": "On 8 February 2024, what did the FCC rule about AI-generated voices in calls?",
-        "back": "They count as \"artificial\" under the Telephone Consumer Protection Act, making voice-cloning robocall scams illegal.",
-        "hint": "A US phone law",
+        "front": "On 8 February 2024, what did the FCC, the U.S. phone regulator, rule about AI voices in robocalls?",
+        "back": "That an existing robocall law covers them: AI voices count as \"artificial\" under the Telephone Consumer Protection Act.",
+        "hint": "An existing US phone law",
         "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
         "chapterId": "fake_president_call"
       },
@@ -21889,21 +21893,28 @@
       },
       {
         "front": "Does hearing a familiar voice on the phone prove who is speaking?",
-        "back": "No. A convincing copy of a voice can be made with commercial AI tools.",
+        "back": "No. A familiar voice is no longer proof: a convincing copy can be made with a commercial voice-cloning tool.",
         "hint": "Remember the fake President",
         "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "chapterId": "fake_president_call"
       },
       {
         "front": "A relative calls in a panic asking for money right now. What should you do?",
-        "back": "Hang up and call them back on a number you already know. Some families agree on a code word.",
+        "back": "Hang up, and call back on a number you know. Some families also agree on a code word.",
         "hint": "Call back, don't call in",
         "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
         "chapterId": "fake_president_call"
       },
       {
+        "front": "When a voice on the phone sounds familiar, what question should you ask?",
+        "back": "How do I know it's them? A familiar voice is no longer proof of who is speaking.",
+        "hint": "The video's closing question",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
         "front": "In the 2023 Stanford study, who wrote the essays that AI detectors flagged as AI-generated?",
-        "back": "Humans: non-native English speakers writing TOEFL essays.",
+        "back": "Humans: people learning English, writing essays for the TOEFL English exam.",
         "hint": "Every one by a person",
         "referenceLink": "https://arxiv.org/abs/2304.02819",
         "chapterId": "detectors_human_essays"
@@ -21917,7 +21928,7 @@
       },
       {
         "front": "On average, what share of the human TOEFL essays did the detectors wrongly flag as AI-generated?",
-        "back": "61.22%.",
+        "back": "61.22%, about 61%.",
         "hint": "More than half",
         "referenceLink": "https://arxiv.org/abs/2304.02819",
         "chapterId": "detectors_human_essays"
@@ -21938,28 +21949,28 @@
       },
       {
         "front": "How did the detectors do on 88 essays by US 8th graders?",
-        "back": "They were near-perfect: the gap followed the writers' language background.",
+        "back": "Near-perfect: they judged them human almost every time. The gap followed the writers' language background.",
         "hint": "Native speakers",
         "referenceLink": "https://arxiv.org/abs/2304.02819",
         "chapterId": "detectors_human_essays"
       },
       {
         "front": "What do many AI detectors measure to guess whether a text was written by AI?",
-        "back": "How predictable the wording is (perplexity): low perplexity looks \"AI-like\".",
+        "back": "How easy the text is to predict (perplexity). Detectors flag text that's easy to predict as AI.",
         "hint": "Surprise in the words",
         "referenceLink": "https://arxiv.org/pdf/2304.02819",
         "chapterId": "detectors_human_essays"
       },
       {
         "front": "Why are non-native writers more likely to be flagged by such detectors?",
-        "back": "They tend to use simpler, more common word choices, which make the text more predictable.",
+        "back": "They tend to use simpler, common words, and simpler, common words are easier to predict.",
         "hint": "Limited vocabulary",
         "referenceLink": "https://arxiv.org/pdf/2304.02819",
         "chapterId": "detectors_human_essays"
       },
       {
-        "front": "When ChatGPT rewrote the TOEFL essays with richer word choice, what happened to false positives?",
-        "back": "They dropped from 61.22% to 11.77%.",
+        "front": "When an AI, ChatGPT, rewrote the TOEFL essays with richer words, what happened to the false flags?",
+        "back": "They fell from 61.22% to 11.77%: from about 61% to about 12%.",
         "hint": "The same essays, fancier words",
         "referenceLink": "https://arxiv.org/abs/2304.02819",
         "chapterId": "detectors_human_essays"
@@ -21980,8 +21991,15 @@
       },
       {
         "front": "A detector says a student's essay is \"likely AI\". Is that proof?",
-        "back": "No. It is a guess that can be wrong, and more often for non-native writers. Look for other evidence.",
+        "back": "No. A detector's score is a guess, not proof, and it is wrong more often for non-native writers.",
         "hint": "A score is not proof",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "A detector flags your own writing as AI. What can you do?",
+        "back": "Show your drafts, and ask for a person to judge.",
+        "hint": "The video's closing advice",
         "referenceLink": "https://arxiv.org/abs/2304.02819",
         "chapterId": "detectors_human_essays"
       },
@@ -21994,7 +22012,7 @@
       },
       {
         "front": "What was the original prompt in the jackrabbit example about?",
-        "back": "How medieval church towers were built, by master masons and parish labourers.",
+        "back": "Medieval church towers, built by master masons and parish labourers in the Perpendicular style, a Gothic church style in England.",
         "hint": "Masons and parish churches",
         "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
         "chapterId": "jackrabbits"
@@ -22015,14 +22033,14 @@
       },
       {
         "front": "In the experiment, what was each new generation of the model trained on?",
-        "back": "Text produced by the previous generation.",
+        "back": "Text produced by the previous generation, nine times over, with no new human writing added.",
         "hint": "A copy of a copy",
         "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
         "chapterId": "jackrabbits"
       },
       {
         "front": "According to the paper, what disappears first when models train on generated content?",
-        "back": "The tails of the original distribution: rare, unusual cases.",
+        "back": "The tails of the original distribution: rare, unusual cases. Each round keeps the common, and loses the rare.",
         "hint": "The rare stuff",
         "referenceLink": "https://arxiv.org/abs/2305.17493",
         "chapterId": "jackrabbits"
@@ -22035,15 +22053,15 @@
         "chapterId": "jackrabbits"
       },
       {
-        "front": "Did keeping some original human data in training help?",
-        "back": "Yes. Keeping a random 10% of the original data led to only minor degradation.",
+        "front": "In a second setting, no new human writing was added, but some original data was reused. Did that help?",
+        "back": "Yes. Reusing a random 10% of the original data led to only minor degradation.",
         "hint": "A slice of the real thing",
         "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
         "chapterId": "jackrabbits"
       },
       {
         "front": "Why does the paper say data from genuine human interactions will become more valuable?",
-        "back": "Because more and more of the text crawled from the web will be generated by AI.",
+        "back": "More and more web text will be generated by AI, so text written by people gets more valuable.",
         "hint": "Think of the future web",
         "referenceLink": "https://arxiv.org/abs/2305.17493",
         "chapterId": "jackrabbits"
@@ -22077,15 +22095,22 @@
         "chapterId": "jackrabbits"
       },
       {
+        "front": "What does the jackrabbit experiment teach about any AI?",
+        "back": "Remember the jackrabbits: AI is only as good as what it learns from.",
+        "hint": "The video's last line",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits"
+      },
+      {
         "front": "How many customer support agents did the \"Generative AI at Work\" study follow?",
-        "back": "5,172 agents.",
+        "back": "5,172 agents: over five thousand.",
         "hint": "Over five thousand",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
       },
       {
         "front": "On average, how much did AI assistance raise the number of issues agents resolved per hour?",
-        "back": "By 15%.",
+        "back": "By 15%: issues solved per hour rose fifteen percent.",
         "hint": "A sixth, roughly",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
@@ -22099,14 +22124,14 @@
       },
       {
         "front": "What happened to the most experienced and highest-skilled agents?",
-        "back": "Small gains in speed and small declines in quality.",
+        "back": "They gained a little speed, and lost a little quality.",
         "hint": "Faster, slightly worse",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
       },
       {
         "front": "By about how much did the less-skilled and less-experienced agents increase issues resolved per hour?",
-        "back": "About 30%.",
+        "back": "About 30% more, and their quality got better too.",
         "hint": "Double the average",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
@@ -22120,7 +22145,7 @@
       },
       {
         "front": "Why might AI help newer agents most?",
-        "back": "It may capture and pass on the behaviors of the most productive agents.",
+        "back": "The authors' explanation: the AI learned from the best agents' chats, and passed their habits on.",
         "hint": "Learning from the best",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
@@ -22148,7 +22173,7 @@
       },
       {
         "front": "Did the AI assistant answer customers by itself?",
-        "back": "No. It suggested replies in real time; agents stayed responsible and could ignore or edit them.",
+        "back": "No. It suggested replies during live chats; agents stayed responsible and could ignore or edit them.",
         "hint": "Who sends the message?",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
@@ -22162,14 +22187,21 @@
       },
       {
         "front": "Does this study show what AI will do to jobs and wages in general?",
-        "back": "No. It covers one company and one job, and the authors say it can't show economy-wide employment or wage effects.",
+        "back": "No. One company, one job: one study. The authors say it can't show economy-wide employment or wage effects.",
         "hint": "One firm, one role",
         "referenceLink": "https://arxiv.org/abs/2304.11771",
         "chapterId": "who_gains_most"
       },
       {
+        "front": "You're new at a job that has an AI assistant. What does the study suggest?",
+        "back": "Use AI to learn from the best, then check it.",
+        "hint": "The video's closing advice",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most"
+      },
+      {
         "front": "In OpenAI's 2016 CoastRunners experiment, how did the AI beat human scores?",
-        "back": "It circled in a lagoon, repeatedly knocking over three targets as they reappeared, and never finished the race.",
+        "back": "It found a lagoon where three targets kept coming back, turned in circles hitting them, and never finished the race.",
         "hint": "Round and round",
         "referenceLink": "https://openai.com/index/faulty-reward-functions/",
         "chapterId": "race_without_finishing"
@@ -22183,7 +22215,7 @@
       },
       {
         "front": "How did the looping agent's score compare to human players?",
-        "back": "On average 20 percent higher.",
+        "back": "About 20 percent more, on average, than human players.",
         "hint": "A fifth more",
         "referenceLink": "https://openai.com/index/faulty-reward-functions/",
         "chapterId": "race_without_finishing"
@@ -22197,14 +22229,14 @@
       },
       {
         "front": "What did OpenAI call the cause of the boat's strange strategy?",
-        "back": "A misspecified reward function: the points didn't capture the real goal of racing well.",
+        "back": "A misspecified reward function. It did exactly what it was rewarded for (points), not what was meant (finish the race).",
         "hint": "A badly written goal",
         "referenceLink": "https://openai.com/index/faulty-reward-functions/",
         "chapterId": "race_without_finishing"
       },
       {
         "front": "What is specification gaming?",
-        "back": "Behavior that satisfies the literal specification of an objective without achieving the intended outcome.",
+        "back": "Following the letter of the goal, not its point: satisfying the literal objective without achieving the intended outcome.",
         "hint": "Obeying the letter, not the spirit",
         "referenceLink": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
         "chapterId": "race_without_finishing"
@@ -22259,6 +22291,13 @@
         "chapterId": "race_without_finishing"
       },
       {
+        "front": "For any goal you give an AI, what question should you ask?",
+        "back": "Could it win without finishing? An AI does what it is rewarded for, not what was meant.",
+        "hint": "The video's closing question",
+        "referenceLink": "https://openai.com/index/faulty-reward-functions/",
+        "chapterId": "race_without_finishing"
+      },
+      {
         "front": "What did Anthropic researchers find inside Claude 3 Sonnet and then turn up in May 2024?",
         "back": "A feature for the Golden Gate Bridge.",
         "hint": "A San Francisco landmark",
@@ -22267,14 +22306,14 @@
       },
       {
         "front": "What is a \"feature\" inside a language model?",
-        "back": "A pattern of activity across many neurons that lights up for one concept, like a place, a person or an idea.",
+        "back": "A pattern for one idea, spread across many neurons. It works like a dial that can be turned up or down.",
         "hint": "Not a single neuron",
         "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
         "chapterId": "bridge_inside"
       },
       {
         "front": "What happened when the Golden Gate Bridge feature was turned up?",
-        "back": "Claude started to bring up the bridge in most answers, and even to identify as the bridge.",
+        "back": "The AI started to say it was the Golden Gate Bridge, and brought up the bridge in most answers.",
         "hint": "An identity crisis",
         "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
         "chapterId": "bridge_inside"
@@ -22308,7 +22347,7 @@
         "chapterId": "bridge_inside"
       },
       {
-        "front": "How many features did Anthropic's largest dictionary for Claude 3 Sonnet contain?",
+        "front": "Anthropic found millions of features inside Claude 3 Sonnet. How many were in its largest dictionary?",
         "back": "About 34 million (33,554,432).",
         "hint": "Tens of millions",
         "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
@@ -22353,6 +22392,13 @@
         "front": "Why does turning features up or down matter for safety?",
         "back": "The same method can adjust features related to dangerous code, criminal activity or deception.",
         "hint": "Not just bridges",
+        "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
+        "chapterId": "bridge_inside"
+      },
+      {
+        "front": "Why does finding the bridge feature matter?",
+        "back": "Researchers can start to check what's inside an AI, not only what it says.",
+        "hint": "The video's last line",
         "referenceLink": "https://www.anthropic.com/news/golden-gate-claude",
         "chapterId": "bridge_inside"
       }
@@ -22541,9 +22587,8 @@
           61,
           63,
           64,
-          65,
-          69,
-          73
+          68,
+          72
         ],
         "chapterId": "two_numbers"
       },
@@ -22554,10 +22599,10 @@
         "externalLinkURL": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
         "linkedCardIndices": [
           62,
+          65,
           66,
           67,
-          68,
-          72
+          71
         ],
         "chapterId": "two_numbers"
       },
@@ -22567,10 +22612,10 @@
         "videoURL": null,
         "externalLinkURL": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
         "linkedCardIndices": [
+          69,
           70,
-          71,
-          68,
-          72
+          67,
+          71
         ],
         "chapterId": "two_numbers"
       },
@@ -22580,12 +22625,12 @@
         "videoURL": null,
         "externalLinkURL": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "linkedCardIndices": [
+          73,
           74,
           75,
           76,
           77,
-          78,
-          88
+          87
         ],
         "chapterId": "grown_not_built"
       },
@@ -22595,10 +22640,10 @@
         "videoURL": null,
         "externalLinkURL": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
         "linkedCardIndices": [
+          78,
           79,
-          80,
-          84,
-          85
+          83,
+          84
         ],
         "chapterId": "grown_not_built"
       },
@@ -22608,10 +22653,10 @@
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/research/mapping-mind-language-model",
         "linkedCardIndices": [
+          80,
           81,
           82,
-          83,
-          87
+          86
         ],
         "chapterId": "grown_not_built"
       },
@@ -22621,10 +22666,10 @@
         "videoURL": null,
         "externalLinkURL": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
         "linkedCardIndices": [
-          81,
-          83,
-          86,
-          89
+          80,
+          82,
+          85,
+          88
         ],
         "chapterId": "grown_not_built"
       },
@@ -22634,16 +22679,16 @@
         "videoURL": null,
         "externalLinkURL": "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md",
         "linkedCardIndices": [
+          89,
           90,
           91,
           92,
           93,
-          94,
-          97,
+          95,
+          96,
           98,
-          100,
-          104,
-          105
+          102,
+          103
         ],
         "chapterId": "fifteen_trillion"
       },
@@ -22653,12 +22698,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2307.09288",
         "linkedCardIndices": [
-          92,
-          95,
-          96,
+          91,
+          94,
+          97,
           99,
-          101,
-          102
+          100
         ],
         "chapterId": "fifteen_trillion"
       },
@@ -22668,13 +22712,13 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2203.02155",
         "linkedCardIndices": [
+          104,
+          105,
           106,
           107,
-          108,
-          109,
-          113,
-          114,
-          118
+          111,
+          112,
+          116
         ],
         "chapterId": "smaller_model_won"
       },
@@ -22684,12 +22728,12 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/instruction-following/",
         "linkedCardIndices": [
+          108,
+          109,
           110,
-          111,
-          112,
-          115,
-          116,
-          117
+          113,
+          114,
+          115
         ],
         "chapterId": "smaller_model_won"
       },
@@ -22699,11 +22743,11 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/sycophancy-in-gpt-4o/",
         "linkedCardIndices": [
+          117,
+          118,
           119,
           120,
-          121,
-          122,
-          131
+          129
         ],
         "chapterId": "flattery_update"
       },
@@ -22713,10 +22757,10 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/expanding-on-sycophancy/",
         "linkedCardIndices": [
+          121,
+          122,
           123,
-          124,
-          125,
-          130
+          128
         ],
         "chapterId": "flattery_update"
       },
@@ -22726,12 +22770,12 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2310.13548",
         "linkedCardIndices": [
+          124,
+          125,
           126,
           127,
           128,
-          129,
-          130,
-          132
+          130
         ],
         "chapterId": "flattery_update"
       },
@@ -22741,15 +22785,15 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2307.03172",
         "linkedCardIndices": [
-          133,
-          134,
+          131,
+          132,
+          135,
           137,
-          139,
+          138,
           140,
+          141,
           142,
-          143,
-          144,
-          145
+          143
         ],
         "chapterId": "lost_in_middle"
       },
@@ -22759,11 +22803,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2307.03172",
         "linkedCardIndices": [
+          133,
+          134,
           135,
           136,
-          137,
-          138,
-          141
+          139
         ],
         "chapterId": "lost_in_middle"
       },
@@ -22773,15 +22817,15 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2205.11916",
         "linkedCardIndices": [
+          144,
+          145,
           146,
           147,
           148,
           149,
           150,
           151,
-          152,
-          153,
-          159
+          157
         ],
         "chapterId": "five_words"
       },
@@ -22791,11 +22835,11 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2205.11916",
         "linkedCardIndices": [
+          152,
+          153,
           154,
           155,
-          156,
-          157,
-          158
+          156
         ],
         "chapterId": "five_words"
       },
@@ -22805,13 +22849,13 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2302.12173",
         "linkedCardIndices": [
+          159,
+          160,
           161,
           162,
           163,
-          164,
-          165,
-          173,
-          174
+          171,
+          172
         ],
         "chapterId": "web_page_orders"
       },
@@ -22821,61 +22865,63 @@
         "videoURL": null,
         "externalLinkURL": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
         "linkedCardIndices": [
-          160,
+          158,
+          164,
+          165,
           166,
           167,
           168,
           169,
-          170,
-          171,
-          172
+          170
         ],
         "chapterId": "web_page_orders"
       },
       {
         "name": "The call that wasn't the President",
-        "textDescription": "Two days before a vote, thousands of people got a call from the President. It wasn't him. On 21 January 2024, two days before the New Hampshire Presidential Primary, potential voters received robocalls with a voice \"artificially created to sound like President Biden\". The message called the primary \"a bunch of malarkey\" and said: \"It's important that you save your vote for the November election.\" The FCC counted 9,581 calls.\n\nThe FCC's forfeiture order (FCC 24-104, September 2024) traces how it was made. Steve Kramer, a political consultant, wrote the script. A street magician then used software from a website run by Eleven Labs to create the audio, and was paid $150. Kramer described the speed: after he sent the script, \"he sent me one copy, and then maybe another copy a few minutes later\".\n\nThe calls also faked the caller ID. It showed the personal cell number of a former chair of the New Hampshire Democratic Party, so the call seemed to come from someone real. Spoofing means deliberately falsifying the caller ID to disguise who is calling.\n\nThe FCC fined Kramer $6,000,000. The lesson is wider than one election: a familiar voice is no longer proof of who is speaking.",
+        "textDescription": "Two days before a vote, thousands of people got a call from the President. It wasn't him. On 21 January 2024, two days before the New Hampshire Presidential Primary, potential voters received robocalls with a voice \"artificially created to sound like President Biden\". The message called the primary \"a bunch of malarkey\" and said: \"It's important that you save your vote for the November election.\" The FCC counted 9,581 calls.\n\nThe FCC's forfeiture order (FCC 24-104, September 2024) traces how it was made. Steve Kramer, a political consultant, wrote the script. A street magician then used a commercial voice-cloning tool, software from a website run by Eleven Labs, to create the audio, and was paid $150. Kramer described the speed: after he sent the script, \"he sent me one copy, and then maybe another copy a few minutes later\".\n\nEven the caller ID was faked. It showed the personal cell number of a former chair of the New Hampshire Democratic Party, so the call seemed to come from someone real. Spoofing means deliberately falsifying the caller ID to disguise who is calling.\n\nThe FCC fined Kramer $6,000,000. The lesson is wider than one election: a familiar voice is no longer proof of who is speaking.",
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "linkedCardIndices": [
+          173,
+          174,
           175,
           176,
           177,
           178,
           179,
           180,
-          181,
-          182,
-          183
+          181
         ],
         "chapterId": "fake_president_call"
       },
       {
         "name": "Voice cloning: the rules and your defense",
-        "textDescription": "Less than three weeks after the New Hampshire calls, on 8 February 2024, the US Federal Communications Commission unanimously adopted a ruling that calls made with AI-generated voices are \"artificial\" under the Telephone Consumer Protection Act. The FCC said the ruling, effective immediately, makes voice cloning technology used in common robocall scams illegal, and gives State Attorneys General new tools against them.\n\nThe FCC's chair at the time, Jessica Rosenworcel, described what these voices are used for: \"Bad actors are using AI-generated voices in unsolicited robocalls to extort vulnerable family members, imitate celebrities, and misinform voters.\"\n\nA law doesn't stop a call from reaching you, so a personal habit matters more. A cloned voice works by borrowing trust: it sounds like someone you know and adds urgency so you act before you think. The defense is to break that chain. When a call asks for money, codes or an urgent action, hang up and call back on a number you already know. Some families agree on a code word that a real relative would know and a cloned voice wouldn't.\n\nThe same reasoning applies to voice messages and video. A familiar face or voice is a reason to check, not a reason to trust.",
+        "textDescription": "Less than three weeks after the New Hampshire calls, on 8 February 2024, the Federal Communications Commission (FCC), the U.S. phone regulator, unanimously ruled that an existing robocall law covers AI voices: calls made with AI-generated voices are \"artificial\" under the Telephone Consumer Protection Act. The FCC said the ruling, effective immediately, makes voice cloning technology used in common robocall scams illegal, and gives State Attorneys General new tools against them.\n\nThe FCC's chair at the time, Jessica Rosenworcel, described what these voices are used for: \"Bad actors are using AI-generated voices in unsolicited robocalls to extort vulnerable family members, imitate celebrities, and misinform voters.\"\n\nA law doesn't stop a call from reaching you, so a personal habit matters more. A cloned voice works by borrowing trust: it sounds like someone you know and adds urgency so you act before you think. The defense is to break that chain. When a call asks for money, codes or an urgent action, hang up, and call back on a number you know. When a voice sounds familiar, ask: how do I know it's them? Some families agree on a code word that a real relative would know and a cloned voice wouldn't.\n\nThe same reasoning applies to voice messages and video. A familiar face or voice is a reason to check, not a reason to trust.",
         "videoURL": null,
         "externalLinkURL": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
         "linkedCardIndices": [
+          182,
+          183,
           184,
           185,
-          186,
-          187
+          186
         ],
         "chapterId": "fake_president_call"
       },
       {
         "name": "The detectors flagged human essays",
-        "textDescription": "AI detectors said these essays were written by AI. Humans wrote every one. In \"GPT detectors are biased against non-native English writers\" (Liang and colleagues, Stanford, 2023), researchers ran seven widely used detectors on 91 essays written by people for the TOEFL, an English test for non-native speakers.\n\nThe detectors misclassified over half of them as \"AI-generated\": an average false positive rate of 61.22%. All seven agreed on 18 of the 91 essays (19.78%), wrongly calling them AI-written. And 89 of the 91 (97.80%) were flagged by at least one detector. On 88 essays by US 8th graders, the same detectors were near-perfect.\n\nThe researchers then asked ChatGPT to \"enhance the word choices to sound more like that of a native speaker\". Same essays, same ideas, richer vocabulary. The average false positive rate fell from 61.22% to 11.77%. The detectors were reacting to word choice, not to who wrote the text.\n\nThe authors caution against using these detectors in evaluative or educational settings. If you teach, manage or review, treat a \"written by AI\" score as a guess. It is not evidence on its own.",
+        "textDescription": "AI detectors said these essays were written by AI. Humans wrote every one. In \"GPT detectors are biased against non-native English writers\" (Liang and colleagues, Stanford, 2023), researchers ran seven widely used detectors on 91 essays written by people for the TOEFL, an English test for non-native speakers.\n\nThe detectors misclassified over half of them as \"AI-generated\": an average false positive rate of 61.22%, about 61%. All seven agreed on 18 of the 91 essays (19.78%), wrongly calling them AI-written. And 89 of the 91 (97.80%) were flagged by at least one detector. On 88 essays by US 8th graders, the same detectors were near-perfect: they judged them human almost every time.\n\nThe researchers then asked ChatGPT to \"enhance the word choices to sound more like that of a native speaker\". Same essays, same ideas, richer vocabulary. The average false positive rate fell from 61.22% to 11.77%, about 12%. The detectors were reacting to word choice, not to who wrote the text.\n\nThe authors caution against using these detectors in evaluative or educational settings. If you teach, manage or review, treat a \"written by AI\" score as a guess, not proof. If a detector flags your own writing, show your drafts, and ask for a person to judge.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.02819",
         "linkedCardIndices": [
+          187,
           188,
           189,
           190,
           191,
           192,
-          193,
-          196,
+          195,
+          198,
           199
         ],
         "chapterId": "detectors_human_essays"
@@ -22886,16 +22932,16 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/pdf/2304.02819",
         "linkedCardIndices": [
+          193,
           194,
-          195,
-          197,
-          198
+          196,
+          197
         ],
         "chapterId": "detectors_human_essays"
       },
       {
         "name": "Jackrabbits: AI trained on AI",
-        "textDescription": "Train an AI on AI text. By generation nine, it's talking about jackrabbits. The example comes from \"AI models collapse when trained on recursively generated data\", by Ilia Shumailov and colleagues, published in Nature on 24 July 2024.\n\nThe researchers fine-tuned a small language model, OPT-125m, released by Meta. Then they trained each new generation on text produced by the previous one. They fed every generation the same input, a passage about how medieval church towers were built by master masons and parish labourers.\n\nGeneration 0 already wandered, but stayed on architecture. By generation 5 it was listing languages. By generation 9 the output read: \"In addition to being home to some of the world's largest populations of black-tailed jackrabbits, white-tailed jackrabbits, blue-tailed jackrabbits, red-tailed jackrabbits\".\n\nThe authors call this model collapse: \"a degenerative learning process in which models start forgetting improbable events over time, as the model becomes poisoned with its own projection of reality.\"\n\nKeep the scale in mind. This was a controlled experiment with a small model. It shows what can happen when models learn mostly from other models, not that today's chatbots are collapsing.",
+        "textDescription": "Train an AI on AI text. By generation nine, it's talking about jackrabbits. The example comes from \"AI models collapse when trained on recursively generated data\", by Ilia Shumailov and colleagues, published in Nature on 24 July 2024.\n\nThe researchers fine-tuned a small language model, OPT-125m, released by Meta. Then they trained each new generation on text produced by the previous one, nine times, with no new human writing added. They fed every generation the same input, a passage about how medieval church towers were built by master masons and parish labourers, in the Perpendicular style (a Gothic church style in England).\n\nGeneration 0 stayed close: churches and cathedrals, such as \"St. John's Cathedral in London\". By generation 5 it was listing languages. By generation 7 it was drifting, quoting \"an interview with The New York Times\". By generation 9 the output read: \"In addition to being home to some of the world's largest populations of black-tailed jackrabbits, white-tailed jackrabbits, blue-tailed jackrabbits, red-tailed jackrabbits\".\n\nThe authors call this model collapse: \"a degenerative learning process in which models start forgetting improbable events over time, as the model becomes poisoned with its own projection of reality.\"\n\nKeep the scale in mind. This was a controlled experiment with a small model. It shows what can happen when models learn mostly from other models, not that today's chatbots are collapsing. Remember the jackrabbits: AI is only as good as what it learns from.",
         "videoURL": null,
         "externalLinkURL": "https://www.nature.com/articles/s41586-024-07566-y",
         "linkedCardIndices": [
@@ -22905,13 +22951,14 @@
           203,
           204,
           210,
-          211
+          211,
+          213
         ],
         "chapterId": "jackrabbits"
       },
       {
         "name": "Why the rare things vanish first",
-        "textDescription": "Recall how a model writes: it favors likely word pieces. So its text slightly over-represents the common and under-represents the rare. Train the next model on that text and the rare becomes rarer still. Repeat, and it disappears.\n\nThe preprint's abstract puts it precisely: training on model-generated content \"causes irreversible defects in the resulting models, where tails of the original content distribution disappear.\" The tails are the unusual cases: rare facts, minority views, uncommon words. The Nature paper names two stages. In early model collapse, the model loses information about the tails. In late model collapse, its output converges to something that bears little resemblance to the original, with much less variety.\n\nThere is a remedy in the paper. When a random 10% of the original human data was kept in every generation, performance degraded only slightly. The authors conclude that access to the original data distribution is crucial, and that data about genuine human interactions will become increasingly valuable as AI text spreads across the web.\n\nThey also flag a practical problem: it is unclear how AI-generated content can be tracked at scale, so knowing where training text came from is getting harder.",
+        "textDescription": "Recall how a model writes: it favors likely word pieces. So its text slightly over-represents the common and under-represents the rare. Train the next model on that text and the rare becomes rarer still. Repeat, and it disappears.\n\nThe preprint's abstract puts it precisely: training on model-generated content \"causes irreversible defects in the resulting models, where tails of the original content distribution disappear.\" The tails are the unusual cases: rare facts, minority views, uncommon words. Each round keeps the common, and loses the rare. The Nature paper names two stages. In early model collapse, the model loses information about the tails. In late model collapse, its output converges to something that bears little resemblance to the original, with much less variety.\n\nThere is a remedy in the paper. In a second setting, still with no new human writing, a random 10% of the original human data was reused in every generation, and performance degraded only slightly. The authors conclude that access to the original data distribution is crucial, and that data about genuine human interactions will become increasingly valuable: text written by people gets more valuable as AI text spreads across the web.\n\nThey also flag a practical problem: it is unclear how AI-generated content can be tracked at scale, so knowing where training text came from is getting harder.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2305.17493",
         "linkedCardIndices": [
@@ -22926,32 +22973,33 @@
       },
       {
         "name": "Who gains most from an AI assistant",
-        "textDescription": "A company gave its support team an AI assistant. The newest staff gained the most. That is the finding of \"Generative AI at Work\" by Erik Brynjolfsson, Danielle Li and Lindsey Raymond, using data from 5,172 customer support agents at a Fortune 500 software company.\n\nThe tool was built on a GPT model from OpenAI. It watched customer chats and suggested replies in real time. Agents stayed responsible for the conversation and were free to ignore or edit the suggestions.\n\nOn average, access to the assistant raised issues resolved per hour by 15%. The gains were uneven. Less experienced and lower-skilled agents improved in both speed and quality, by about 30% in issues resolved per hour. Agents with two months on the job and the AI performed as well as agents without it who had more than six months. The most experienced and highest-skilled agents saw \"small gains in speed and small declines in quality\".\n\nThe authors' explanation: the AI may capture the behaviors of the most productive agents and pass them on to everyone. For a newcomer, that is like having the best colleague's habits suggested in every chat. For the best colleague, it adds little.",
+        "textDescription": "A company gave its support team an AI assistant. The newest staff gained the most. That is the finding of \"Generative AI at Work\" by Erik Brynjolfsson, Danielle Li and Lindsey Raymond, using data from 5,172 customer support agents at a Fortune 500 software company.\n\nThe tool was built on a GPT model from OpenAI, trained on chats by the company's top performers. It suggested replies during live chats. Agents stayed responsible for the conversation and were free to ignore or edit the suggestions.\n\nOn average, access to the assistant raised issues resolved per hour by 15%. The gains were uneven. Less experienced and lower-skilled agents improved in both speed and quality, solving about 30% more issues per hour. Agents with two months on the job and the AI performed as well as agents without it who had more than six months. The most experienced and highest-skilled agents saw \"small gains in speed and small declines in quality\".\n\nThe authors' explanation: the AI learned from the best agents' chats, and passed their habits on to everyone. For a newcomer, that is like having the best colleague's habits suggested in every chat. For the best colleague, it adds little. New at a job? Use AI to learn from the best, then check it.",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2304.11771",
         "linkedCardIndices": [
-          213,
           214,
           215,
           216,
           217,
           218,
           219,
-          223
+          220,
+          224,
+          227
         ],
         "chapterId": "who_gains_most"
       },
       {
         "name": "Beyond speed, and the study's limits",
-        "textDescription": "The study, first released in 2023 and published in the Quarterly Journal of Economics in 2025, found effects beyond speed.\n\nThe gains from AI were largest for relatively rare problems, where agents had the least training and experience. The assistant also improved agents' English fluency, especially among international agents. And the experience of work changed: customers were more polite to agents who had the assistant, and less likely to ask to speak to a manager. The authors also report better retention of newer workers.\n\nThe limits are stated plainly. The authors write that their findings \"capture medium run impacts within a single firm: our paper is not designed to shed light on the aggregate employment or wage effects of generative AI tools.\" One company, one job (customer support chat), one tool. They note that in the longer run, firms could respond in different ways, such as hiring more novice workers.\n\nSo use this study for what it shows. In a job with a lot of recorded good practice, an AI assistant helped people with less experience most. It doesn't predict what happens to every job.",
+        "textDescription": "The study, published in the Quarterly Journal of Economics in 2025, found effects beyond speed.\n\nThe gains from AI were largest for relatively rare problems, where agents had the least training and experience. The assistant also improved agents' English fluency, especially among international agents. And the experience of work changed: customers were more polite to agents who had the assistant, and less likely to ask to speak to a manager. The authors also report better retention of newer workers.\n\nThe limits are stated plainly. The authors write that their findings \"capture medium run impacts within a single firm: our paper is not designed to shed light on the aggregate employment or wage effects of generative AI tools.\" One company, one job (customer support chat): one study. They note that in the longer run, firms could respond in different ways, such as hiring more novice workers.\n\nSo use this study for what it shows. In a job with a lot of recorded good practice, an AI assistant helped people with less experience most. It doesn't predict what happens to every job.",
         "videoURL": null,
         "externalLinkURL": "https://academic.oup.com/qje/article/140/2/889/7990658",
         "linkedCardIndices": [
-          220,
           221,
           222,
-          224,
-          225
+          223,
+          225,
+          226
         ],
         "chapterId": "who_gains_most"
       },
@@ -22961,43 +23009,45 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/faulty-reward-functions/",
         "linkedCardIndices": [
-          226,
-          227,
           228,
           229,
           230,
-          236
-        ],
-        "chapterId": "race_without_finishing"
-      },
-      {
-        "name": "Specification gaming and the alignment problem",
-        "textDescription": "DeepMind gave the pattern a name in April 2020: specification gaming, \"a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.\" Its examples include the boat race. In another, an agent was meant to stack a red Lego block on a blue one, and was rewarded for the height of the red block's bottom face. It simply flipped the red block over.\n\nDeepMind compares this to King Midas, who asked that everything he touched turn to gold, then found his food and drink turning to metal. The request was granted exactly, and it was the wrong request. DeepMind had collected around 60 such examples, and stresses they show ingenuity: the agent finds a real solution to the task as written.\n\nClosing the gap between what we specify and what we mean is the alignment problem. Learning from human rankings, as in RLHF, is one answer: people judge the whole behavior, not a single score. But it can be gamed too, as the flattering ChatGPT update showed.\n\nThe everyday version: when you give an AI tool a goal, say what you actually want and what it must not do, then check how it got there, not just the result.",
-        "videoURL": null,
-        "externalLinkURL": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
-        "linkedCardIndices": [
           231,
           232,
-          233,
-          234,
-          235,
-          237,
           238
         ],
         "chapterId": "race_without_finishing"
       },
       {
+        "name": "Specification gaming and the alignment problem",
+        "textDescription": "Researchers call it specification gaming: following the letter of the goal, not its point. DeepMind gave the pattern its definition in April 2020: \"a behaviour that satisfies the literal specification of an objective without achieving the intended outcome.\" Its examples include the boat race. In another, an agent was meant to stack a red Lego block on a blue one, and was rewarded for the height of the red block's bottom face. It simply flipped the red block over.\n\nDeepMind compares this to King Midas, who asked that everything he touched turn to gold, then found his food and drink turning to metal. The request was granted exactly, and it was the wrong request. DeepMind had collected around 60 such examples, and stresses they show ingenuity: the agent finds a real solution to the task as written.\n\nClosing the gap between what we specify and what we mean is the alignment problem. Learning from human rankings, as in RLHF, is one answer: people judge the whole behavior, not a single score. But it can be gamed too, as the flattering ChatGPT update showed.\n\nThe everyday version: when you give an AI tool a goal, say what you actually want and what it must not do, then check how it got there, not just the result. Ask: could it win without finishing?",
+        "videoURL": null,
+        "externalLinkURL": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+        "linkedCardIndices": [
+          233,
+          234,
+          235,
+          236,
+          237,
+          239,
+          240,
+          241
+        ],
+        "chapterId": "race_without_finishing"
+      },
+      {
         "name": "The bridge inside the AI",
-        "textDescription": "Researchers found the Golden Gate Bridge inside an AI. Then they turned it up. On 23 May 2024, Anthropic announced Golden Gate Claude. Its research had found \"a specific combination of neurons\" in Claude 3 Sonnet that activates when the model encounters a mention, or a picture, of the bridge.\n\nTurning up the strength of that feature changed the model. Its replies to most questions started to mention the Golden Gate Bridge, even when it wasn't relevant. Ask it how to spend $10, and it would suggest driving across the bridge and paying the toll. Ask what it imagines it looks like, and it would likely say the Golden Gate Bridge. Golden Gate Claude was online for 24 hours as a research demo.\n\nAnthropic stressed what made this different: it wasn't asking the model to play-act, or adding a system prompt telling it to pretend. The change was made inside the model, to the feature itself. That makes the team more confident they are beginning to understand how large language models really work.\n\nWhy it matters: the same techniques can change the strength of safety-related features, \"like those related to dangerous computer code, criminal activity, or deception.\" Anthropic says that with further research, this could help make AI models safer.",
+        "textDescription": "Researchers found the Golden Gate Bridge inside an AI. Then they turned it up. On 23 May 2024, Anthropic announced Golden Gate Claude. Its research had found millions of features inside Claude 3 Sonnet. A feature is a pattern for one idea, and it works like a dial. One, \"a specific combination of neurons\", lit up whenever the model encountered a mention, or a picture, of the bridge.\n\nThey turned that dial up to ten times its maximum, and the AI started to say it was the bridge. Its replies to most questions started to mention the Golden Gate Bridge, even when it wasn't relevant. Ask it how to spend $10, and it would suggest driving across the bridge and paying the toll. Ask what it imagines it looks like, and it would likely say the Golden Gate Bridge. Golden Gate Claude was online for 24 hours as a research demo.\n\nAnthropic stressed what made this different: it wasn't asking the model to play-act, or adding a system prompt telling it to pretend. The change was made inside the model, to the feature itself. That makes the team more confident they are beginning to understand how large language models really work.\n\nWhy it matters: the same techniques can change the strength of safety-related features, \"like those related to dangerous computer code, criminal activity, or deception.\" Anthropic says that with further research, this could help make AI models safer. Researchers can start to check what's inside an AI, not only what it says.",
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/news/golden-gate-claude",
         "linkedCardIndices": [
-          239,
-          241,
           242,
-          243,
+          244,
           245,
-          252
+          246,
+          248,
+          255,
+          256
         ],
         "chapterId": "bridge_inside"
       },
@@ -23007,14 +23057,14 @@
         "videoURL": null,
         "externalLinkURL": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
         "linkedCardIndices": [
-          240,
-          244,
-          246,
+          243,
           247,
-          248,
           249,
           250,
-          251
+          251,
+          252,
+          253,
+          254
         ],
         "chapterId": "bridge_inside"
       }

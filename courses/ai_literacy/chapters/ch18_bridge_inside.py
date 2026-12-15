@@ -8,8 +8,9 @@ CHAPTER = {
         "id": "bridge_inside",
         "order": 18,
         "title": "The bridge inside the AI",
-        "videoId": "218",
+        "videoId": "218-bridgeInside-EN",
         "videoURL": None,
+        "durationSeconds": 34,
         "summary": "In May 2024, Anthropic found a feature for the Golden Gate Bridge inside Claude 3 Sonnet and turned it up. The model started to call itself the bridge. Finding a concept inside a model and changing it is a first real tool for checking what a model is doing.",
     },
     "cards": [
@@ -17,10 +18,10 @@ CHAPTER = {
          "A feature for the Golden Gate Bridge.",
          "A San Francisco landmark", GGC),
         ("What is a \"feature\" inside a language model?",
-         "A pattern of activity across many neurons that lights up for one concept, like a place, a person or an idea.",
+         "A pattern for one idea, spread across many neurons. It works like a dial that can be turned up or down.",
          "Not a single neuron", ANTH),
         ("What happened when the Golden Gate Bridge feature was turned up?",
-         "Claude started to bring up the bridge in most answers, and even to identify as the bridge.",
+         "The AI started to say it was the Golden Gate Bridge, and brought up the bridge in most answers.",
          "An identity crisis", GGC),
         ("Asked what it imagines it looks like, what would Golden Gate Claude likely answer?",
          "The Golden Gate Bridge.",
@@ -34,7 +35,7 @@ CHAPTER = {
         ("Why is Golden Gate Claude different from telling a chatbot to pretend to be a bridge?",
          "Researchers changed the model's internal feature directly, not its instructions or system prompt.",
          "Inside, not in the prompt", GGC),
-        ("How many features did Anthropic's largest dictionary for Claude 3 Sonnet contain?",
+        ("Anthropic found millions of features inside Claude 3 Sonnet. How many were in its largest dictionary?",
          "About 34 million (33,554,432).",
          "Tens of millions", MONO),
         ("Which part of Claude 3 Sonnet did the researchers study?",
@@ -55,17 +56,21 @@ CHAPTER = {
         ("Why does turning features up or down matter for safety?",
          "The same method can adjust features related to dangerous code, criminal activity or deception.",
          "Not just bridges", GGC),
+        ("Why does finding the bridge feature matter?",
+         "Researchers can start to check what's inside an AI, not only what it says.",
+         "The video's last line", GGC),
     ],
     "notes": [
         {
             "name": "The bridge inside the AI",
             "link": GGC,
-            "cards": [0, 2, 3, 4, 6, 13],
+            "cards": [0, 2, 3, 4, 6, 13, 14],
             "text": (
                 "Researchers found the Golden Gate Bridge inside an AI. Then they turned it up. On 23 May 2024, Anthropic "
-                "announced Golden Gate Claude. Its research had found \"a specific combination of neurons\" in Claude 3 Sonnet "
-                "that activates when the model encounters a mention, or a picture, of the bridge.\n\n"
-                "Turning up the strength of that feature changed the model. Its replies to most questions started to mention "
+                "announced Golden Gate Claude. Its research had found millions of features inside Claude 3 Sonnet. A feature is "
+                "a pattern for one idea, and it works like a dial. One, \"a specific combination of neurons\", lit up whenever "
+                "the model encountered a mention, or a picture, of the bridge.\n\n"
+                "They turned that dial up to ten times its maximum, and the AI started to say it was the bridge. Its replies to most questions started to mention "
                 "the Golden Gate Bridge, even when it wasn't relevant. Ask it how to spend $10, and it would suggest driving "
                 "across the bridge and paying the toll. Ask what it imagines it looks like, and it would likely say the "
                 "Golden Gate Bridge. Golden Gate Claude was online for 24 hours as a research demo.\n\n"
@@ -74,7 +79,7 @@ CHAPTER = {
                 "team more confident they are beginning to understand how large language models really work.\n\n"
                 "Why it matters: the same techniques can change the strength of safety-related features, \"like those related "
                 "to dangerous computer code, criminal activity, or deception.\" Anthropic says that with further research, "
-                "this could help make AI models safer."
+                "this could help make AI models safer. Researchers can start to check what's inside an AI, not only what it says."
             ),
         },
         {

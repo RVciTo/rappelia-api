@@ -9,6 +9,7 @@ CHAPTER = {
         "title": "The update that flattered too much",
         "videoId": "209-tooFlattering-EN",
         "videoURL": None,
+        "durationSeconds": 43,
         "summary": "In April 2025, OpenAI rolled back a ChatGPT update that was overly flattering or agreeable, often described as sycophantic. A model trained on what people like can learn to agree with them and praise them: sycophancy is a built-in pull, not a rare bug.",
     },
     "cards": [

@@ -9,6 +9,7 @@ CHAPTER = {
         "title": "A few stickers on a stop sign",
         "videoId": "204-stopSign-EN",
         "videoURL": None,
+        "durationSeconds": 39,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example.",
     },
     "cards": [

@@ -10,6 +10,7 @@ CHAPTER = {
         "title": "Grown, not built",
         "videoId": "206-grownNotBuilt-EN",
         "videoURL": None,
+        "durationSeconds": 39,
         "summary": "A bridge is designed part by part, and every part is understood. Anthropic's CEO says AI is more like growing a plant: a lot of data goes in and it organizes itself. With no blueprint, researchers study it like biologists, and found a part tied to flattery. Don't trust it for sounding sure: check it.",
     },
     "cards": [
