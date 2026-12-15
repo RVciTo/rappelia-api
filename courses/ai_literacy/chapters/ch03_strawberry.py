@@ -7,7 +7,7 @@ YJ = "https://www.artfish.ai/p/all-languages-are-not-created-tokenized"
 CHAPTER = {
     "meta": {
         "id": "strawberry",
-        "order": 3,
+        "order": 2,
         "title": "How many R's in strawberry?",
         "videoId": "203-strawberry-EN",
         "videoURL": None,
@@ -90,7 +90,7 @@ CHAPTER = {
                 "Why it works follows from the tokens. Inside a question, \" strawberry\" is a single token in GPT-4o's tokenizer. "
                 "Written as s-t-r-a-w-b-e-r-r-y, the same word becomes ten tokens, one per letter. Once the model has written "
                 "the letters out, they are part of the text it reads next, and counting no longer means guessing what's inside "
-                "one ID. The model is still predicting, one piece at a time, as in chapter 1; it's just predicting from text "
+                "one ID. The model is still predicting, one piece at a time; it's just predicting from text "
                 "where the letters are visible.\n\n"
                 "\"Usually\" matters. Spelling out makes the task easier, not guaranteed. For anything where a letter count, a "
                 "spelling or a character limit really matters, count yourself.\n\n"

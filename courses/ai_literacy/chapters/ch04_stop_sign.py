@@ -5,7 +5,7 @@ GF = "https://arxiv.org/abs/1412.6572"
 CHAPTER = {
     "meta": {
         "id": "stop_sign",
-        "order": 4,
+        "order": 8,
         "title": "The stop sign that says speed limit",
         "videoId": "204-stopSign-EN",
         "videoURL": None,

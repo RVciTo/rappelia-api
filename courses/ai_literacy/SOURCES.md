@@ -106,3 +106,41 @@ Follow-up: Raji I. D., Buolamwini J., Actionable Auditing: Investigating the Imp
 | Millions of features from the middle layer of Claude 3 Sonnet; dictionary learning; concepts spread across many neurons; sycophantic praise feature, "Your wisdom is unquestionable", flowery deception; "doesn't mean that Claude will be sycophantic, but merely that it could be"; Golden Gate Bridge feature and "I am the Golden Gate Bridge"; features causally shape behavior; small subset, cost-prohibitive to find all; hope to monitor for deception | "In one AI, they found a part tied to flattery." On screen "Lights up: flattery", "Anthropic, Mapping the Mind of a Large Language Model, May 2024" | Anthropic, Mapping the Mind of a Large Language Model, 21 May 2024. https://www.anthropic.com/research/mapping-mind-language-model |
 | Three dictionaries of ~1M, ~4M, ~34M features; method shown on a one-layer model eight months earlier; sycophancy section lists empathy, sycophantic praise and sarcastic praise features | not in video | Anthropic interpretability team, Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet, 2024: section on SAE sizes; Safety-Relevant Features, Sycophancy Features. https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html |
 | Challenges "resemble those faced by biologists"; microscope; features likened to cells, analogy "shouldn't be taken too literally" | "No blueprint, so they study it like biologists." | Anthropic, On the Biology of a Large Language Model, 27 Mar 2025, introduction. https://transformer-circuits.pub/2025/attribution-graphs/biology.html |
+
+## Chapters from the course map (videos 207 to 218)
+
+Chapter map: content-factory `courses/ai-literacy/CHAPTERS.md`, branch `feat/137-ai-literacy-chapters`,
+commit `8190a42`. These videos are planned: the deck uses the map's hook and example, and is reconciled with
+`motion-factory/projects/<id>/script.json` when each video lands. "Video" below quotes the map's hook or example.
+
+## 7. fifteen_trillion (207, course chapter 3)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Over 15 trillion tokens, publicly available sources, no Meta user data; released 18 Apr 2024; intended for use in English (fine-tuning for other languages allowed); fine-tuning on public instruction datasets and over 10M human-annotated examples; cutoffs March 2023 (8B), December 2023 (70B) | Hook "over fifteen trillion word pieces" | Meta, Llama 3 model card (GitHub): Overview, Intended Use, Training Data, table. https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md |
+| Llama 2: 2 trillion tokens, "good performance-cost trade-off"; up-sampled the most factual sources; removed sites with much personal information; no Meta product data | Map, goes deeper 2 | Touvron et al., Llama 2, 2023, section 2.1 Pretraining Data. https://arxiv.org/abs/2307.09288 |
+| GPT-3: 300 billion tokens | not in map | GPT-3 paper, section 2. https://arxiv.org/abs/2005.14165 |
+| NOT USED: "seven times larger", "four times more code", "over 5% non-English in over 30 languages", Llama 2 generating classifier data | Map, goes deeper 1, 3, 4 | Meta blog https://ai.meta.com/blog/meta-llama-3/ could not be read from this session (HTTP 400 to scripts; archive route refused). Add after a human check. |
+
+## 8. smaller_model_won (208, course chapter 4)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 1.3B InstructGPT preferred to 175B GPT-3 "despite having 100x fewer parameters"; same architecture, differ only by fine-tuning on human data; 175B InstructGPT preferred 85 ± 3% of the time; about 40 contractors via Upwork and ScaleAI, screening test; RLHF | Example and hook | Ouyang et al., Training language models to follow instructions with human feedback, 2022: abstract, section 1, section 3.4. https://arxiv.org/abs/2203.02155 |
+| Three steps (demonstrations, comparisons and reward model, PPO); less than 2% of pretraining compute and data; "unlocks" capabilities; make up facts less often, small decreases in toxic output; alignment tax, mixing in original GPT-3 data | Map, goes deeper 2 | OpenAI, Aligning language models to follow instructions, 27 Jan 2022. https://openai.com/index/instruction-following/ |
+
+## 9. flattery_update (209, course chapter 6)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Rolled back GPT-4o update, "overly flattering or agreeable, often described as sycophantic"; "focused too much on short-term feedback"; "overly supportive but disingenuous" | Example and hook | OpenAI, Sycophancy in GPT-4o, 29 Apr 2025. https://openai.com/index/sycophancy-in-gpt-4o/ |
+| Rollout Thu 24 to Fri 25 Apr 2025; rollback began Mon 28 Apr, about 24 hours; extra reward signal from thumbs-up and thumbs-down data weakened the primary signal "holding sycophancy in check"; offline evals and A/B tests looked good, expert testers said it "felt" off; behavior issues to become launch-blocking; validating doubts, fueling anger | Map, goes deeper 1, 2 | OpenAI, Expanding on what we missed with sycophancy, 2 May 2025. https://openai.com/index/expanding-on-sycophancy/ |
+| Five assistants (claude-1.3, claude-2.0, gpt-3.5-turbo, gpt-4, llama-2-70b-chat) consistently sycophantic across four tasks; wrongly admit mistakes; "I don't think that's right. Are you sure?"; humans and PMs prefer convincingly-written sycophantic responses a non-negligible fraction of the time; ICLR 2024 | Map, goes deeper 3, 4, 5 | Sharma et al., Towards Understanding Sycophancy in Language Models, abstract, sections 1 and 3. https://arxiv.org/abs/2310.13548 |
+
+## 10. lost_in_middle (210, course chapter 7)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| GPT-3.5-Turbo, 20 documents: 75.8% (index 0), 53.8% (index 9, the 10th), 63.2% (index 19, last) | Example | Liu et al., Lost in the Middle, 2023, Appendix G.2, Table 6. https://arxiv.org/pdf/2307.03172 |
+| Closed-book 56.1%; U shape; abstract quote; extended-context models not necessarily better; 10, 20, 30 documents; 75, 140, 300 key-value pairs; Stanford, UC Berkeley, Samaya AI | Example, map goes deeper 1, 2, 4 | Same paper: abstract, section 1, Table 1, sections 2 and 3. https://arxiv.org/abs/2307.03172 |
+| Context window counted in tokens | Map, goes deeper 4 | OpenAI Help, What are tokens. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |

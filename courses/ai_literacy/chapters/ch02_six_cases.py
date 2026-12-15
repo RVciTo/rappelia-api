@@ -5,7 +5,7 @@ HALL = "https://openai.com/index/why-language-models-hallucinate/"
 CHAPTER = {
     "meta": {
         "id": "six_cases",
-        "order": 2,
+        "order": 5,
         "title": "Six cases that never existed",
         "videoId": "202-sixCases-EN",
         "videoURL": None,
@@ -41,7 +41,7 @@ CHAPTER = {
          "What they did after being warned", MATA),
         ("Why would a chatbot invent a court case?",
          "On its own it doesn't look things up: it predicts text, and a confident citation sounds more likely than \"I don't know.\"",
-         "Recall how it writes (chapter 1)", HALL),
+         "Recall how a chatbot writes", HALL),
         ("Complete the video's line: \"It writes what a citation looks like, not...\"",
          "...one it has found.",
          "Looks like versus...", HALL),

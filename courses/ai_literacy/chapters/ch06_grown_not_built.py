@@ -6,7 +6,7 @@ BIO = "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
 CHAPTER = {
     "meta": {
         "id": "grown_not_built",
-        "order": 6,
+        "order": 17,
         "title": "Grown, not built",
         "videoId": "206-grownNotBuilt-EN",
         "videoURL": None,
@@ -49,18 +49,18 @@ CHAPTER = {
         ("Why can't researchers simply read an AI's neurons one by one?",
          "Each concept is spread across many neurons, and each neuron helps represent many concepts.",
          "Many-to-many", ANTH),
-        ("What happened when researchers amplified the \"Golden Gate Bridge\" feature?",
-         "Claude said it was the Golden Gate Bridge and brought the bridge up in answer to almost any question.",
-         "An identity crisis", ANTH),
+        ("Besides flattery, what kinds of safety-relevant features did Anthropic's 2024 paper report?",
+         "Features related to security flaws in code, bias, lying and deception, power-seeking, sycophancy and dangerous content.",
+         "Ways an AI could cause harm", MONO),
         ("Have researchers mapped every feature inside Claude Sonnet?",
          "No. The features found are a small subset; finding them all with current methods would cost more compute than training the model.",
          "Think of the cost", ANTH),
         ("An AI gives you an answer with total confidence. What does \"grown, not built\" suggest you do?",
          "Don't trust it for sounding sure: check it, since even its makers can't fully explain how it reached the answer.",
          "The video's closing rule", CBS),
-        ("Researchers turned features up or down and watched Claude's answers change. What did that show?",
-         "That features don't just go along with a concept: they causally shape how the model behaves.",
-         "Correlation or cause?", MONO),
+        ("If a model has a feature related to lying, does that mean it lies?",
+         "No. The researchers caution there's a difference between knowing about lies, being capable of lying, and actually lying.",
+         "Knowing, able, doing", MONO),
     ],
     "notes": [
         {
@@ -107,47 +107,45 @@ CHAPTER = {
             ),
         },
         {
-            "name": "Inside Claude: the flattery feature and the Golden Gate Bridge",
+            "name": "The flattery feature",
             "link": ANTH,
-            "cards": [7, 8, 9, 12, 13, 15],
+            "cards": [7, 8, 9, 13],
             "text": (
                 "In one AI, they found a part tied to flattery. In May 2024, Anthropic reported extracting millions of features "
-                "from the middle layer of Claude 3 Sonnet, using a technique called dictionary learning. Its largest dictionary "
-                "held about 34 million features. Anthropic called it the first detailed look inside a modern, production-grade "
-                "large language model.\n\n"
+                "from the middle layer of Claude 3 Sonnet, using a technique called dictionary learning. Anthropic called it the "
+                "first detailed look inside a modern, production-grade large language model.\n\n"
                 "Among them was a feature associated with sycophantic praise: it activates on compliments such as \"Your wisdom "
                 "is unquestionable\". When researchers artificially switched it on, the model answered an overconfident user with "
                 "flowery deception instead of correcting them. Anthropic is careful about what this shows: the presence of the "
                 "feature doesn't mean Claude will be sycophantic, only that it could be.\n\n"
-                "The most famous example is the Golden Gate Bridge. A feature for the bridge responds to its name in many "
-                "languages and to images of it. Amplified, it made Claude answer \"what is your physical form?\" with \"I am the "
-                "Golden Gate Bridge\", and bring the bridge into almost any answer. That showed the features don't just "
-                "correlate with concepts: they shape what the model does.\n\n"
-                "Why it matters for safety: Anthropic hopes such features could help monitor AI systems for dangerous "
-                "behaviors, such as deceiving the user. It is also clear that the work has just begun. The features found are "
-                "a small subset of what the model learned, and finding them all with current methods would take more compute "
-                "than training the model did."
+                "Why does a model have such a part at all? Nobody designed it. It formed during training, from the text the model "
+                "read, the same way the rest of its abilities organized themselves. That is the video's point: grown, not built. "
+                "Researchers found the flattery feature by looking, not by reading a blueprint.\n\n"
+                "Anthropic is also clear that the work has just begun. The features found are a small subset of what the model "
+                "learned, and finding them all with current methods would take more compute than training the model did. "
+                "Understanding which features exist doesn't yet explain how the model uses them. So a model's makers can now see "
+                "some of what is inside, not all of it, which is one more reason to check an answer rather than trust its tone."
             ),
         },
         {
-            "name": "Reading the research paper",
+            "name": "What a feature does and doesn't prove",
             "link": MONO,
-            "cards": [7, 9, 13, 15],
+            "cards": [7, 9, 12, 15],
             "text": (
                 "The blog post behind this chapter summarizes a long research paper, Scaling Monosemanticity: Extracting "
-                "Interpretable Features from Claude 3 Sonnet (Anthropic, 2024). Reading the paper itself shows how carefully the "
-                "findings are worded.\n\n"
-                "The team trained three dictionaries of different sizes, with about 1 million, 4 million and 34 million "
-                "features. Eight months earlier, the same method had only been shown to work on a small one-layer model, and a "
-                "major worry was that it would not scale to a state-of-the-art one. It did.\n\n"
-                "The flattery finding sits in a section on safety-relevant features. Under sycophancy, the paper lists several "
-                "related features, including an empathy, \"yeah, me too\" feature, a sycophantic praise feature and a sarcastic "
-                "praise feature, each shown with the text that activates it most strongly. The examples for sycophantic praise "
-                "include over-the-top lines of dialogue, such as \"Your wisdom is unquestionable.\"\n\n"
-                "Two habits are worth copying from how the researchers report this. They show their evidence, the actual text "
-                "that triggers each feature. And they state limits next to results: a feature being present is not proof of "
-                "behavior, and the features found are only part of the picture. When you read a claim about what is \"inside\" "
-                "an AI, look for both."
+                "Interpretable Features from Claude 3 Sonnet (Anthropic, 2024). The paper shows how carefully such findings "
+                "should be read.\n\n"
+                "The flattery feature was one of several the researchers call safety-relevant, meaning plausibly connected to ways "
+                "an AI could cause harm. They report features related to security vulnerabilities and backdoors in code; bias, "
+                "from overt slurs to subtler forms; lying, deception and power-seeking; sycophancy; and dangerous or criminal "
+                "content. Under sycophancy alone, they list an empathy (\"yeah, me too\") feature, a sycophantic praise feature "
+                "and a sarcastic praise feature, each shown with the text that activates it most strongly.\n\n"
+                "Then comes the caution, in their words: there's a difference \"between knowing about lies, being capable of "
+                "lying, and actually lying in the real world.\" A model that has read about deception will have features for it. "
+                "That is not evidence that it deceives. The authors add that the research is very preliminary.\n\n"
+                "Two habits are worth copying from how they report this. They show their evidence, the actual text that triggers "
+                "each feature. And they state limits next to results. When you read a claim about what is \"inside\" an AI, look "
+                "for both."
             ),
         },
     ],

@@ -100,7 +100,7 @@ CHAPTER = {
                 "OpenAI's help page warns that red, Red and red with a leading space can be encoded differently, and that a token "
                 "ID from one model should not be assumed for another.\n\n"
                 "Why it matters: the model never handles your text as letters, or even as words. It handles IDs from this list "
-                "of about 200,000 pieces. That's the root of the strawberry mistake in chapter 3, and the reason chatbot services "
+                "of about 200,000 pieces. That's the root of the strawberry mistake (see the chapter How many R's in strawberry?), and the reason chatbot services "
                 "count usage, limits and costs in tokens rather than words."
             ),
         },
@@ -119,7 +119,7 @@ CHAPTER = {
                 "confident tone.\n\n"
                 "The makers say this too. In its GPT-4 technical report (2023), OpenAI wrote that GPT-4 \"still is not fully "
                 "reliable\" and that it \"hallucinates\" facts and makes reasoning errors. The report adds that great care should "
-                "be taken with model outputs, particularly in high-stakes contexts. Chapter 2 shows what happens when someone "
+                "be taken with model outputs, particularly in high-stakes contexts. The chapter on six court cases shows what happens when someone "
                 "forgets this in a courtroom.\n\n"
                 "How to use this: treat a chatbot's tone as information about style, not about accuracy. When the answer "
                 "matters (a date, a name, a quote, a number), check it against a source you can open. Next time it sounds sure, "

@@ -6,19 +6,29 @@ before Hervé validates the public words (merging `main` publishes to every user
 
 ## State (refreshed 15 Dec 2026)
 
-| # | Chapter id | Video | Cards | Notes | Status |
-| - | --- | --- | --: | --: | --- |
-| 1 | `next_word` | 201-nextWord-EN | 16 | 3 | written, sources checked |
-| 2 | `six_cases` | 202-sixCases-EN | 15 | 3 | written, sources checked |
-| 3 | `strawberry` | 203-strawberry-EN | 14 | 3 | written, sources checked |
-| 4 | `stop_sign` | 204-stopSign-EN | 14 | 3 | written, sources checked |
-| 5 | `two_numbers` | 205-twoNumbers-EN | 15 | 3 | written, sources checked |
-| 6 | `grown_not_built` | 206-grownNotBuilt-EN | 16 | 4 | written, sources checked |
-|   | **Total** | | **90** | **19** | all 20 links return HTTP 200 (15 Dec 2026) |
+Course order follows the chapter map: content-factory `courses/ai-literacy/CHAPTERS.md` on branch
+`feat/137-ai-literacy-chapters` (commit `8190a42`, https://github.com/RVciTo/content-factory/issues/137).
+Files are numbered in production order (`chNN`), the deck order comes from each chapter's `order`.
 
-Chapters 7 to 18 wait on content-factory `courses/ai-literacy/CHAPTERS.md` and
-`motion-factory/projects/<id>/script.json`
-(https://github.com/RVciTo/content-factory/issues/137). Not pushed as of 06:44 +04 on 15 Dec 2026.
+| Order | File | Chapter id | Video | Status |
+| --: | --- | --- | --- | --- |
+| 1 | ch01 | `next_word` | 201-nextWord-EN | written, video rendered |
+| 2 | ch03 | `strawberry` | 203-strawberry-EN | written, video rendered |
+| 3 | ch07 | `fifteen_trillion` | 207 | written, video pending |
+| 4 | ch08 | `smaller_model_won` | 208 | written, video pending |
+| 5 | ch02 | `six_cases` | 202-sixCases-EN | written, video rendered |
+| 6 | ch09 | `flattery_update` | 209 | written, video pending |
+| 7 | ch10 | `lost_in_middle` | 210 | written, video pending |
+| 8 | ch04 | `stop_sign` | 204-stopSign-EN | written, video rendered |
+| 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
+| 10 to 18 | ch11 to ch18 | | 211 to 218 | in progress |
+| 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
+
+Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
+
+"Video pending": the deck follows the map's hook, example and goes-deeper facts. When
+`motion-factory/projects/<id>/script.json` lands on `feat/137-ai-literacy-chapters`, reconcile the chapter's
+wording and numbers with it, and set `videoId` to the project folder name (for example `207-...-EN`).
 
 ## How to add a chapter
 
@@ -39,3 +49,6 @@ Chapters 7 to 18 wait on content-factory `courses/ai-literacy/CHAPTERS.md` and
 - The deck is in no collection yet (Explore lists it by category). Adding it to a collection is a
   separate public-words change.
 - Chapter `videoURL` stays `null` until each Short is published.
+- Chapter 3 (207) does not use the Llama 3 blog facts in the map (seven times larger, four times more code,
+  over 5% non-English, Llama 2 helping filter data): the blog could not be read from this session. The chapter
+  uses Meta's model card instead. A human check of https://ai.meta.com/blog/meta-llama-3/ can add them.

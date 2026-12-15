@@ -5,7 +5,7 @@ AA = "https://www.media.mit.edu/publications/actionable-auditing-investigating-t
 CHAPTER = {
     "meta": {
         "id": "two_numbers",
-        "order": 5,
+        "order": 9,
         "title": "Two numbers: 0.8% and 34.7%",
         "videoId": "205-twoNumbers-EN",
         "videoURL": None,
