@@ -14,7 +14,7 @@ CHAPTER = {
     "core": [
         ("Two days before a US primary election, thousands of voters got a robocall in a famous voice. Whose voice was it, really?",
          "A fake of President Biden's voice, made with AI.",
-         "Think of the White House", FCC),
+         "Think of the New Hampshire primary", FCC),
         ("Why is a familiar voice on the phone no longer proof of who is calling?",
          "A convincing copy of a voice can be made quickly with commercial tools.",
          "Remember the fake President", FCC),

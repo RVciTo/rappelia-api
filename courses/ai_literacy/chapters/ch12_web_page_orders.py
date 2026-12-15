@@ -27,7 +27,7 @@ CHAPTER = {
          "Think of a forged note", OWASP),
         ("Researchers hid orders for Bing Chat in a web page. Where did they put them?",
          "In the page's code, in comments that visitors never see.",
-         "View the source of a site", GRESHAKEPDF),
+         "Not in the visible text", GRESHAKEPDF),
         ("Why is prompt injection more dangerous for an AI that can send emails or move files?",
          "Whatever it is allowed to do, a hidden instruction can try to make it do.",
          "Think about its access", OWASP),

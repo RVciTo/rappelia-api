@@ -38,7 +38,7 @@ CHAPTER = {
          "Count who is in the photos", GS),
         ("What balanced photo set did the researchers build to measure the gap?",
          "Portraits of 1,270 members of six national parliaments, balanced by gender and skin type.",
-         "Elected faces from Africa and Europe", GSPDF),
+         "Count the countries", GSPDF),
         ("Microsoft's face system was 93.7% accurate overall. How often was it wrong on darker-skinned women?",
          "20.8% of the time.",
          "Compare with its headline score", GSPDF),

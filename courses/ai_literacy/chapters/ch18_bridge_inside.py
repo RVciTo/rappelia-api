@@ -52,7 +52,7 @@ CHAPTER = {
          "Neighbors in the city", ANTH),
         ("Why does a network spread each idea across many neurons?",
          "It stores more ideas than it has neurons.",
-         "Think of storage space", TM23),
+         "Which outnumbers which?", TM23),
         ("In the earlier study that came first, how big was the model Anthropic took apart?",
          "Tiny: one layer with 512 neurons.",
          "A practice model", TM23),

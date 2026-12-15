@@ -47,7 +47,7 @@ CHAPTER = {
          "Think of weather and angles", CVPR),
         ("Besides road signs, what did the same researchers fool with a single sticker?",
          "A microwave, which an image AI then labeled a phone.",
-         "Something in a kitchen", EYK),
+         "An everyday object, not a sign", EYK),
         ("Why do researchers publish attacks like the stop sign stickers?",
          "So defenders learn what to test for and can build sturdier vision systems.",
          "Think of a fire drill", CVPR),

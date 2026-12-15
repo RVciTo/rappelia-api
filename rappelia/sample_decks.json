@@ -20950,7 +20950,7 @@
       {
         "front": "In an analysis of 52 languages, which language needed the fewest tokens per message?",
         "back": "English.",
-        "hint": "The web's biggest language",
+        "hint": "Count the tokens in your own language",
         "referenceLink": "https://www.artfish.ai/p/all-languages-are-not-created-tokenized",
         "chapterId": "strawberry",
         "tier": "deeper"
@@ -21038,7 +21038,7 @@
       {
         "front": "Besides road signs, what did the same researchers fool with a single sticker?",
         "back": "A microwave, which an image AI then labeled a phone.",
-        "hint": "Something in a kitchen",
+        "hint": "An everyday object, not a sign",
         "referenceLink": "https://arxiv.org/abs/1707.08945",
         "chapterId": "stop_sign",
         "tier": "deeper"
@@ -21126,7 +21126,7 @@
       {
         "front": "What balanced photo set did the researchers build to measure the gap?",
         "back": "Portraits of 1,270 members of six national parliaments, balanced by gender and skin type.",
-        "hint": "Elected faces from Africa and Europe",
+        "hint": "Count the countries",
         "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
         "chapterId": "two_numbers",
         "tier": "deeper"
@@ -21206,7 +21206,7 @@
       {
         "front": "Researchers found a pattern inside one AI tied to a kind of behavior. Which one?",
         "back": "Flattery: the pattern lights up on flattering praise.",
-        "hint": "Think of a too-nice chatbot",
+        "hint": "A social habit, not a skill",
         "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
         "chapterId": "grown_not_built",
         "tier": "core"
@@ -21310,7 +21310,7 @@
       {
         "front": "Why does the training text decide what a model can know?",
         "back": "Its odds for the next token come only from that text: what it never read, it can only guess.",
-        "hint": "Where do its predictions come from?",
+        "hint": "Look at its only input",
         "referenceLink": "https://arxiv.org/abs/2005.14165",
         "chapterId": "fifteen_trillion",
         "tier": "core"
@@ -21742,7 +21742,7 @@
       {
         "front": "What shape does accuracy make across positions in a long input?",
         "back": "A U shape: high at the start, low in the middle, higher again at the end.",
-        "hint": "A letter of the alphabet",
+        "hint": "Sketch the curve across positions",
         "referenceLink": "https://arxiv.org/abs/2307.03172",
         "chapterId": "lost_in_middle",
         "tier": "deeper"
@@ -21886,7 +21886,7 @@
       {
         "front": "Researchers hid orders for Bing Chat in a web page. Where did they put them?",
         "back": "In the page's code, in comments that visitors never see.",
-        "hint": "View the source of a site",
+        "hint": "Not in the visible text",
         "referenceLink": "https://arxiv.org/pdf/2302.12173",
         "chapterId": "web_page_orders",
         "tier": "core"
@@ -21966,7 +21966,7 @@
       {
         "front": "Two days before a US primary election, thousands of voters got a robocall in a famous voice. Whose voice was it, really?",
         "back": "A fake of President Biden's voice, made with AI.",
-        "hint": "Think of the White House",
+        "hint": "Think of the New Hampshire primary",
         "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
         "chapterId": "fake_president_call",
         "tier": "core"
@@ -22174,7 +22174,7 @@
       {
         "front": "Each model was trained on text from the model before it, nine times over. A prompt about church towers ended up about what?",
         "back": "Jackrabbits: a list of jackrabbits with differently colored tails.",
-        "hint": "A long-eared animal",
+        "hint": "Read the ninth generation's output",
         "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
         "chapterId": "jackrabbits",
         "tier": "core"
@@ -22270,7 +22270,7 @@
       {
         "front": "What was the original prompt in the jackrabbit test about?",
         "back": "How medieval church towers were built.",
-        "hint": "Stone and bells",
+        "hint": "Think of the topic before any drift",
         "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
         "chapterId": "jackrabbits",
         "tier": "deeper"
@@ -22582,7 +22582,7 @@
       {
         "front": "Why does a network spread each idea across many neurons?",
         "back": "It stores more ideas than it has neurons.",
-        "hint": "Think of storage space",
+        "hint": "Which outnumbers which?",
         "referenceLink": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
         "chapterId": "bridge_inside",
         "tier": "deeper"

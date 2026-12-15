@@ -53,7 +53,7 @@ CHAPTER = {
          "Mind the date", LOSTPDF),
         ("What shape does accuracy make across positions in a long input?",
          "A U shape: high at the start, low in the middle, higher again at the end.",
-         "A letter of the alphabet", LOST),
+         "Sketch the curve across positions", LOST),
     ],
     "notes": [
         {

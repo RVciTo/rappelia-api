@@ -27,7 +27,7 @@ CHAPTER = {
          "When did its reading end?", L3),
         ("Why does the training text decide what a model can know?",
          "Its odds for the next token come only from that text: what it never read, it can only guess.",
-         "Where do its predictions come from?", GPT3),
+         "Look at its only input", GPT3),
         ("After pretraining alone, what is a model still missing to be an assistant?",
          "Training to follow requests helpfully, which comes later with people's examples and feedback.",
          "Reading is not yet helping", IGPTBLOG),

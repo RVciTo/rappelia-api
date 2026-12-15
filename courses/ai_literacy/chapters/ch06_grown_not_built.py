@@ -29,7 +29,7 @@ CHAPTER = {
          "Think of a car with a sealed hood", CBS),
         ("Researchers found a pattern inside one AI tied to a kind of behavior. Which one?",
          "Flattery: the pattern lights up on flattering praise.",
-         "Think of a too-nice chatbot", ANTH),
+         "A social habit, not a skill", ANTH),
         ("What is interpretability research about?",
          "Working out what is going on inside a trained AI model.",
          "Read the word: interpret", BIO),

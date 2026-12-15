@@ -62,7 +62,7 @@ CHAPTER = {
          "Think of the bill", PETROV),
         ("In an analysis of 52 languages, which language needed the fewest tokens per message?",
          "English.",
-         "The web's biggest language", YJ),
+         "Count the tokens in your own language", YJ),
     ],
     "notes": [
         {

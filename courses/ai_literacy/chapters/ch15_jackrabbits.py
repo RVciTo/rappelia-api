@@ -14,7 +14,7 @@ CHAPTER = {
     "core": [
         ("Each model was trained on text from the model before it, nine times over. A prompt about church towers ended up about what?",
          "Jackrabbits: a list of jackrabbits with differently colored tails.",
-         "A long-eared animal", NATURE),
+         "Read the ninth generation's output", NATURE),
         ("When a model learns from text written by models, what disappears first?",
          "The rare, unusual cases: each round keeps the common and loses the rare.",
          "The edges of the picture", PREPRINT),
@@ -52,7 +52,7 @@ CHAPTER = {
          "Mind the experiment's scale", NATURE),
         ("What was the original prompt in the jackrabbit test about?",
          "How medieval church towers were built.",
-         "Stone and bells", NATURE),
+         "Think of the topic before any drift", NATURE),
     ],
     "notes": [
         {
