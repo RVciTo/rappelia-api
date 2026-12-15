@@ -20422,5 +20422,348 @@
       }
     ],
     "isActive": false
+  },
+  {
+    "stableId": "ai_literacy_course",
+    "name": "AI Literacy",
+    "description": "Learn how AI really works, one short video at a time: prediction, hallucinations, tokens, tricks, bias and what's inside.",
+    "color": "indigo",
+    "category": "Technology",
+    "language": "en",
+    "difficulty": "Beginner",
+    "tags": [
+      "ai",
+      "ai literacy",
+      "chatbots",
+      "critical thinking",
+      "video course"
+    ],
+    "chapters": [
+      {
+        "id": "next_word",
+        "order": 1,
+        "title": "Your chatbot is predicting",
+        "videoId": "201-nextWord-EN",
+        "videoURL": null,
+        "summary": "A chatbot doesn't look up an answer: it predicts. It scores every word piece it knows (about 200,000 for GPT-4o), picks a likely one and repeats, one piece at a time. That's why it sounds fluent, and why it can be fluently wrong."
+      },
+      {
+        "id": "six_cases",
+        "order": 2,
+        "title": "Six cases that never existed",
+        "videoId": "202-sixCases-EN",
+        "videoURL": null,
+        "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source."
+      }
+    ],
+    "cards": [
+      {
+        "front": "According to the video, what is your chatbot doing when it replies?",
+        "back": "Predicting: it writes the reply one word piece at a time, choosing a likely next piece each time.",
+        "hint": "The video's hook has the verb",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "Before choosing the next word piece, what does the model give every piece it knows?",
+        "back": "A score for how likely that piece is to come next. The highest score usually wins.",
+        "hint": "Think of the bars on screen",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "About how many word pieces can GPT-4o's tokenizer choose from?",
+        "back": "About 200,000. GPT-4o's tokenizer, o200k_base, has a vocabulary of about 200,000 tokens.",
+        "hint": "The tokenizer's name holds a clue",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "\"The capital of France is...\" Which word piece scores highest in the video's demo?",
+        "back": "Paris, so Paris usually comes out next.",
+        "hint": "Finish the sentence yourself",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "After the model picks a word piece, what happens next?",
+        "back": "It adds that piece to the text and repeats the whole step for the next piece, over and over, one piece at a time.",
+        "hint": "Score, pick, and then...",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "Where did the model learn its odds for which piece comes next?",
+        "back": "From billions of words of training text.",
+        "hint": "Before you ever typed a word",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "How many tokens were the GPT-3 models trained on, according to OpenAI's 2020 paper?",
+        "back": "300 billion tokens in total.",
+        "hint": "Think hundreds of something",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "What is a token?",
+        "back": "A chunk of text a model reads and writes: a character, part of a word, a whole word or punctuation.",
+        "hint": "The video calls it a word piece",
+        "referenceLink": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "By OpenAI's rule of thumb, about how many characters of English text make one token?",
+        "back": "About 4 characters.",
+        "hint": "Less than an average word",
+        "referenceLink": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "Why can the same word become different tokens?",
+        "back": "Spaces and capitals change the split: in GPT-4o's tokenizer, \" strawberry\" with a space in front is one token, \"strawberry\" alone is three.",
+        "hint": "Look at what comes before the word",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "In the video's France demo, are the scores on screen (92, 4, 3, 1) real measurements?",
+        "back": "No. They are an illustration: the scores are made up, the mechanism is not.",
+        "hint": "Read the small print on screen",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "Why does a chatbot sound so fluent?",
+        "back": "Each piece it writes is a likely next piece, learned from billions of words of text, so its sentences read naturally.",
+        "hint": "Where its odds come from",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "Why can a chatbot be fluently wrong?",
+        "back": "It picks what is likely to come next, not what has been checked as true, so a false sentence can sound just as smooth.",
+        "hint": "Likely is not the same as...",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "What did OpenAI's GPT-4 technical report (2023) say about the model's reliability?",
+        "back": "That GPT-4 still is not fully reliable: it \"hallucinates\" facts and makes reasoning errors.",
+        "hint": "The makers' own warning",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "A chatbot answers in a confident, polished paragraph. What does the polish tell you about accuracy?",
+        "back": "Nothing on its own. Fluent is not true: check the facts that matter against a source.",
+        "hint": "The video's three-word rule",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "You need an exact date and a quote for a report. A chatbot gives both instantly. What's your next step?",
+        "back": "Treat them as a draft and confirm each one in a source you can open before you use them.",
+        "hint": "Sounds sure? Remember what it's doing",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word"
+      },
+      {
+        "front": "In Mata v. Avianca, how many court cases that never existed did the lawyer cite?",
+        "back": "Six.",
+        "hint": "Count the names on the court's list",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Which AI tool generated the fake cases in Mata v. Avianca?",
+        "back": "ChatGPT. One of the lawyers had used it to find cases for the brief.",
+        "hint": "A well-known chatbot",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Name the fake case the lawyer asked ChatGPT about directly.",
+        "back": "Varghese v. China Southern Airlines, presented as an 11th Circuit decision from 2019.",
+        "hint": "The first case on the video's list",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "The lawyer asked ChatGPT, \"Is Varghese a real case?\" What did it answer?",
+        "back": "Yes. It said the case was real and could be found in legal databases such as Westlaw and LexisNexis.",
+        "hint": "It didn't back down",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Besides case names, what details made the fake citations look real?",
+        "back": "Each came with a court, a date and quotes.",
+        "hint": "What any real citation contains",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "What penalty did the federal judge impose in June 2023?",
+        "back": "A $5,000 penalty, owed jointly by the two lawyers and their firm.",
+        "hint": "Dollars, four digits",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Besides the penalty, who did the court order the lawyers to write to?",
+        "back": "Their client, and each real judge falsely named as the author of a fake opinion.",
+        "hint": "Who was misled, and who was misnamed?",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Did the judge in Mata v. Avianca say that using AI for legal work is improper in itself?",
+        "back": "No. He wrote there is nothing inherently improper about using a reliable AI tool, but lawyers must ensure their filings are accurate.",
+        "hint": "Read the order's first paragraph",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "What made the court's view of the lawyers worse than a single mistake?",
+        "back": "They continued to stand by the fake opinions after the court's orders called their existence into question.",
+        "hint": "What they did after being warned",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Why would a chatbot invent a court case?",
+        "back": "On its own it doesn't look things up: it predicts text, and a confident citation sounds more likely than \"I don't know.\"",
+        "hint": "Recall how it writes (chapter 1)",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "Complete the video's line: \"It writes what a citation looks like, not...\"",
+        "back": "...one it has found.",
+        "hint": "Looks like versus...",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "What is an AI hallucination?",
+        "back": "A plausible but false statement a model generates with confidence, like a citation to a case that never existed.",
+        "hint": "The video's name for invented answers",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "According to OpenAI (2025), why does accuracy-only grading push models to guess?",
+        "back": "A guess can score while \"I don't know\" always scores zero, so guessing looks better on the scoreboard than admitting uncertainty.",
+        "hint": "Think of a multiple-choice test",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "A chatbot gives you a source. You ask it, \"Is this real?\" and it says yes. Is that a check?",
+        "back": "No. ChatGPT said yes about a fake case in Mata v. Avianca. Find and open the source yourself.",
+        "hint": "Who is checking whom?",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases"
+      },
+      {
+        "front": "A chatbot lists three studies for your essay. What is the minimum check before you cite them?",
+        "back": "Find each one yourself at the publisher or in a database, open it and confirm it says what's claimed.",
+        "hint": "The video's closing advice",
+        "referenceLink": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "chapterId": "six_cases"
+      }
+    ],
+    "sampleIdeas": [
+      {
+        "name": "Score, pick, repeat: how a chatbot writes",
+        "textDescription": "A chatbot doesn't look up an answer and print it. It writes the reply one word piece at a time. Take the video's sentence: \"The capital of France is...\" The model gives every word piece it knows a score for how likely it is to come next. Paris scores highest, so Paris usually comes out. Then it adds Paris to the text and starts again: score every piece, pick one, add it, repeat, until the reply is done. One piece at a time: that's the whole trick.\n\nThe scores on screen in the video (92 for Paris, 4 for \"a\", 3 for \"the\", 1 for Lyon) are an illustration. The video says so: the scores are made up, the mechanism is not.\n\nWhere do the real scores come from? From training. The model learned which pieces tend to follow which from billions of words of text. For scale: OpenAI's 2020 paper on GPT-3 describes it as an autoregressive language model, meaning it predicts each next piece from the ones before it, and says all GPT-3 models were trained on a total of 300 billion tokens.\n\nWhy this matters for you: everything a chatbot writes comes out of this loop. A reply sounds natural because each piece was a likely next piece. Nothing in the loop, by itself, checks that the sentence is true.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2005.14165",
+        "linkedCardIndices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "About 200,000 word pieces",
+        "textDescription": "The video says the model scores every word piece it knows: about two hundred thousand. Those pieces are called tokens, and the full list is the model's vocabulary. GPT-4o uses a tokenizer called o200k_base, which OpenAI publishes in its open-source tiktoken library. Its vocabulary holds about 200,000 entries (200,019 when a few special control tokens are counted).\n\nA token is not always a word. OpenAI explains that a token can be a character, part of a word, a whole word or punctuation, and that spaces change how text is split. As a rule of thumb for English, OpenAI gives 1 token as about 4 characters, and 100 tokens as about 75 words.\n\nSpaces matter more than you'd think. In o200k_base, \" strawberry\" with a space in front, as it appears inside a question, is one token. Written alone with no space, \"strawberry\" becomes three pieces: st, raw, berry. OpenAI's help page warns that red, Red and red with a leading space can be encoded differently, and that a token ID from one model should not be assumed for another.\n\nWhy it matters: the model never handles your text as letters, or even as words. It handles IDs from this list of about 200,000 pieces. That's the root of the strawberry mistake in chapter 3, and the reason chatbot services count usage, limits and costs in tokens rather than words.",
+        "videoURL": null,
+        "externalLinkURL": "https://github.com/openai/tiktoken",
+        "linkedCardIndices": [
+          2,
+          7,
+          8,
+          9
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "Fluent is not true",
+        "textDescription": "The video ends on a rule: fluent is not true. A chatbot's sentences sound right because it learned the odds of which piece follows which from billions of words of text. Those odds reward what sounds like a good answer. They don't, by themselves, guarantee a correct one.\n\nThe video shows both sides. Asked \"What is a black hole?\", the chatbot gives a smooth, correct answer: a region of space where gravity is so strong that not even light can escape. Asked \"How many r's are in strawberry?\", chatbots gave answers like \"There are two r's in strawberry\" in 2024; TechCrunch reported that GPT-4o and Claude answered two. The answer is three. Both replies came out of the same loop, in the same confident tone.\n\nThe makers say this too. In its GPT-4 technical report (2023), OpenAI wrote that GPT-4 \"still is not fully reliable\" and that it \"hallucinates\" facts and makes reasoning errors. The report adds that great care should be taken with model outputs, particularly in high-stakes contexts. Chapter 2 shows what happens when someone forgets this in a courtroom.\n\nHow to use this: treat a chatbot's tone as information about style, not about accuracy. When the answer matters (a date, a name, a quote, a number), check it against a source you can open. Next time it sounds sure, remember: it's predicting.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2303.08774",
+        "linkedCardIndices": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "Mata v. Avianca: what happened",
+        "textDescription": "In 2022, Roberto Mata sued the airline Avianca, saying a metal serving cart struck his knee on a flight to New York. On 1 March 2023 his lawyers filed a brief that cited court cases that never existed. The video lists six: Varghese v. China Southern Airlines, Shaboon v. Egyptair, Petersen v. Iran Air, Martinez v. Delta Air Lines, Estate of Durden v. KLM and Miller v. United Airlines. Each came with a court, a date and quotes.\n\nOne lawyer, Steven Schwartz, had used ChatGPT. The court records that he asked it \"Is Varghese a real case\" and that ChatGPT answered it had supplied real authorities that could be found on Westlaw and LexisNexis. He told the court: \"I just never thought it could be made up.\"\n\nOn 22 June 2023, Judge P. Kevin Castel of the federal court in New York (Southern District of New York) imposed a $5,000 penalty on the two lawyers and their firm, jointly. He also ordered them to send letters to their client and to each real judge falsely named as the author of a fake opinion.\n\nTwo details in the order are worth remembering. First, the judge wrote that there is \"nothing inherently improper\" about using a reliable AI tool for assistance; the rules give lawyers a gatekeeping role to ensure their filings are accurate. Second, he wrote that they submitted the fake opinions and then \"continued to stand by\" them after judicial orders called their existence into question. Trusting the tool was the first mistake. Not checking when warned made it far worse.",
+        "videoURL": null,
+        "externalLinkURL": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "linkedCardIndices": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "chapterId": "six_cases"
+      },
+      {
+        "name": "Why a chatbot invents a citation",
+        "textDescription": "Why would an AI invent a court case? The video's answer: on its own, it doesn't look things up. It predicts text. A citation has a recognisable shape: names, a \"v.\", a court, a year, a quote. The model writes what a citation looks like, not one it has found. And a confident citation sounds more likely than \"I don't know.\"\n\nThe court's own reading of the fake Varghese opinion shows this shape without substance. The order calls its legal analysis \"gibberish\" and notes that it \"abruptly ends without a conclusion\". Some decisions cited inside it had correct names and citations but did not contain the language quoted. Real-looking pieces, stitched into something that never existed.\n\nOpenAI describes the same problem. In a 2025 research post, it defines hallucinations as \"plausible but false statements generated by language models\" and argues that models hallucinate partly because standard training and evaluation reward guessing over acknowledging uncertainty. Its comparison is a multiple-choice test: a wild guess might score, a blank always scores zero, so a model graded only on accuracy learns to guess. OpenAI proposes penalising confident errors more than uncertainty, and giving partial credit for saying it doesn't know.\n\nThat's what the video calls a hallucination. The fix on your side doesn't wait for better scoreboards: check every source it gives you.",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/why-language-models-hallucinate/",
+        "linkedCardIndices": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "chapterId": "six_cases"
+      },
+      {
+        "name": "Check every source: what a real check looks like",
+        "textDescription": "Check every source. That's the video's advice, and Mata v. Avianca shows what a real check looks like.\n\nAsking the chatbot is not a check. Schwartz asked ChatGPT whether Varghese was real, and it said yes. A tool that predicts text can predict a reassuring answer as easily as a citation. The check has to happen outside the chat.\n\nA real check has three steps. First, find the source yourself, in the place it should live: a court database for a case, the journal or publisher for a study, the official site for a law or a statistic. Second, open it and read the part you rely on: the court found that some real decisions cited inside the fake Varghese did not contain the words quoted from them. Third, if you can't find it, don't use it. In Mata v. Avianca, the airline's lawyers told the court they were unable to locate most of the cases cited, and the court could not find them either. That's how the fakes came to light.\n\nCourt records like these are public, which makes this kind of check possible for anyone. The docket for Mata v. Avianca on CourtListener lists the filings in the case, including the 22 June 2023 order on sanctions. The habit works far beyond law: sources a chatbot gives you for an essay, a news claim or a work report deserve the same three steps. A lawyer trusted it once.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "linkedCardIndices": [
+          19,
+          23,
+          29,
+          30
+        ],
+        "chapterId": "six_cases"
+      }
+    ]
   }
 ]

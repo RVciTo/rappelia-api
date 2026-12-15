@@ -81,6 +81,8 @@ Publish the Remote Config change; clients pick it up on their next refresh
 ```
 rappelia-api/
 ├── scripts/validate.py          # deck validator (run by CI)
+├── scripts/app_decode_check.sh  # decode the decks with the app's own Swift models (§3.4)
+├── courses/ai_literacy/         # chapter sources, builder and source log of ai_literacy_course
 ├── .github/workflows/validate.yml
 ├── README.md                    # this file
 └── rappelia/
@@ -111,6 +113,7 @@ Top-level: `[Deck, Deck, ...]`. Each deck object:
 | `cards`        | `[Card]`   |    ✅    | 15–55 cards is the working range. Hard floor: 5. Order matters — `linkedCardIndices` references it.    |
 | `sampleIdeas`  | `[Idea]`   |    ✅    | 0–11 study notes. May be `[]` but **the field must exist**.                                            |
 | `isActive`     | `bool`     |    ❌    | Optional, default `true`. Set `false` to **soft-delete** a deck without removing its data.             |
+| `chapters`     | `[Chapter]`|    ❌    | Optional. Only for video-course decks (one chapter per video). See §3.3. When present, every card and idea carries a `chapterId`. |
 
 **Fields the schema does NOT define (do not add):** `id`, `version`, `affiliateURL`, anything else. The client generates `id` at decode time.
 
@@ -125,6 +128,8 @@ Top-level: `[Deck, Deck, ...]`. Each deck object:
 | `front` | `string` |    ✅    | Question/prompt. One idea per card. Avoid lists — split them up.   |
 | `back`  | `string` |    ✅    | Answer. Self-contained — readable without seeing the front.        |
 | `hint`  | `string` |    optional    | Short nudge (≤ ~60 chars). May be omitted (the app treats it as optional), but prefer to write one. |
+| `referenceLink` | `string \| null` | optional | Full `https://` URL of the primary source for this card's fact. Ignored by the Explore import today; read by the app's file-import decoder (`CardExport`). |
+| `chapterId` | `string` | only in chaptered decks | The `id` of the card's chapter (§3.3). Must not appear in a deck without `chapters`. |
 
 No HTML, no Markdown rendering — text is shown as-is. Use straight punctuation, but curly quotes (`'` `"`) are acceptable and preserved.
 
@@ -147,8 +152,84 @@ No HTML, no Markdown rendering — text is shown as-is. Use straight punctuation
 | `videoURL`          | `string \| null`|    ❌    | Full `https://` URL or `null`. Omit the key or use `null` if absent.                            |
 | `externalLinkURL`   | `string \| null`|    ❌    | Full `https://` URL or `null`.                                                                  |
 | `linkedCardIndices` | `[int]`         |    ✅    | Zero-based indices into this deck's `cards` array. Every index **must be `< cards.count`**. May be `[]`. |
+| `chapterId`         | `string`        | only in chaptered decks | The `id` of the note's chapter (§3.3). Linked cards must belong to the same chapter. |
 
 `linkedCardIndices` is the most error-prone field. If you reorder, insert, or delete cards, **re-verify every `linkedCardIndices` array in that deck**. Out-of-range indices crash silently (the link just doesn't render) and waste the note.
+
+### 3.3 Chapters (video-course decks)
+
+A video-course deck follows a series of short videos: **one chapter per video**,
+each with a few study notes and many flashcards. The first such deck is
+`ai_literacy_course` (built from the Rappelia YouTube Shorts). The format is
+**additive and backward compatible**: today's app ignores the new keys and
+imports the deck as a flat deck (checked against the app's decoders, see
+§3.4). An app that knows chapters can group cards and notes by `chapterId`
+and show each chapter's video.
+
+Top-level, next to `cards` and `sampleIdeas`:
+
+```json
+"chapters": [
+  {
+    "id": "next_word",
+    "order": 1,
+    "title": "Your chatbot is predicting",
+    "videoId": "201-nextWord-EN",
+    "videoURL": null,
+    "summary": "A chatbot doesn't look up an answer: it predicts. ..."
+  }
+]
+```
+
+| Field      | Type             | Required | Notes |
+| ---------- | ---------------- | :------: | ----- |
+| `id`       | `string`         |    ✅    | Permanent chapter key, snake_case ASCII, unique in the deck. Never rename: cards and notes point to it. |
+| `order`    | `int`            |    ✅    | Display order, unique in the deck, starting at 1. May change when the course is reordered; `id` does not. |
+| `title`    | `string`         |    ✅    | User-facing chapter title, in the deck's language. |
+| `videoId`  | `string`         |    ✅    | The video's production id in content-factory (`motion-factory/projects/<videoId>`), for traceability. Not user-facing. |
+| `videoURL` | `string \| null` |    ✅    | Full `https://` URL of the published video, or `null` until it is published. The key is always present. |
+| `summary`  | `string`         |    ✅    | 1 to 3 sentences, user-facing: the chapter's one idea, in the video's words. |
+
+Every card and every idea in a chaptered deck carries `"chapterId": "<chapter id>"`,
+and every card carries `"referenceLink"` (the primary source of its fact). A card
+in a chaptered deck looks like this:
+
+```json
+{
+  "front": "About how many word pieces can GPT-4o's tokenizer choose from?",
+  "back": "About 200,000. GPT-4o's tokenizer, o200k_base, has a vocabulary of about 200,000 tokens.",
+  "hint": "The tokenizer's name holds a clue",
+  "referenceLink": "https://github.com/openai/tiktoken",
+  "chapterId": "next_word"
+}
+```
+
+Rules (checked by `scripts/validate.py`):
+
+- Each chapter has **10 to 20 cards** and **2 to 4 ideas**.
+- A note's `linkedCardIndices` point only to cards of its own chapter.
+- Indices stay deck-wide (into the one `cards` array), as for any deck.
+- New chapters append their cards and ideas at the **end** of the arrays, so
+  existing `linkedCardIndices` stay valid. Card order does not follow chapter
+  order; group by `chapterId`, sort chapters by `order`.
+- `videoURL`, `externalLinkURL` and `referenceLink` are `null` or `https://`.
+
+Editorial contract for a chapter (from the order of 15 Dec 2026, https://github.com/RVciTo/rappelia-api/issues/11):
+the video is the source of truth. Its facts, numbers and examples appear in the
+cards and notes in the video's own words, so a viewer recognises them. Notes run
+150 to 400 words, go deeper than the video and cite their source in
+`externalLinkURL`. Every number traces to a primary source, listed in
+`courses/ai_literacy/SOURCES.md`.
+
+### 3.4 Checking that the app still imports a deck
+
+`scripts/app_decode_check.sh` copies the app's own decoders (`SampleCard`,
+`SampleIdea`, `SampleDeck`, `CardExport`, `StudyIdeaExport`) from a local
+checkout of the Rappelia app, compiles them with `swiftc` and decodes
+`rappelia/sample_decks.json`. It needs macOS with Swift and the app repo at
+`~/Code/rappelia` (or pass its path). All of these decoders read known keys
+only, so unknown keys (`chapters`, `chapterId`, `referenceLink` on the Explore
+path) are ignored.
 
 ---
 

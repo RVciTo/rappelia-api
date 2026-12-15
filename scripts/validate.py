@@ -17,6 +17,10 @@ REQUIRED_CARD = {'front', 'back'}
 REQUIRED_IDEA = {'name', 'textDescription', 'linkedCardIndices'}
 ALLOWED_LANG = {'en', 'fr'}
 ALLOWED_DIFF = {'Beginner', 'Intermediate', 'Advanced', 'Débutant', 'Intermédiaire', 'Avancé'}
+REQUIRED_CHAPTER = {'id', 'order', 'title', 'videoId', 'videoURL', 'summary'}
+# Editorial contract for chaptered (video course) decks, see README section 3.3.
+CHAPTER_CARDS = (10, 20)
+CHAPTER_IDEAS = (2, 4)
 ALLOWED_COLOR = {'blue', 'green', 'orange', 'pink', 'purple', 'red', 'yellow', 'indigo',
                  'teal', 'mint', 'cyan', 'brown'}
 
@@ -28,6 +32,63 @@ def load(path):
     except (OSError, ValueError) as e:
         print(f'{path}: cannot load JSON: {e}')
         sys.exit(1)
+
+
+def is_url_or_none(v):
+    return v is None or (isinstance(v, str) and v.startswith('https://'))
+
+
+def check_chapters(d, sid, errors):
+    """Optional `chapters` array: one chapter per video, every card and idea tagged."""
+    cards = d.get('cards', [])
+    ideas = d.get('sampleIdeas', [])
+    if 'chapters' not in d:
+        for j, c in enumerate(cards):
+            if 'chapterId' in c:
+                errors.append(f'{sid} card[{j}]: chapterId on a deck without chapters')
+        for j, s in enumerate(ideas):
+            if 'chapterId' in s:
+                errors.append(f'{sid} idea[{j}]: chapterId on a deck without chapters')
+        return
+    chapters = d['chapters']
+    if not isinstance(chapters, list) or not chapters:
+        errors.append(f'{sid}: chapters must be a non-empty array')
+        return
+    ids, orders = set(), set()
+    for k, ch in enumerate(chapters):
+        miss = REQUIRED_CHAPTER - ch.keys()
+        if miss:
+            errors.append(f'{sid} chapter[{k}]: missing {miss}')
+        cid = ch.get('id')
+        if not isinstance(cid, str) or not cid or not cid.isascii() or cid in ids:
+            errors.append(f'{sid} chapter[{k}]: id must be a unique ASCII string, got {cid!r}')
+        ids.add(cid)
+        order = ch.get('order')
+        if not isinstance(order, int) or isinstance(order, bool) or order in orders:
+            errors.append(f'{sid} chapter[{k}]: order must be a unique integer, got {order!r}')
+        orders.add(order)
+        for key in ('title', 'videoId', 'summary'):
+            if not isinstance(ch.get(key), str) or not ch.get(key):
+                errors.append(f'{sid} chapter[{k}]: {key} must be a non-empty string')
+        if not is_url_or_none(ch.get('videoURL')):
+            errors.append(f'{sid} chapter[{k}]: videoURL must be null or an https URL')
+    for j, c in enumerate(cards):
+        if c.get('chapterId') not in ids:
+            errors.append(f'{sid} card[{j}]: chapterId {c.get("chapterId")!r} is not a chapter id')
+    for j, s in enumerate(ideas):
+        cid = s.get('chapterId')
+        if cid not in ids:
+            errors.append(f'{sid} idea[{j}]: chapterId {cid!r} is not a chapter id')
+        for k in s.get('linkedCardIndices', []):
+            if isinstance(k, int) and 0 <= k < len(cards) and cards[k].get('chapterId') != cid:
+                errors.append(f'{sid} idea[{j}]: links card {k} from another chapter')
+    for cid in ids:
+        nc = sum(1 for c in cards if c.get('chapterId') == cid)
+        ni = sum(1 for s in ideas if s.get('chapterId') == cid)
+        if not CHAPTER_CARDS[0] <= nc <= CHAPTER_CARDS[1]:
+            errors.append(f'{sid} chapter {cid}: {nc} cards (want {CHAPTER_CARDS[0]}-{CHAPTER_CARDS[1]})')
+        if not CHAPTER_IDEAS[0] <= ni <= CHAPTER_IDEAS[1]:
+            errors.append(f'{sid} chapter {cid}: {ni} ideas (want {CHAPTER_IDEAS[0]}-{CHAPTER_IDEAS[1]})')
 
 
 def main(argv):
@@ -59,12 +120,18 @@ def main(argv):
                 errors.append(f'{sid} card[{j}]: missing {REQUIRED_CARD - c.keys()}')
             if 'hint' in c and not isinstance(c['hint'], str):
                 errors.append(f'{sid} card[{j}]: hint must be a string')
+            if 'referenceLink' in c and not is_url_or_none(c['referenceLink']):
+                errors.append(f'{sid} card[{j}]: referenceLink must be null or an https URL')
         for j, s in enumerate(d.get('sampleIdeas', [])):
             if REQUIRED_IDEA - s.keys():
                 errors.append(f'{sid} idea[{j}]: missing {REQUIRED_IDEA - s.keys()}')
             for k in s.get('linkedCardIndices', []):
                 if not isinstance(k, int) or k < 0 or k >= n:
                     errors.append(f'{sid} idea[{j}]: linkedCardIndices {k} out of range (0..{n - 1})')
+            for key in ('videoURL', 'externalLinkURL'):
+                if not is_url_or_none(s.get(key)):
+                    errors.append(f'{sid} idea[{j}]: {key} must be null or an https URL')
+        check_chapters(d, sid, errors)
 
     all_deck_ids = {d.get('stableId') for d in decks}
     col_ids = set()
