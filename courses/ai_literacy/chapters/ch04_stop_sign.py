@@ -14,7 +14,7 @@ CHAPTER = {
     "cards": [
         ("In the 2018 study, what did researchers put on a real stop sign?",
          "A few black and white stickers.",
-         "Two colours, small pieces", EYK),
+         "Two colors, small pieces", EYK),
         ("What did the AI read the stickered stop sign as?",
          "Speed Limit 45.",
          "A different road sign", EYK),
@@ -27,7 +27,7 @@ CHAPTER = {
         ("Why did the researchers make the stickers look like graffiti?",
          "Graffiti is common vandalism on real signs, so most people expect it and ignore it.",
          "What people are used to seeing", EYK),
-        ("Was the AI fooled in the study the system of a car on sale?",
+        ("Was the AI fooled in the study part of a car on sale?",
          "No. It was a road-sign classifier built by the researchers, not a car on sale.",
          "Read the small print on screen", EYK),
         ("What is an adversarial example?",
@@ -49,7 +49,7 @@ CHAPTER = {
          "A high score on clean test images doesn't show the model resists deliberate tricks.",
          "Clean tests versus attacks", EYK),
         ("Besides road signs, what everyday object did the same researchers fool with a single sticker?",
-         "A microwave, which an image classifier then labelled as a phone.",
+         "A microwave, which an image classifier then labeled as a phone.",
          "Something in a kitchen", EYK),
         ("A company says its camera AI is 99% accurate. Based on the stop sign study, what should you ask next?",
          "How it was tested against deliberate tampering and in real-world conditions, not just on clean test images.",
@@ -103,7 +103,7 @@ CHAPTER = {
             "cards": [9, 10, 13, 3],
             "text": (
                 "That's why road-sign AI gets tested against tricks like this. The stop sign paper was partly about how to "
-                "test. Noting the lack of a standardised method, the researchers proposed a two-stage evaluation for physical "
+                "test. Noting the lack of a standardized method, the researchers proposed a two-stage evaluation for physical "
                 "attacks.\n\n"
                 "Stage one is a lab test: the stickered sign is photographed with the camera kept at various distances and "
                 "angles. Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to "

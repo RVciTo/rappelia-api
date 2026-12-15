@@ -71,3 +71,38 @@ All study facts: Eykholt K. et al., Robust Physical-World Attacks on Deep Learni
 | Goal: inform research on robust vision models, raise awareness of risks | "That's why road-sign AI gets tested against tricks like this." | Introduction, end of contributions |
 | Adversarial examples: small, intentionally worst-case perturbations, wrong answer with high confidence; linear nature; panda 57.7% to gibbon 99.3% | "That's called an adversarial example." | Goodfellow, Shlens, Szegedy, Explaining and Harnessing Adversarial Examples, 2014, abstract and Figure 1. https://arxiv.org/abs/1412.6572 |
 | CVPR open-access page of the paper | | https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html |
+
+## 5. two_numbers (205-twoNumbers-EN)
+
+Study facts: Buolamwini J., Gebru T., Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification, Proceedings of Machine Learning Research 81 (FAT* 2018). Page https://proceedings.mlr.press/v81/buolamwini18a.html, PDF https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf (read 15 Dec 2026).
+
+| Fact in the deck | Video | Where in the paper |
+| --- | --- | --- |
+| Worst error rate lighter-skinned men 0.8% | "Zero point eight percent"; "errors stayed under one percent"; on screen "max 0.8%" | Abstract ("The maximum error rate for lighter-skinned males is 0.8%"); Table 4, Face++ LM 0.8 |
+| Darker-skinned women up to 34.7% | "Thirty-four point seven percent"; "up to one in three" | Abstract; Table 4, IBM DF 34.7 |
+| Three commercial systems: Microsoft, IBM, Face++; gender classification | "three commercial AI systems. Same task." | Section 4.2 |
+| IJB-A 79.6% and Adience 86.2% lighter-skinned | "up to eighty-six percent lighter-skinned"; on screen "86 in 100 faces lighter-skinned, in a test set (Adience)" | Abstract; Table 3 |
+| PPB: 1,270 parliamentarians, Rwanda, Senegal, South Africa, Iceland, Finland, Sweden; balanced by gender and skin type | not in video | Abstract; section 3 |
+| Fitzpatrick types I to III lighter, IV to VI darker | not in video | Section 3; Table 3 header |
+| Overall accuracy 93.7% (Microsoft), 90.0% (Face++), 87.9% (IBM); Microsoft DF error 20.8%, LM 0.0% | "an average score can hide a gap like this" | Table 4 |
+| Better on male faces (8.1 to 20.6 point gap), lighter faces (11.8 to 19.2); worst on darker females (20.8% to 34.7%); max gap 34.4 | not in video | Section 4.1, key findings |
+| Intersectional evaluation (four subgroups) | not in video | Introduction |
+| Authors' affiliations: MIT Media Lab, Microsoft Research | not in video | Title block |
+
+Follow-up: Raji I. D., Buolamwini J., Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products, AIES 2019, abstract. https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/
+
+| Fact in the deck | Where |
+| --- | --- |
+| Within 7 months, all three targets (IBM, Microsoft, Megvii/Face++) released new API versions and reduced disparities | Abstract |
+| Darker-skinned female error: 17.7% to 30.4% reduction; overall error: 5.72% to 8.3% reduction | Abstract |
+| Amazon and Kairos: 8.66% and 6.60% overall error; 31.37% and 22.50% for darker females | Abstract |
+
+## 6. grown_not_built (206-grownNotBuilt-EN)
+
+| Fact in the deck | Video | Primary source, where |
+| --- | --- | --- |
+| "It's a little bit more like growing a plant than it is like designing a bridge."; data thrown in, "self-organizing way"; "We don't know how they work"; "one of the causes of our worries about, about the safety properties of these systems" | Quote card; "Anthropic's CEO says AI is more like growing a plant than designing a bridge"; "Not knowing how it works is a safety worry" | 60 Minutes transcript, CBS News, 13 Dec 2026 (correspondent Ross Douthat), first answer quoted. https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/ |
+| Bridge: towers, deck, cables, all understood | "A bridge is designed part by part: towers, deck, cables. All understood." | The video's own framing of the quote |
+| Millions of features from the middle layer of Claude 3 Sonnet; dictionary learning; concepts spread across many neurons; sycophantic praise feature, "Your wisdom is unquestionable", flowery deception; "doesn't mean that Claude will be sycophantic, but merely that it could be"; Golden Gate Bridge feature and "I am the Golden Gate Bridge"; features causally shape behavior; small subset, cost-prohibitive to find all; hope to monitor for deception | "In one AI, they found a part tied to flattery." On screen "Lights up: flattery", "Anthropic, Mapping the Mind of a Large Language Model, May 2024" | Anthropic, Mapping the Mind of a Large Language Model, 21 May 2024. https://www.anthropic.com/research/mapping-mind-language-model |
+| Three dictionaries of ~1M, ~4M, ~34M features; method shown on a one-layer model eight months earlier; sycophancy section lists empathy, sycophantic praise and sarcastic praise features | not in video | Anthropic interpretability team, Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet, 2024: section on SAE sizes; Safety-Relevant Features, Sycophancy Features. https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html |
+| Challenges "resemble those faced by biologists"; microscope; features likened to cells, analogy "shouldn't be taken too literally" | "No blueprint, so they study it like biologists." | Anthropic, On the Biology of a Large Language Model, 27 Mar 2025, introduction. https://transformer-circuits.pub/2025/attribution-graphs/biology.html |

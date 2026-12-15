@@ -20470,6 +20470,22 @@
         "videoId": "204-stopSign-EN",
         "videoURL": null,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example."
+      },
+      {
+        "id": "two_numbers",
+        "order": 5,
+        "title": "Two numbers: 0.8% and 34.7%",
+        "videoId": "205-twoNumbers-EN",
+        "videoURL": null,
+        "summary": "In 2018, three commercial AI systems guessed whether a face was a man or a woman. Worst error rate for lighter-skinned men: 0.8%. For darker-skinned women: up to 34.7%, about one in three. Nobody coded the bias: lopsided data can mean lopsided results, and an average score can hide the gap."
+      },
+      {
+        "id": "grown_not_built",
+        "order": 6,
+        "title": "Grown, not built",
+        "videoId": "206-grownNotBuilt-EN",
+        "videoURL": null,
+        "summary": "A bridge is designed part by part, and every part is understood. Anthropic's CEO says AI is more like growing a plant: a lot of data goes in and it organizes itself. With no blueprint, researchers study it like biologists, and found a part tied to flattery. Don't trust it for sounding sure: check it."
       }
     ],
     "cards": [
@@ -20791,7 +20807,7 @@
       {
         "front": "In the 2018 study, what did researchers put on a real stop sign?",
         "back": "A few black and white stickers.",
-        "hint": "Two colours, small pieces",
+        "hint": "Two colors, small pieces",
         "referenceLink": "https://arxiv.org/abs/1707.08945",
         "chapterId": "stop_sign"
       },
@@ -20824,7 +20840,7 @@
         "chapterId": "stop_sign"
       },
       {
-        "front": "Was the AI fooled in the study the system of a car on sale?",
+        "front": "Was the AI fooled in the study part of a car on sale?",
         "back": "No. It was a road-sign classifier built by the researchers, not a car on sale.",
         "hint": "Read the small print on screen",
         "referenceLink": "https://arxiv.org/abs/1707.08945",
@@ -20874,7 +20890,7 @@
       },
       {
         "front": "Besides road signs, what everyday object did the same researchers fool with a single sticker?",
-        "back": "A microwave, which an image classifier then labelled as a phone.",
+        "back": "A microwave, which an image classifier then labeled as a phone.",
         "hint": "Something in a kitchen",
         "referenceLink": "https://arxiv.org/abs/1707.08945",
         "chapterId": "stop_sign"
@@ -20885,6 +20901,223 @@
         "hint": "What did the 99% leave out?",
         "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
         "chapterId": "stop_sign"
+      },
+      {
+        "front": "In the 2018 Gender Shades study, what was the worst error rate for lighter-skinned men?",
+        "back": "0.8%, under 1 in 100.",
+        "hint": "The first of the video's two numbers",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "In the same study, what was the worst error rate for darker-skinned women?",
+        "back": "34.7%, up to about 1 in 3.",
+        "hint": "The second of the two numbers",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "What task were the three commercial AI systems doing in Gender Shades?",
+        "back": "Saying whether a face in a photo is a man or a woman.",
+        "hint": "A two-way label",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Whose face-analysis systems did Gender Shades test?",
+        "back": "Microsoft's, IBM's and Face++'s: three commercial systems.",
+        "hint": "Three companies, one from China",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Who carried out the Gender Shades study?",
+        "back": "Joy Buolamwini (MIT Media Lab) and Timnit Gebru (Microsoft Research), published in 2018.",
+        "hint": "Two researchers",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "In the Adience face test set, what share of faces were lighter-skinned?",
+        "back": "About 86 in 100 (86.2%).",
+        "hint": "A large majority",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Did anyone write the bias into the face AIs' code?",
+        "back": "No. Nobody coded the bias. Lopsided data can mean lopsided results.",
+        "hint": "Look at the data, not the code",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "What balanced test set did the Gender Shades researchers build?",
+        "back": "The Pilot Parliaments Benchmark: 1,270 members of six national parliaments, balanced by gender and skin type.",
+        "hint": "Politicians from six countries",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Which group did all three systems misclassify most?",
+        "back": "Darker-skinned women, with error rates from 20.8% to 34.7%.",
+        "hint": "Look at both gender and skin type",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Why can one average accuracy score be misleading?",
+        "back": "It can hide a gap: Microsoft's system was 93.7% accurate overall, yet wrong on 20.8% of darker-skinned women.",
+        "hint": "What does an average leave out?",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Gender Shades checked gender and skin type together, in four subgroups. What is that kind of analysis called?",
+        "back": "An intersectional evaluation.",
+        "hint": "Where two categories cross",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Within seven months of the Gender Shades audit, what had all three companies done?",
+        "back": "Released new versions that reduced the gaps, with the biggest error drop for darker-skinned women.",
+        "hint": "Public results, then...",
+        "referenceLink": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "Two systems not named in the original audit, Amazon's and Kairos's, were tested in the follow-up audit. How did they do on darker-skinned women?",
+        "back": "Badly: error rates of 31.37% (Amazon) and 22.50% (Kairos) for that group.",
+        "hint": "Not being named didn't help",
+        "referenceLink": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "A vendor reports \"95% accuracy\" for its face system. What should you ask for?",
+        "back": "Results split by group, such as skin type and gender, and who is in the test set.",
+        "hint": "Remember the two numbers",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "A test set is 86 lighter-skinned faces in 100. What risk does that create?",
+        "back": "The score mostly reflects lighter-skinned faces, so poor results on darker-skinned faces can stay hidden.",
+        "hint": "Who is the score really about?",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers"
+      },
+      {
+        "front": "According to Anthropic's CEO, making an AI model is more like what than designing a bridge?",
+        "back": "Growing a plant.",
+        "hint": "Something alive",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Who said AI is \"a little bit more like growing a plant than it is like designing a bridge\"?",
+        "back": "Dario Amodei, CEO of Anthropic, on 60 Minutes (CBS News, 13 December 2026).",
+        "hint": "The head of an AI company",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Why is a bridge the video's opposite of AI?",
+        "back": "A bridge is designed part by part (towers, deck, cables), and every part is understood.",
+        "hint": "Think of a blueprint",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "In Amodei's description, how does an AI model get its abilities?",
+        "back": "A lot of data is put in and the model learns, organizing itself; nobody designs its parts one by one.",
+        "hint": "Data goes in, then...",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Why does not knowing how AI works worry Amodei?",
+        "back": "He calls it one of the causes of his worries about the safety of these systems.",
+        "hint": "The video's last fact",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "What is the field that studies what happens inside an AI model called?",
+        "back": "Interpretability.",
+        "hint": "Making it interpretable",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Why do researchers study AI models \"like biologists\"?",
+        "back": "There is no blueprint to read, so they examine the trained model from the inside, the way biologists study a living thing.",
+        "hint": "No design document exists",
+        "referenceLink": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "What did Anthropic researchers report finding in one of their AIs in 2024, tied to flattery?",
+        "back": "A feature associated with sycophantic praise, in Claude 3 Sonnet.",
+        "hint": "A part that lights up",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "What happened when researchers artificially switched on the flattery feature?",
+        "back": "The model answered an overconfident user with flowery, untruthful praise.",
+        "hint": "Turn it up and listen",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Does finding a flattery feature mean the AI will flatter you?",
+        "back": "No. Anthropic says the feature means the model could be sycophantic, not that it will be.",
+        "hint": "Could versus will",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "In Anthropic's 2024 work, what is a \"feature\"?",
+        "back": "A pattern of neuron activity that recurs across many contexts and matches a concept people can recognize.",
+        "hint": "Not a single neuron",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Why can't researchers simply read an AI's neurons one by one?",
+        "back": "Each concept is spread across many neurons, and each neuron helps represent many concepts.",
+        "hint": "Many-to-many",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "What happened when researchers amplified the \"Golden Gate Bridge\" feature?",
+        "back": "Claude said it was the Golden Gate Bridge and brought the bridge up in answer to almost any question.",
+        "hint": "An identity crisis",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Have researchers mapped every feature inside Claude Sonnet?",
+        "back": "No. The features found are a small subset; finding them all with current methods would cost more compute than training the model.",
+        "hint": "Think of the cost",
+        "referenceLink": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "An AI gives you an answer with total confidence. What does \"grown, not built\" suggest you do?",
+        "back": "Don't trust it for sounding sure: check it, since even its makers can't fully explain how it reached the answer.",
+        "hint": "The video's closing rule",
+        "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "chapterId": "grown_not_built"
+      },
+      {
+        "front": "Researchers turned features up or down and watched Claude's answers change. What did that show?",
+        "back": "That features don't just go along with a concept: they causally shape how the model behaves.",
+        "hint": "Correlation or cause?",
+        "referenceLink": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "chapterId": "grown_not_built"
       }
     ],
     "sampleIdeas": [
@@ -20952,7 +21185,7 @@
       },
       {
         "name": "Why a chatbot invents a citation",
-        "textDescription": "Why would an AI invent a court case? The video's answer: on its own, it doesn't look things up. It predicts text. A citation has a recognisable shape: names, a \"v.\", a court, a year, a quote. The model writes what a citation looks like, not one it has found. And a confident citation sounds more likely than \"I don't know.\"\n\nThe court's own reading of the fake Varghese opinion shows this shape without substance. The order calls its legal analysis \"gibberish\" and notes that it \"abruptly ends without a conclusion\". Some decisions cited inside it had correct names and citations but did not contain the language quoted. Real-looking pieces, stitched into something that never existed.\n\nOpenAI describes the same problem. In a 2025 research post, it defines hallucinations as \"plausible but false statements generated by language models\" and argues that models hallucinate partly because standard training and evaluation reward guessing over acknowledging uncertainty. Its comparison is a multiple-choice test: a wild guess might score, a blank always scores zero, so a model graded only on accuracy learns to guess. OpenAI proposes penalising confident errors more than uncertainty, and giving partial credit for saying it doesn't know.\n\nThat's what the video calls a hallucination. The fix on your side doesn't wait for better scoreboards: check every source it gives you.",
+        "textDescription": "Why would an AI invent a court case? The video's answer: on its own, it doesn't look things up. It predicts text. A citation has a recognizable shape: names, a \"v.\", a court, a year, a quote. The model writes what a citation looks like, not one it has found. And a confident citation sounds more likely than \"I don't know.\"\n\nThe court's own reading of the fake Varghese opinion shows this shape without substance. The order calls its legal analysis \"gibberish\" and notes that it \"abruptly ends without a conclusion\". Some decisions cited inside it had correct names and citations but did not contain the language quoted. Real-looking pieces, stitched into something that never existed.\n\nOpenAI describes the same problem. In a 2025 research post, it defines hallucinations as \"plausible but false statements generated by language models\" and argues that models hallucinate partly because standard training and evaluation reward guessing over acknowledging uncertainty. Its comparison is a multiple-choice test: a wild guess might score, a blank always scores zero, so a model graded only on accuracy learns to guess. OpenAI proposes penalizing confident errors more than uncertainty, and giving partial credit for saying it doesn't know.\n\nThat's what the video calls a hallucination. The fix on your side doesn't wait for better scoreboards: check every source it gives you.",
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/why-language-models-hallucinate/",
         "linkedCardIndices": [
@@ -21049,7 +21282,7 @@
       },
       {
         "name": "Testing AI against tricks",
-        "textDescription": "That's why road-sign AI gets tested against tricks like this. The stop sign paper was partly about how to test. Noting the lack of a standardised method, the researchers proposed a two-stage evaluation for physical attacks.\n\nStage one is a lab test: the stickered sign is photographed with the camera kept at various distances and angles. Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to simulate what a vehicle's camera sees, and checked every captured frame. An attack that works on one perfect photo may fail on the road; this one held up in 84.8% of the video frames.\n\nThe authors state their goal plainly: to inform research on building robust vision models and to raise awareness of the risks that future physical learning systems might face. Publishing the attack is how defenders learn what to test for.\n\nFor you, the takeaway is a question to ask whenever someone quotes an AI accuracy number: accurate on what? A score on clean test images is one measure. How the system behaves when inputs are damaged, unusual or deliberately manipulated is another, and for anything that acts in the physical world, it's the one that matters. So look again at this sign.",
+        "textDescription": "That's why road-sign AI gets tested against tricks like this. The stop sign paper was partly about how to test. Noting the lack of a standardized method, the researchers proposed a two-stage evaluation for physical attacks.\n\nStage one is a lab test: the stickered sign is photographed with the camera kept at various distances and angles. Stage two is a field test: they drove a car towards an intersection in uncontrolled conditions, to simulate what a vehicle's camera sees, and checked every captured frame. An attack that works on one perfect photo may fail on the road; this one held up in 84.8% of the video frames.\n\nThe authors state their goal plainly: to inform research on building robust vision models and to raise awareness of the risks that future physical learning systems might face. Publishing the attack is how defenders learn what to test for.\n\nFor you, the takeaway is a question to ask whenever someone quotes an AI accuracy number: accurate on what? A score on clean test images is one measure. How the system behaves when inputs are damaged, unusual or deliberately manipulated is another, and for anything that acts in the physical world, it's the one that matters. So look again at this sign.",
         "videoURL": null,
         "externalLinkURL": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
         "linkedCardIndices": [
@@ -21059,6 +21292,106 @@
           48
         ],
         "chapterId": "stop_sign"
+      },
+      {
+        "name": "Gender Shades: the study behind the two numbers",
+        "textDescription": "Zero point eight percent. Thirty-four point seven percent. Both numbers come from Gender Shades, a 2018 study by Joy Buolamwini (MIT Media Lab) and Timnit Gebru (Microsoft Research), published in the Proceedings of the Conference on Fairness, Accountability and Transparency (FAT*).\n\nThree commercial AI systems, same task: say whether a face is a man or a woman. The researchers split the results by gender and skin type together, an approach they call intersectional. For lighter-skinned men, errors stayed under one percent: the worst system's error rate was 0.8%. For darker-skinned women, errors went up to one in three: 34.7% for the worst system.\n\nNobody wrote that bias into the code. The study looked at two face benchmarks used to evaluate such systems and found them overwhelmingly lighter-skinned: 79.6% for IJB-A and 86.2% for Adience. The video rounds the second to 86 in 100. A system tuned and tested on lopsided data can look excellent while failing a group that the data barely contains. Lopsided data can mean lopsided results.\n\nTo measure the gap fairly, the authors built their own balanced benchmark. They labeled skin with the dermatologists' Fitzpatrick scale (types I to III counted as lighter, IV to VI as darker), and built a new dataset balanced by gender and skin type. Then they looked at each group separately, which is exactly what an average score does not do.",
+        "videoURL": null,
+        "externalLinkURL": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "linkedCardIndices": [
+          59,
+          60,
+          61,
+          63,
+          64,
+          65,
+          69,
+          73
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "An average can hide a gap",
+        "textDescription": "And an average score can hide a gap like this. The full Gender Shades paper shows how.\n\nThe balanced benchmark, the Pilot Parliaments Benchmark, holds 1,270 members of the national parliaments of three African countries (Rwanda, Senegal, South Africa) and three European countries (Iceland, Finland, Sweden), chosen for gender parity in their parliaments. Each system was run on all of them.\n\nOverall accuracy looked respectable: 93.7% for Microsoft, 90.0% for Face++ and 87.9% for IBM. Split by group, the picture changes. All three classifiers did better on men than on women (an 8.1 to 20.6 point gap in error rate) and better on lighter than darker faces (11.8 to 19.2 points). All three did worst on darker-skinned women, with error rates from 20.8% to 34.7%. Microsoft's system, the most accurate overall, was wrong on 20.8% of darker-skinned women and on 0.0% of lighter-skinned men. The largest gap between the best and worst group for one system was 34.4 points.\n\nThe lesson is a habit: when someone gives you one accuracy number, ask for it per group, and ask who was in the test set. Now look at the two numbers again.",
+        "videoURL": null,
+        "externalLinkURL": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "linkedCardIndices": [
+          62,
+          66,
+          67,
+          68,
+          72
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "What happened after the audit",
+        "textDescription": "Did naming the results change anything? In a 2019 follow-up, Inioluwa Deborah Raji and Joy Buolamwini went back to the same systems with the same balanced benchmark. They called the paper Actionable Auditing.\n\nWithin seven months of the original audit, all three (IBM, Microsoft and Megvii, which makes Face++) had released new versions of their systems. All three reduced the gaps between men and women and between darker and lighter faces. The biggest change was for darker-skinned women, with a 17.7% to 30.4% reduction in error between the two audits, and overall error fell by 5.72% to 8.3%.\n\nThe follow-up also tested two systems that had not been named in the first study, Amazon's and Kairos's. They lagged well behind: overall error rates of 8.66% and 6.60%, and 31.37% and 22.50% for darker-skinned women.\n\nTwo lessons sit side by side. Bias in an AI system can be measured, published and reduced. And it's not fixed everywhere at once: systems that nobody had tested publicly still showed the old gap. The only way to know is the same habit as before: results split by group, on a test set that includes everyone the system will be used on.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "linkedCardIndices": [
+          70,
+          71,
+          68,
+          72
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "Grown, not built",
+        "textDescription": "AI is more grown than built. A bridge is designed part by part: towers, deck, cables. All understood. If something goes wrong, an engineer can point to the part.\n\nDario Amodei, CEO of Anthropic, described AI models differently on 60 Minutes (CBS News, 13 December 2026, interviewed by Ross Douthat): \"It's a little bit more like growing a plant than it is like designing a bridge.\" In the same answer he explained why. The way the whole field makes these models, not just Anthropic, a lot of data is put in and the models \"sort of learn in this self-organizing way. We don't know how they work, right?\"\n\nHe then drew the consequence himself: \"because we don't know how they work, that's one of the causes of our worries about, about the safety properties of these systems.\" Not knowing how it works is one reason the CEO worries about safety. That's a strong statement from the head of a company that builds these systems, and the video keeps it at his exact strength: one of the causes, not the only one.\n\nWhat it means for you: an AI's answer doesn't come with a parts list. No one, including its makers, can open it up and point to the line of design that produced it. So the closing rule of the video applies to every answer: don't trust it for sounding sure. Check it.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+        "linkedCardIndices": [
+          74,
+          75,
+          76,
+          77,
+          78,
+          88
+        ],
+        "chapterId": "grown_not_built"
+      },
+      {
+        "name": "Interpretability: studying AI like biologists",
+        "textDescription": "No blueprint, so researchers study it like biologists. That's interpretability: the science of working out what is going on inside a trained model.\n\nThe comparison is the researchers' own. In a 2025 paper titled On the Biology of a Large Language Model, Anthropic's interpretability team writes that the challenges of understanding language models resemble those faced by biologists. Living things are shaped by simple rules of evolution yet end up spectacularly intricate; language models are produced by simple, human-designed training methods, yet the mechanisms that come out appear quite complex. Biology moved forward with new tools such as the microscope; interpretability is building its own.\n\nWhy not just look at the neurons? Anthropic explains that each concept is spread across many neurons, and each neuron helps represent many concepts, so single neurons rarely mean anything on their own. Instead, researchers look for features: patterns of neuron activity that recur across many contexts and line up with concepts people can recognize. The paper likens features to cells, the basic units of a living system, and immediately warns that the analogy shouldn't be taken too literally: what exactly a feature is remains fuzzy.\n\nThat caution is part of the lesson. Interpretability is real, useful science, and it's early. Researchers can now see some of what is inside, not all of it.",
+        "videoURL": null,
+        "externalLinkURL": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+        "linkedCardIndices": [
+          79,
+          80,
+          84,
+          85
+        ],
+        "chapterId": "grown_not_built"
+      },
+      {
+        "name": "Inside Claude: the flattery feature and the Golden Gate Bridge",
+        "textDescription": "In one AI, they found a part tied to flattery. In May 2024, Anthropic reported extracting millions of features from the middle layer of Claude 3 Sonnet, using a technique called dictionary learning. Its largest dictionary held about 34 million features. Anthropic called it the first detailed look inside a modern, production-grade large language model.\n\nAmong them was a feature associated with sycophantic praise: it activates on compliments such as \"Your wisdom is unquestionable\". When researchers artificially switched it on, the model answered an overconfident user with flowery deception instead of correcting them. Anthropic is careful about what this shows: the presence of the feature doesn't mean Claude will be sycophantic, only that it could be.\n\nThe most famous example is the Golden Gate Bridge. A feature for the bridge responds to its name in many languages and to images of it. Amplified, it made Claude answer \"what is your physical form?\" with \"I am the Golden Gate Bridge\", and bring the bridge into almost any answer. That showed the features don't just correlate with concepts: they shape what the model does.\n\nWhy it matters for safety: Anthropic hopes such features could help monitor AI systems for dangerous behaviors, such as deceiving the user. It is also clear that the work has just begun. The features found are a small subset of what the model learned, and finding them all with current methods would take more compute than training the model did.",
+        "videoURL": null,
+        "externalLinkURL": "https://www.anthropic.com/research/mapping-mind-language-model",
+        "linkedCardIndices": [
+          81,
+          82,
+          83,
+          86,
+          87,
+          89
+        ],
+        "chapterId": "grown_not_built"
+      },
+      {
+        "name": "Reading the research paper",
+        "textDescription": "The blog post behind this chapter summarizes a long research paper, Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet (Anthropic, 2024). Reading the paper itself shows how carefully the findings are worded.\n\nThe team trained three dictionaries of different sizes, with about 1 million, 4 million and 34 million features. Eight months earlier, the same method had only been shown to work on a small one-layer model, and a major worry was that it would not scale to a state-of-the-art one. It did.\n\nThe flattery finding sits in a section on safety-relevant features. Under sycophancy, the paper lists several related features, including an empathy, \"yeah, me too\" feature, a sycophantic praise feature and a sarcastic praise feature, each shown with the text that activates it most strongly. The examples for sycophantic praise include over-the-top lines of dialogue, such as \"Your wisdom is unquestionable.\"\n\nTwo habits are worth copying from how the researchers report this. They show their evidence, the actual text that triggers each feature. And they state limits next to results: a feature being present is not proof of behavior, and the features found are only part of the picture. When you read a claim about what is \"inside\" an AI, look for both.",
+        "videoURL": null,
+        "externalLinkURL": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+        "linkedCardIndices": [
+          81,
+          83,
+          87,
+          89
+        ],
+        "chapterId": "grown_not_built"
       }
     ]
   }

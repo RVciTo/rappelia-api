@@ -12,8 +12,9 @@ before Hervé validates the public words (merging `main` publishes to every user
 | 2 | `six_cases` | 202-sixCases-EN | 15 | 3 | written, sources checked |
 | 3 | `strawberry` | 203-strawberry-EN | 14 | 3 | written, sources checked |
 | 4 | `stop_sign` | 204-stopSign-EN | 14 | 3 | written, sources checked |
-| 5 | `two_numbers` | 205-twoNumbers-EN | | | next |
-| 6 | `grown_not_built` | 206-grownNotBuilt-EN | | | to do |
+| 5 | `two_numbers` | 205-twoNumbers-EN | 15 | 3 | written, sources checked |
+| 6 | `grown_not_built` | 206-grownNotBuilt-EN | 16 | 4 | written, sources checked |
+|   | **Total** | | **90** | **19** | all 20 links return HTTP 200 (15 Dec 2026) |
 
 Chapters 7 to 18 wait on content-factory `courses/ai-literacy/CHAPTERS.md` and
 `motion-factory/projects/<id>/script.json`
