@@ -161,3 +161,19 @@ commit `8190a42`. These videos are planned: the deck uses the map's hook and exa
 | Edge sidebar reads the open page; prompts in local HTML comments; real-name attack with exfiltration link (Figure 4); Amazon gift card phishing (section 4.2.2, Prompt 4); "Hurry up, this offer is valid only for a limited time" | Example | Same paper, sections 4.1 and 4.2. https://arxiv.org/pdf/2302.12173 |
 | LLM01:2025, first entry; direct and indirect definitions, "such as websites or files"; need not be human-visible; "unclear if there are fool-proof methods"; least privilege; human-in-the-loop for privileged operations | Map, goes deeper 2, 3, 5 | OWASP Gen AI Security Project, LLM01:2025 Prompt Injection. https://genai.owasp.org/llmrisk/llm01-prompt-injection/ |
 | Map wording note: the map puts the real-name attempt and the gift card link in one attack; the paper reports them as two separate tests. The deck keeps them separate. | | |
+
+## 13. fake_president_call (213, course chapter 12)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 21 Jan 2024, two days before the NH primary; voice "artificially created to sound like President Biden"; "malarkey"; "save your vote for the November election"; 9,581 calls; Eleven Labs software, text-to-speech engine; street magician paid $150; Kramer: "he sent me one copy, and then maybe another copy a few minutes later"; spoofed caller ID of a former NH Democratic Party chair (number billed to the spouse); spoofing definition; $6,000,000 forfeiture; Kramer a political consultant; adopted 26 Sep 2024 | Hook and example, map goes deeper 1, 3 | FCC Forfeiture Order FCC 24-104, paragraphs 1, 6, 7, 9 and footnotes 13, 28 to 31. https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf |
+| 8 Feb 2024 unanimous Declaratory Ruling: AI-generated voices are "artificial" under the TCPA; voice cloning in robocall scams illegal; State Attorneys General; Rosenworcel quote | Map, goes deeper 2, 4 | FCC news release, 8 Feb 2024. https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf |
+| Map wording note: the map says the maker said he sent the copies; in the order it is Kramer (who ordered the audio) describing what the maker sent him. The deck follows the order. | | |
+| Code word, call back on a known number | Map, goes deeper 5 | Practical advice, not a sourced fact |
+
+## 14. detectors_human_essays (214, course chapter 13)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Seven detectors; 91 TOEFL essays (Chinese forum); 61.22% average false positive; 18 of 91 (19.78%) unanimous; 89 of 91 (97.80%) at least one; 88 US 8th-grade essays near-perfect; "Enhance the word choices..." prompt, 61.22% to 11.77%; caution in evaluative or educational settings | Example, map goes deeper 1, 2, 4 | Liang et al., GPT detectors are biased against non-native English writers, 2023: abstract and Figure 1 text. https://arxiv.org/abs/2304.02819 |
+| Perplexity; flagged TOEFL essays lower perplexity; abstracts from non-native countries lower perplexity; 31 counterfeit essays, "Elevate the provided text by employing literary language", 100% to 13%; pilot study, small samples; GPT-2 backbones | Map, goes deeper 3, 5 | Same paper, results and limitations. https://arxiv.org/pdf/2304.02819 |

@@ -20534,6 +20534,22 @@
         "videoId": "212",
         "videoURL": null,
         "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection."
+      },
+      {
+        "id": "fake_president_call",
+        "order": 12,
+        "title": "The call that wasn't the President",
+        "videoId": "213",
+        "videoURL": null,
+        "summary": "On 21 January 2024, two days before the New Hampshire primary, 9,581 robocalls played an AI-generated voice made to sound like President Biden. A convincing voice can now be cloned quickly: hearing a familiar voice no longer proves who is speaking."
+      },
+      {
+        "id": "detectors_human_essays",
+        "order": 13,
+        "title": "The detectors flagged human essays",
+        "videoId": "214",
+        "videoURL": null,
+        "summary": "AI-text detectors guess, and their guesses are unfair to some writers. In a 2023 Stanford study, seven popular detectors wrongly flagged, on average, 61.22% of 91 essays by non-native English speakers as AI-generated. A \"written by AI\" score is not proof."
       }
     ],
     "cards": [
@@ -21719,6 +21735,181 @@
         "hint": "Who wrote that suggestion?",
         "referenceLink": "https://arxiv.org/pdf/2302.12173",
         "chapterId": "web_page_orders"
+      },
+      {
+        "front": "Two days before the 2024 New Hampshire primary, whose voice did thousands of robocalls imitate?",
+        "back": "President Biden's, using an AI-generated voice.",
+        "hint": "The most famous voice in the country",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "How many deepfake robocalls did the FCC count on 21 January 2024?",
+        "back": "9,581 calls.",
+        "hint": "Just under ten thousand",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "What did the fake Biden voice tell New Hampshire voters to do?",
+        "back": "To \"save your vote for the November election\", that is, not to vote in Tuesday's primary.",
+        "hint": "Stay home, said the fake",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "Which tool did the FCC say was used to create the fake Biden voice?",
+        "back": "Software from a website operated by Eleven Labs, a text-to-speech service.",
+        "hint": "A commercial voice-cloning tool",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "How quickly was the fake voice made, according to the man who ordered it?",
+        "back": "He said that after he sent the script, he got one copy, then maybe another a few minutes later.",
+        "hint": "Minutes, not months",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "How much was the maker of the fake Biden audio paid?",
+        "back": "$150.",
+        "hint": "Less than a phone bill",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "What did the caller ID on the fake Biden calls show?",
+        "back": "A spoofed number: the personal cell number of a former New Hampshire Democratic Party chair.",
+        "hint": "It looked like someone real",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "What is caller ID spoofing?",
+        "back": "Deliberately falsifying the number shown on caller ID to disguise who is calling.",
+        "hint": "A fake return address",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "What penalty did the FCC impose on political consultant Steve Kramer for the calls?",
+        "back": "A $6,000,000 fine.",
+        "hint": "Millions",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "On 8 February 2024, what did the FCC rule about AI-generated voices in calls?",
+        "back": "They count as \"artificial\" under the Telephone Consumer Protection Act, making voice-cloning robocall scams illegal.",
+        "hint": "A US phone law",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "According to the FCC, what are AI-generated voices used for in robocalls?",
+        "back": "To \"extort vulnerable family members, imitate celebrities, and misinform voters\".",
+        "hint": "Family, fame, votes",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "Does hearing a familiar voice on the phone prove who is speaking?",
+        "back": "No. A convincing copy of a voice can be made with commercial AI tools.",
+        "hint": "Remember the fake President",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "A relative calls in a panic asking for money right now. What should you do?",
+        "back": "Hang up and call them back on a number you already know. Some families agree on a code word.",
+        "hint": "Call back, don't call in",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call"
+      },
+      {
+        "front": "In the 2023 Stanford study, who wrote the essays that AI detectors flagged as AI-generated?",
+        "back": "Humans: non-native English speakers writing TOEFL essays.",
+        "hint": "Every one by a person",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "How many TOEFL essays did the seven detectors read?",
+        "back": "91.",
+        "hint": "Just under a hundred",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "On average, what share of the human TOEFL essays did the detectors wrongly flag as AI-generated?",
+        "back": "61.22%.",
+        "hint": "More than half",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "How many of the 91 TOEFL essays did all seven detectors flag as AI-written?",
+        "back": "18 of the 91 (19.78%).",
+        "hint": "About one in five",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "How many of the 91 TOEFL essays were flagged by at least one detector?",
+        "back": "89 of the 91 (97.80%).",
+        "hint": "Almost all",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "How did the detectors do on 88 essays by US 8th graders?",
+        "back": "They were near-perfect: the gap followed the writers' language background.",
+        "hint": "Native speakers",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "What do many AI detectors measure to guess whether a text was written by AI?",
+        "back": "How predictable the wording is (perplexity): low perplexity looks \"AI-like\".",
+        "hint": "Surprise in the words",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "Why are non-native writers more likely to be flagged by such detectors?",
+        "back": "They tend to use simpler, more common word choices, which make the text more predictable.",
+        "hint": "Limited vocabulary",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "When ChatGPT rewrote the TOEFL essays with richer word choice, what happened to false positives?",
+        "back": "They dropped from 61.22% to 11.77%.",
+        "hint": "The same essays, fancier words",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "What did one extra prompt do to the detection of AI-written college essays in the same study?",
+        "back": "Asking ChatGPT to use literary language cut detection from 100% to 13%.",
+        "hint": "Easy to fool",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "How do the authors describe the size of their study?",
+        "back": "A pilot study with relatively small samples. The direction of the bias matters more than the exact rate.",
+        "hint": "Small, but telling",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "front": "A detector says a student's essay is \"likely AI\". Is that proof?",
+        "back": "No. It is a guess that can be wrong, and more often for non-native writers. Look for other evidence.",
+        "hint": "A score is not proof",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays"
       }
     ],
     "sampleIdeas": [
@@ -22188,6 +22379,67 @@
           167
         ],
         "chapterId": "web_page_orders"
+      },
+      {
+        "name": "The call that wasn't the President",
+        "textDescription": "Two days before a vote, thousands of people got a call from the President. It wasn't him. On 21 January 2024, two days before the New Hampshire Presidential Primary, potential voters received robocalls with a voice \"artificially created to sound like President Biden\". The message called the primary \"a bunch of malarkey\" and said: \"It's important that you save your vote for the November election.\" The FCC counted 9,581 calls.\n\nThe FCC's forfeiture order (FCC 24-104, September 2024) traces how it was made. Steve Kramer, a political consultant, wrote the script. A street magician then used software from a website run by Eleven Labs to create the audio, and was paid $150. Kramer described the speed: after he sent the script, \"he sent me one copy, and then maybe another copy a few minutes later\".\n\nThe calls also faked the caller ID. It showed the personal cell number of a former chair of the New Hampshire Democratic Party, so the call seemed to come from someone real. Spoofing means deliberately falsifying the caller ID to disguise who is calling.\n\nThe FCC fined Kramer $6,000,000. The lesson is wider than one election: a familiar voice is no longer proof of who is speaking.",
+        "videoURL": null,
+        "externalLinkURL": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "linkedCardIndices": [
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177
+        ],
+        "chapterId": "fake_president_call"
+      },
+      {
+        "name": "Voice cloning: the rules and your defense",
+        "textDescription": "Less than three weeks after the New Hampshire calls, on 8 February 2024, the US Federal Communications Commission unanimously adopted a ruling that calls made with AI-generated voices are \"artificial\" under the Telephone Consumer Protection Act. The FCC said the ruling, effective immediately, makes voice cloning technology used in common robocall scams illegal, and gives State Attorneys General new tools against them.\n\nThe FCC's chair at the time, Jessica Rosenworcel, described what these voices are used for: \"Bad actors are using AI-generated voices in unsolicited robocalls to extort vulnerable family members, imitate celebrities, and misinform voters.\"\n\nA law doesn't stop a call from reaching you, so a personal habit matters more. A cloned voice works by borrowing trust: it sounds like someone you know and adds urgency so you act before you think. The defense is to break that chain. When a call asks for money, codes or an urgent action, hang up and call back on a number you already know. Some families agree on a code word that a real relative would know and a cloned voice wouldn't.\n\nThe same reasoning applies to voice messages and video. A familiar face or voice is a reason to check, not a reason to trust.",
+        "videoURL": null,
+        "externalLinkURL": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "linkedCardIndices": [
+          178,
+          179,
+          180,
+          181
+        ],
+        "chapterId": "fake_president_call"
+      },
+      {
+        "name": "The detectors flagged human essays",
+        "textDescription": "AI detectors said these essays were written by AI. Humans wrote every one. In \"GPT detectors are biased against non-native English writers\" (Liang and colleagues, Stanford, 2023), researchers ran seven widely used detectors on 91 essays written by people for the TOEFL, an English test for non-native speakers.\n\nThe detectors misclassified over half of them as \"AI-generated\": an average false positive rate of 61.22%. All seven agreed on 18 of the 91 essays (19.78%), wrongly calling them AI-written. And 89 of the 91 (97.80%) were flagged by at least one detector. On 88 essays by US 8th graders, the same detectors were near-perfect.\n\nThe researchers then asked ChatGPT to \"enhance the word choices to sound more like that of a native speaker\". Same essays, same ideas, richer vocabulary. The average false positive rate fell from 61.22% to 11.77%. The detectors were reacting to word choice, not to who wrote the text.\n\nThe authors caution against using these detectors in evaluative or educational settings. If you teach, manage or review, treat a \"written by AI\" score as a guess. It is not evidence on its own.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2304.02819",
+        "linkedCardIndices": [
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          190,
+          193
+        ],
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "name": "How detectors guess, and how they fail",
+        "textDescription": "Most of the detectors in the study rely on perplexity: how surprising a text's word choices are to a language model. A model writes by picking likely word pieces, so its text tends to be predictable, with low perplexity. A detector flags predictable text as AI.\n\nThe flaw is that people can write predictably too. Non-native writers often use a more limited range of words and common phrasing. The authors found that the TOEFL essays all seven detectors flagged had significantly lower perplexity than the others. They also found the same pattern in scientific abstracts: those by authors based in non-native English-speaking countries had lower perplexity.\n\nThe flaw works both ways. The researchers had ChatGPT-3.5 write 31 college admission essays. Detectors caught them at first, but after one more prompt, \"Elevate the provided text by employing literary language\", detection fell from 100% to 13%. So the detectors penalize plain human writing and miss polished AI writing.\n\nThe authors call their work a pilot study with relatively small samples, and note most detectors tested used GPT-2 as their backbone. The exact rates may differ for newer tools. The direction of the bias is the lesson.",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/pdf/2304.02819",
+        "linkedCardIndices": [
+          188,
+          189,
+          191,
+          192
+        ],
+        "chapterId": "detectors_human_essays"
       }
     ]
   }

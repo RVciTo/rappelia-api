@@ -23,7 +23,9 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
 | 10 | ch11 | `five_words` | 211 | written, video pending |
 | 11 | ch12 | `web_page_orders` | 212 | written, video pending |
-| 12 to 16, 18 | ch13 to ch18 | | 213 to 218 | in progress |
+| 12 | ch13 | `fake_president_call` | 213 | written, video pending |
+| 13 | ch14 | `detectors_human_essays` | 214 | written, video pending |
+| 14 to 16, 18 | ch15 to ch18 | | 215 to 218 | in progress |
 | 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
 
 Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
