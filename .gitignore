@@ -9,3 +9,5 @@ firebase-debug.log
 .claude/skills/
 .claude/worktrees/
 
+__pycache__/
+*.pyc

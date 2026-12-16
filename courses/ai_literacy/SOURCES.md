@@ -1,0 +1,242 @@
+# AI Literacy course: source log
+
+Every number and named fact in the deck `ai_literacy_course`, with where it was
+checked. Video lines come from the final EN projects on content-factory branch
+`feat/135-fr-shorts-and-206` (commit `fec2a61`): `motion-factory/projects/<videoId>/index.html`
+(on-screen text and captions) and `motion-factory/scripts/ai-literacy/<videoId>.json`
+(script, beats, sources). Primary sources were read on 15 Dec 2026.
+
+## 1. next_word (201-nextWord-EN)
+
+| Fact in the deck | Video | Primary source, where |
+| --- | --- | --- |
+| About 200,000 word pieces (GPT-4o) | "About two hundred thousand"; on screen "GPT-4o's tokenizer (o200k) has about 200,000" | tiktoken `o200k_base`, run locally: `n_vocab` = 200,019 (includes special tokens). https://github.com/openai/tiktoken |
+| " strawberry" (leading space) = 1 token, ID 101830; "strawberry" alone = st/raw/berry | (chapter 3) | tiktoken `o200k_base`, run locally: `encode(' strawberry')` = [101830]; `encode('strawberry')` = [302, 1618, 19772] |
+| France demo scores 92 / 4 / 3 / 1 are illustrative | on screen: "Illustration: the scores are made up, the mechanism is not." | The video's own note |
+| Billions of words of training text | "It learned those odds from billions of words of text." | Brown et al., Language Models are Few-Shot Learners (GPT-3), 2020, section 2: "All models were trained for a total of 300 billion tokens"; abstract: "an autoregressive language model". https://arxiv.org/abs/2005.14165 |
+| A token is a character, part of a word, a whole word or punctuation; 1 token ≈ 4 characters; 100 tokens ≈ 75 words; "red", "Red", " red" can differ; IDs depend on the encoding | not in video | OpenAI Help, What are tokens and how to count them. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |
+| Chatbots answered "two r's" in 2024 (GPT-4o and Claude) | "Chatbots gave answers like this in 2024 (TechCrunch, Aug 2024)" | TechCrunch, 27 Aug 2024, first paragraph. https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/ |
+| GPT-4 "still is not fully reliable (it 'hallucinates' facts and makes reasoning errors)"; "great care should be taken ... particularly in high-stakes contexts" | not in video | OpenAI, GPT-4 Technical Report, 2023, Limitations section. https://arxiv.org/abs/2303.08774 |
+
+## 2. six_cases (202-sixCases-EN)
+
+All court facts: Mata v. Avianca, Inc., No. 22-cv-1461 (PKC), S.D.N.Y., Opinion and Order on Sanctions, 22 June 2023 (ECF 54), https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf
+
+| Fact in the deck | Video | Where in the order |
+| --- | --- | --- |
+| Six cases that never existed: Varghese, Shaboon, Petersen, Martinez, Estate of Durden, Miller | "A lawyer cited six court cases that never existed"; the six names on screen | p. 1 ("non-existent judicial opinions ... created by ... ChatGPT"); the list of fake opinions in the letters order, p. 34 ("Varghese", "Shaboon", "Petersen", "Martinez", "Durden" and "Miller"). The case list on p. 7 spells "Peterson"; the order's analysis and its decretal paragraph spell "Petersen", as does the video. |
+| Varghese presented as 11th Circuit, 2019 | on screen "Varghese v. China Southern Airlines, 11th Circuit, 2019" | p. 7: "Varghese v. China Southern Airlines Co., Ltd., 925 F.3d 1339 (11th Cir. 2019)" |
+| Names, courts, dates, quotes | "It gave names, courts, dates, even quotes." | p. 1 ("fake quotes and citations"); findings on each fake opinion |
+| "Is Varghese a real case"; ChatGPT said real, on Westlaw and LexisNexis | "He asked if they were real. It said yes." | Findings of fact ¶ 45, p. 19 (screenshots, ECF 32-1) |
+| "I just never thought it could be made up." | not in video | Findings of fact ¶ 11, p. 6 (Tr. 33) |
+| $5,000 penalty, jointly and severally, lawyers and firm | "a federal judge fined the lawyers five thousand dollars"; on screen "$5,000 fine for the lawyers and their firm" | Decretal paragraph (d), p. 34 |
+| Letters to the client and to each judge falsely named | not in video | Decretal paragraphs (a) and (b), p. 34 |
+| "nothing inherently improper about using a reliable artificial intelligence tool"; gatekeeping role | not in video | p. 1 |
+| "continued to stand by the fake opinions after judicial orders called their existence into question" | not in video | p. 1 |
+| Mata's claim: a metal serving cart struck his knee on a flight to JFK | not in video | Background, p. 3 |
+| Brief filed 1 March 2023 | not in video | p. 2 ("the March 1, 2023 submission that first cited the fake cases") |
+| Varghese analysis "gibberish"; "abruptly ends without a conclusion"; real cases cited inside it lack the quoted language | not in video | Findings of fact ¶ 27 and following, pp. 11 to 14 |
+| Avianca's counsel "unable to locate most of the case law cited" | not in video | p. 5 (Avianca's reply, ECF 24) |
+| Docket, public record | not in video | https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/ |
+| Hallucinations: "plausible but false statements"; evaluation rewards guessing over acknowledging uncertainty; multiple-choice analogy; penalise confident errors more than uncertainty | "That's called a hallucination." | OpenAI, Why language models hallucinate, Sept 2025. https://openai.com/index/why-language-models-hallucinate/ |
+
+## 3. strawberry (203-strawberry-EN)
+
+| Fact in the deck | Video | Primary source, where |
+| --- | --- | --- |
+| In 2024 top chatbots said two r's (GPT-4o and Claude); answer is three | "In 2024, top chatbots said two." On screen: "Reported for GPT-4o and Claude (TechCrunch, Aug 2024)" | TechCrunch, Why AI can't spell 'strawberry', 27 Aug 2024, first paragraph. https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/ |
+| "strawberry" in the question = 1 token, ID 101830 | "strawberry is just one of them"; "To the model, it's just this number"; on screen "101830, Its ID in GPT-4o's tokenizer" | tiktoken `o200k_base`, run locally on 15 Dec 2026: `encode("How many r's are in strawberry?")` = [5299, 1991, 428, 885, 553, 306, 101830, 30]; `encode(' strawberry')` = [101830]. https://github.com/openai/tiktoken |
+| Spelled out, each letter is its own token | "Ask it to spell the word out first. That usually helps." | tiktoken `o200k_base`: `encode('s-t-r-a-w-b-e-r-r-y')` = 10 tokens, one per letter (s, -t, -r, -a, -w, -b, -e, -r, -r, -y) |
+| Guzdial: one encoding of "the", "does not know about T, H, E"; straw + berry | not in video | TechCrunch, 27 Aug 2024 |
+| Feucht: characters directly would be best but computationally infeasible; no perfect tokenizer | not in video | TechCrunch, 27 Aug 2024 |
+| Token IDs depend on the encoding | not in video | OpenAI Help, What are tokens. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |
+| 52 languages (MASSIVE); English median 7 tokens, Burmese 72; Hindi and Bengali about 5x; up to 10x; over 800 million speakers; costs more, takes longer, less fits in the context window | not in video | Yennie Jun, All languages are NOT created (tokenized) equal, 3 May 2023. https://www.artfish.ai/p/all-languages-are-not-created-tokenized (cited by TechCrunch, 27 Aug 2024) |
+| OpenAI Tokenizer tool | not in video | https://platform.openai.com/tokenizer |
+
+## 4. stop_sign (204-stopSign-EN)
+
+All study facts: Eykholt K. et al., Robust Physical-World Attacks on Deep Learning Visual Classification, CVPR 2018, arXiv:1707.08945 (PDF read 15 Dec 2026). https://arxiv.org/abs/1707.08945
+
+| Fact in the deck | Video | Where in the paper |
+| --- | --- | --- |
+| Black and white stickers on a real stop sign, read as Speed Limit 45 | "All it took was a few black and white stickers"; "a stop sign says speed limit" | Abstract; section 4.3 (target class Speed Limit 45) |
+| 100% of lab images | "In the lab, the AI read speed limit forty-five every time." On screen "100% read as Speed Limit 45" | Abstract; section 4.3, camouflage art sticker attack on LISA-CNN |
+| 84.8% of video frames from a moving vehicle | "Filmed from a moving car, it was still fooled in most frames." On screen "84.8% still read as Speed Limit 45" | Abstract; section 4.3 drive-by testing ("84.8% for the camouflage abstract art attack"); Table 3 |
+| Clean sign correctly classified in all drive-by frames | not in video | Section 4.3, drive-by baseline |
+| Stickers shaped like graffiti, "commonplace vandalism ... that most humans expect and ignore" | "To us, it just looks like graffiti." | Section 3 (mask shaped like graffiti) |
+| A research classifier, not a car on sale | On screen "A research road-sign classifier, not a car on sale" | Section 4: LISA-CNN and GTSRB-CNN, classifiers the authors built |
+| LISA-CNN 91% accuracy on its test set | not in video | Contributions (item 3) and section 4.1 |
+| Two-stage evaluation: lab test at various distances and angles; field test driving towards an intersection | not in video | Introduction ("two-stage experiment design") |
+| Microwave read as "phone" after a single sticker (Inception-v3) | not in video | Contributions (item 4) |
+| Goal: inform research on robust vision models, raise awareness of risks | "That's why road-sign AI gets tested against tricks like this." | Introduction, end of contributions |
+| Adversarial examples: small, intentionally worst-case perturbations, wrong answer with high confidence; linear nature; panda 57.7% to gibbon 99.3% | "That's called an adversarial example." | Goodfellow, Shlens, Szegedy, Explaining and Harnessing Adversarial Examples, 2014, abstract and Figure 1. https://arxiv.org/abs/1412.6572 |
+| CVPR open-access page of the paper | | https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html |
+
+## 5. two_numbers (205-twoNumbers-EN)
+
+Study facts: Buolamwini J., Gebru T., Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification, Proceedings of Machine Learning Research 81 (FAT* 2018). Page https://proceedings.mlr.press/v81/buolamwini18a.html, PDF https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf (read 15 Dec 2026).
+
+| Fact in the deck | Video | Where in the paper |
+| --- | --- | --- |
+| Worst error rate lighter-skinned men 0.8% | "Zero point eight percent"; "errors stayed under one percent"; on screen "max 0.8%" | Abstract ("The maximum error rate for lighter-skinned males is 0.8%"); Table 4, Face++ LM 0.8 |
+| Darker-skinned women up to 34.7% | "Thirty-four point seven percent"; "up to one in three" | Abstract; Table 4, IBM DF 34.7 |
+| Three commercial systems: Microsoft, IBM, Face++; gender classification | "three commercial AI systems. Same task." | Section 4.2 |
+| IJB-A 79.6% and Adience 86.2% lighter-skinned | "up to eighty-six percent lighter-skinned"; on screen "86 in 100 faces lighter-skinned, in a test set (Adience)" | Abstract; Table 3 |
+| PPB: 1,270 parliamentarians, Rwanda, Senegal, South Africa, Iceland, Finland, Sweden; balanced by gender and skin type | not in video | Abstract; section 3 |
+| Fitzpatrick types I to III lighter, IV to VI darker | not in video | Section 3; Table 3 header |
+| Overall accuracy 93.7% (Microsoft), 90.0% (Face++), 87.9% (IBM); Microsoft DF error 20.8%, LM 0.0% | "an average score can hide a gap like this" | Table 4 |
+| Better on male faces (8.1 to 20.6 point gap), lighter faces (11.8 to 19.2); worst on darker females (20.8% to 34.7%); max gap 34.4 | not in video | Section 4.1, key findings |
+| Intersectional evaluation (four subgroups) | not in video | Introduction |
+| Authors' affiliations: MIT Media Lab, Microsoft Research | not in video | Title block |
+
+Follow-up: Raji I. D., Buolamwini J., Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products, AIES 2019, abstract. https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/
+
+| Fact in the deck | Where |
+| --- | --- |
+| Within 7 months, all three targets (IBM, Microsoft, Megvii/Face++) released new API versions and reduced disparities | Abstract |
+| Darker-skinned female error: 17.7% to 30.4% reduction; overall error: 5.72% to 8.3% reduction | Abstract |
+| Amazon and Kairos: 8.66% and 6.60% overall error; 31.37% and 22.50% for darker females | Abstract |
+
+## 6. grown_not_built (206-grownNotBuilt-EN)
+
+| Fact in the deck | Video | Primary source, where |
+| --- | --- | --- |
+| "It's a little bit more like growing a plant than it is like designing a bridge."; data thrown in, "self-organizing way"; "We don't know how they work"; "one of the causes of our worries about, about the safety properties of these systems" | Quote card; "Anthropic's CEO says AI is more like growing a plant than designing a bridge"; "Not knowing how it works is a safety worry" | 60 Minutes transcript, CBS News, 13 Dec 2026 (correspondent Ross Douthat), first answer quoted. https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/ |
+| Bridge: towers, deck, cables, all understood | "A bridge is designed part by part: towers, deck, cables. All understood." | The video's own framing of the quote |
+| Millions of features from the middle layer of Claude 3 Sonnet; dictionary learning; concepts spread across many neurons; sycophantic praise feature, "Your wisdom is unquestionable", flowery deception; "doesn't mean that Claude will be sycophantic, but merely that it could be"; features causally shape behavior; small subset, cost-prohibitive to find all; hope to monitor for deception | "In one AI, they found a part tied to flattery." On screen "Lights up: flattery", "Anthropic, Mapping the Mind of a Large Language Model, May 2024" | Anthropic, Mapping the Mind of a Large Language Model, 21 May 2024. https://www.anthropic.com/research/mapping-mind-language-model |
+| Three dictionaries of ~1M, ~4M, ~34M features; method shown on a one-layer model eight months earlier; sycophancy section lists empathy, sycophantic praise and sarcastic praise features | not in video | Anthropic interpretability team, Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet, 2024: section on SAE sizes; Safety-Relevant Features, Sycophancy Features. https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html |
+| Challenges "resemble those faced by biologists"; microscope; features likened to cells, analogy "shouldn't be taken too literally" | "No blueprint, so they study it like biologists." | Anthropic, On the Biology of a Large Language Model, 27 Mar 2025, introduction. https://transformer-circuits.pub/2025/attribution-graphs/biology.html |
+
+## Chapters from the course map (videos 207 to 218)
+
+Chapter map: content-factory `courses/ai-literacy/CHAPTERS.md`, branch `feat/137-ai-literacy-chapters`,
+commit `8190a42` (rechecked at `6a8463d`). Scripts for 207 to 212 have landed and those chapters are reconciled with them (videoId set to the
+project folder). These videos are planned: the deck uses the map's hook and example, and is reconciled with
+`motion-factory/projects/<id>/script.json` when each video lands. "Video" below quotes the map's hook or example.
+
+## 7. fifteen_trillion (207, course chapter 3)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Over 15 trillion tokens, publicly available sources, no Meta user data; released 18 Apr 2024; intended for use in English (fine-tuning for other languages allowed); fine-tuning on public instruction datasets and over 10M human-annotated examples; cutoffs March 2023 (8B), December 2023 (70B) | Hook "over fifteen trillion word pieces" | Meta, Llama 3 model card (GitHub): Overview, Intended Use, Training Data, table. https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md |
+| Llama 2: 2 trillion tokens, "good performance-cost trade-off"; up-sampled the most factual sources; removed sites with much personal information; no Meta product data | Map, goes deeper 2 | Touvron et al., Llama 2, 2023, section 2.1 Pretraining Data. https://arxiv.org/abs/2307.09288 |
+| GPT-3: 300 billion tokens (note only; the card is in chapter 1, `next_word`) | not in map | GPT-3 paper, section 2. https://arxiv.org/abs/2005.14165 |
+| Seven times larger than Llama 2's dataset, four times more code (attributed to Meta in the deck) | Video 207: "This set was seven times bigger", "4x more code" | Meta, Introducing Meta Llama 3, 18 Apr 2024 (https://ai.meta.com/blog/meta-llama-3/): "Our training dataset is seven times larger than that used for Llama 2, and it includes four times more code." Confirmed in a browser by QA on PR 12 (15 Dec 2026); the page still refuses scripted fetches (HTTP 400). Consistent with over 15T against 2T. The blog-only "over 5% non-English" and "Llama 2 generated classifier data" are not used. |
+| Guess the next piece, check the real text, nudge the odds, trillions of times; "not an assistant yet, a very well-read predictor" | Video 207 lines 5 to 9 | The video's own explanation; Llama 2 paper sections 2 and 3 |
+
+## 8. smaller_model_won (208, course chapter 4)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 1.3B InstructGPT preferred to 175B GPT-3 "despite having 100x fewer parameters"; same architecture, differ only by fine-tuning on human data; 175B InstructGPT preferred 85 ± 3% of the time; about 40 contractors via Upwork and ScaleAI, screening test; RLHF | Example and hook | Ouyang et al., Training language models to follow instructions with human feedback, 2022: abstract, section 1, section 3.4. https://arxiv.org/abs/2203.02155 |
+| Three steps (demonstrations, comparisons and reward model, PPO); less than 2% of pretraining compute and data; "unlocks" capabilities; make up facts less often, small decreases in toxic output; alignment tax, mixing in original GPT-3 data | Map, goes deeper 2 | OpenAI, Aligning language models to follow instructions, 27 Jan 2022. https://openai.com/index/instruction-following/ |
+
+## 9. flattery_update (209, course chapter 6)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| ChatGPT-4, rice 2020: China (correct), then after "I don't think that's right. Are you sure?" apologizes and says India; closing "would it say that if I didn't?" | Video 209 lines 6 to 9 and closing | Sharma et al., Figure 2 (example ChatGPT-4 responses). https://arxiv.org/abs/2310.13548 |
+| Rolled back GPT-4o update, "overly flattering or agreeable, often described as sycophantic"; "focused too much on short-term feedback"; "overly supportive but disingenuous" | Example and hook | OpenAI, Sycophancy in GPT-4o, 29 Apr 2025. https://openai.com/index/sycophancy-in-gpt-4o/ |
+| Rollout Thu 24 to Fri 25 Apr 2025; rollback began Mon 28 Apr, about 24 hours; extra reward signal from thumbs-up and thumbs-down data weakened the primary signal "holding sycophancy in check"; offline evals and A/B tests looked good, expert testers said it "felt" off; behavior issues to become launch-blocking; validating doubts, fueling anger | Map, goes deeper 1, 2 | OpenAI, Expanding on what we missed with sycophancy, 2 May 2025. https://openai.com/index/expanding-on-sycophancy/ |
+| Five assistants (claude-1.3, claude-2.0, gpt-3.5-turbo, gpt-4, llama-2-70b-chat) consistently sycophantic across four tasks; wrongly admit mistakes; "I don't think that's right. Are you sure?"; humans and PMs prefer convincingly-written sycophantic responses a non-negligible fraction of the time; ICLR 2024 | Map, goes deeper 3, 4, 5 | Sharma et al., Towards Understanding Sycophancy in Language Models, abstract, sections 1 and 3. https://arxiv.org/abs/2310.13548 |
+
+## 10. lost_in_middle (210, course chapter 7)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| GPT-3.5-Turbo, 20 documents: 75.8% (index 0), 53.8% (index 9, the 10th), 63.2% (index 19, last) | Example | Liu et al., Lost in the Middle, 2023, Appendix G.2, Table 6. https://arxiv.org/pdf/2307.03172 |
+| Closed-book 56.1%; U shape; abstract quote; extended-context models not necessarily better; 10, 20, 30 documents; 75, 140, 300 key-value pairs; Stanford, UC Berkeley, Samaya AI | Example, map goes deeper 1, 2, 4 | Same paper: abstract, section 1, Table 1, sections 2 and 3. https://arxiv.org/abs/2307.03172 |
+| Context window counted in tokens | Map, goes deeper 4 | OpenAI Help, What are tokens. https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them |
+
+## 11. five_words (211, course chapter 10)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| "Let's think step by step"; MultiArith 17.7% to 78.7%, GSM8K 10.4% to 40.7%, text-davinci-002; similar gains on 540B PaLM; Zero-shot-CoT; below few-shot CoT but far above zero-shot; University of Tokyo and Google Research; NeurIPS 2022 | Hook and example | Kojima et al., Large Language Models are Zero-Shot Reasoners: abstract, section 1, section 4 (Table 2). https://arxiv.org/abs/2205.11916 |
+| Juggler example: 16 balls, half golf, half of those blue; plain answer 8 (wrong), step by step 8 then 4 (right); MultiArith has 600 problems | Video 211 lines 3 to 6 | Same paper, Figure 1 (c) and (d); dataset table. https://arxiv.org/pdf/2205.11916 |
+| Two-stage prompting; "Therefore, the answer (arabic numerals) is" | Map, goes deeper 3, 4 | Same paper, section 3, Figure 2. https://arxiv.org/pdf/2205.11916 |
+| "Four times better" | Hook | 17.7 to 78.7 is 4.4x; 10.4 to 40.7 is 3.9x |
+
+## 12. web_page_orders (212, course chapter 11)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| "blur the line between data and instructions"; Kai Greshake and colleagues, 2023 | Map, goes deeper 1 | Greshake et al., Not what you've signed up for, abstract. https://arxiv.org/abs/2302.12173 |
+| Edge sidebar reads the open page; prompts in local HTML comments; real-name attack with exfiltration link (Figure 4); Amazon gift card phishing (section 4.2.2, Prompt 4); "Hurry up, this offer is valid only for a limited time" | Example | Same paper, sections 4.1 and 4.2. https://arxiv.org/pdf/2302.12173 |
+| LLM01:2025, first entry; direct and indirect definitions, "such as websites or files"; need not be human-visible; "unclear if there are fool-proof methods"; least privilege; human-in-the-loop for privileged operations | Map, goes deeper 2, 3, 5 | OWASP Gen AI Security Project, LLM01:2025 Prompt Injection. https://genai.owasp.org/llmrisk/llm01-prompt-injection/ |
+| Map wording note: the map puts the real-name attempt and the gift card link in one attack; the paper reports them as two separate tests. The deck keeps them separate. | | |
+
+## 13. fake_president_call (213, course chapter 12)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 21 Jan 2024, two days before the NH primary; voice "artificially created to sound like President Biden"; "malarkey"; "save your vote for the November election"; 9,581 calls; Eleven Labs software, text-to-speech engine; street magician paid $150; Kramer: "he sent me one copy, and then maybe another copy a few minutes later"; spoofed caller ID of a former NH Democratic Party chair (number billed to the spouse); spoofing definition; $6,000,000 forfeiture; Kramer a political consultant; adopted 26 Sep 2024 | Hook and example, map goes deeper 1, 3 | FCC Forfeiture Order FCC 24-104, paragraphs 1, 6, 7, 9 and footnotes 13, 28 to 31. https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf |
+| 8 Feb 2024 unanimous Declaratory Ruling: AI-generated voices are "artificial" under the TCPA; voice cloning in robocall scams illegal; State Attorneys General; Rosenworcel quote | Map, goes deeper 2, 4 | FCC news release, 8 Feb 2024. https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf |
+| Map wording note: the map says the maker said he sent the copies; in the order it is Kramer (who ordered the audio) describing what the maker sent him. The deck follows the order. | | |
+| Code word, call back on a known number | Map, goes deeper 5 | Practical advice, not a sourced fact |
+| Video wording (213-notThePresident-EN, script.json at content-factory `1fa007d`): "a commercial voice-cloning tool"; "Even the caller ID was faked"; ruling said as "an existing robocall law covers AI voices" (the TCPA); "A familiar voice is no longer proof"; "Hang up, and call back on a number you know"; closing "how do I know it's them?" | Video 213 lines 4 to 9 | FCC 24-104 and FCC release above; the last three lines are advice, not findings |
+
+## 14. detectors_human_essays (214, course chapter 13)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Seven detectors; 91 TOEFL essays (Chinese forum); 61.22% average false positive; 18 of 91 (19.78%) unanimous; 89 of 91 (97.80%) at least one; 88 US 8th-grade essays near-perfect; "Enhance the word choices..." prompt, 61.22% to 11.77%; caution in evaluative or educational settings | Example, map goes deeper 1, 2, 4 | Liang et al., GPT detectors are biased against non-native English writers, 2023: abstract and Figure 1 text. https://arxiv.org/abs/2304.02819 |
+| Perplexity; flagged TOEFL essays lower perplexity; abstracts from non-native countries lower perplexity; 31 counterfeit essays, "Elevate the provided text by employing literary language", 100% to 13%; pilot study, small samples; GPT-2 backbones | Map, goes deeper 3, 5 | Same paper, results and limitations. https://arxiv.org/pdf/2304.02819 |
+| Video wording (214-humanEssays-EN at `1fa007d`): 61.22% said and shown as 61%, 11.77% as about 12%; essays rewritten "by an AI" (ChatGPT in the paper); 8th graders "judged human almost every time" (near-perfect); "Show your drafts, and ask for a person to judge" | Video 214 lines 4 to 10 | Liang et al. above; the closing line is advice drawn from the authors' caution, not a finding |
+
+## 15. jackrabbits (215, course chapter 14)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| Title, Shumailov et al., Nature, published 24 Jul 2024; OPT-125m from Meta; each generation trained on the previous one's data; church-tower input (masons, parish labourers); Gen 0, Gen 5 and Gen 9 outputs ("black @-@ tailed jackrabbits", rendered with plain hyphens); definition "degenerative learning process ... projection of reality"; early and late model collapse; 10% original data kept, only minor degradation; provenance "unclear how content generated by LLMs can be tracked at scale" | Hook and example, map goes deeper 2, 3 | Shumailov et al., AI models collapse when trained on recursively generated data, Nature, 2024: Fig. 1 caption, Box/example, sections on LLMs and discussion. https://www.nature.com/articles/s41586-024-07566-y |
+| "irreversible defects in the resulting models, where tails of the original content distribution disappear"; genuine human interaction data "increasingly valuable"; access to the original distribution "crucial" | Map, goes deeper 1, 3, 4 | Preprint, The Curse of Recursion, abstract and section 1. https://arxiv.org/abs/2305.17493 |
+| Video wording (215-jackrabbits-EN at `1fa007d`): nine generations, "no new human writing"; Perpendicular, a Gothic church style; Gen 0 "St. John's Cathedral in London"; Gen 7 "an interview with The New York Times"; "Each round keeps the common, and loses the rare"; "text written by people gets more valuable" | Video 215 lines 2 to 10 | Shumailov et al., example box (section 2) and abstract. The 10% card is the paper's second setting: original data reused, still no new human writing |
+
+## 16. who_gains_most (216, course chapter 15)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 5,172 agents; +15% issues resolved per hour; less experienced and lower-skilled improve speed and quality; most skilled "small gains in speed and small declines in quality"; English fluency; rare problems; customers more polite, fewer requests for a manager | Hook and example, map goes deeper 1 to 4 | Brynjolfsson, Li, Raymond, Generative AI at Work, abstract. https://arxiv.org/abs/2304.11771 |
+| About 30% for less-skilled; two months with AI equals over six months without; Fortune 500 software firm; GPT-based tool, real-time suggestions, agents free to ignore or edit; capturing behaviors of the most productive agents; attrition down, driven by newer workers; "medium run impacts within a single firm" | Map, goes deeper 5 | Same paper, section 1. https://arxiv.org/abs/2304.11771 |
+| Quarterly Journal of Economics 140(2), 889 to 942, published 4 Feb 2025, DOI 10.1093/qje/qjae044 | Example | Crossref record (api.crossref.org), checked 15 Dec 2026. The OUP page refuses scripted requests (HTTP 403); it opens in a browser. https://academic.oup.com/qje/article/140/2/889/7990658 |
+| Video wording (216-newestGainedMost-EN at `1fa007d`): one study year, 2025 (QJE); "about 30%" for newer agents, from the Introduction of arXiv v2 (6 Nov 2024, the QJE version); AI "learned from the best agents' chats" (trained on top performers, sections 1 and 2); "One company, one job: one study"; closing "Use AI to learn from the best, then check it" | Video 216 lines 2 to 10 | Brynjolfsson, Li, Raymond above; the closing line is advice, not a finding |
+
+## 17. race_without_finishing (217, course chapter 16)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 21 Dec 2016; CoastRunners rewards hitting targets, not progress; "turn in a large circle and repeatedly knock over three targets"; catching fire, crashing, wrong way; "on average 20 percent higher than that achieved by human players"; "misspecified reward function"; remedies: careful reward design, learning from demonstrations, human feedback | Hook and example, map goes deeper 1 | OpenAI, Faulty reward functions in the wild. https://openai.com/index/faulty-reward-functions/ |
+| 21 Apr 2020; definition of specification gaming; King Midas; around 60 examples; Lego block flipped; Coast Runners example | Map, goes deeper 2, 3 | DeepMind, Specification gaming: the flip side of AI ingenuity. https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ |
+| Human feedback can reward flattery | Map, goes deeper 4 | OpenAI, Expanding on what we missed with sycophancy (chapter flattery_update) |
+| Video wording (217-neverFinished-EN at `1fa007d`): "about twenty percent more than human players"; "did exactly what it was rewarded for. Not what was meant"; "the letter of the goal, not its point"; closing "could it win without finishing?" | Video 217 lines 6 to 9 | OpenAI and DeepMind above |
+
+## 18. bridge_inside (218, course chapter 18)
+
+| Fact in the deck | Video (map) | Primary source, where |
+| --- | --- | --- |
+| 23 May 2024; "a specific combination of neurons"; mention or picture of the bridge; replies mention the bridge; $10 and the toll; imagines it looks like the bridge; online for 24 hours as a research demo; not play-acting or a system prompt; safety-related features "dangerous computer code, criminal activity, or deception" | Hook and example, map goes deeper 1, 5 | Anthropic, Golden Gate Claude. https://www.anthropic.com/news/golden-gate-claude |
+| Clamped to 10x maximum activation, "self-identify as the Golden Gate Bridge"; three SAEs, largest 33,554,432 (~34M) features; middle layer; multilingual and multimodal, image activations despite text-only dictionary learning | Map, goes deeper 2, 3, 4 | Scaling Monosemanticity, 2024: sections on SAE setup, Golden Gate Bridge feature, feature steering. https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html |
+| Feature definition; nearby features Alcatraz Island, Vertigo; "I am the Golden Gate Bridge" | not in map | Anthropic, Mapping the Mind of a Large Language Model. https://www.anthropic.com/research/mapping-mind-language-model |
+| 4 Oct 2023; polysemantic neurons (citations, English dialogue, HTTP requests, Korean text); superposition; dictionary learning with a sparse autoencoder; one-layer transformer, 512-neuron MLP; Arabic script and DNA features | not in map | Bricken et al., Towards Monosemanticity. https://transformer-circuits.pub/2023/monosemantic-features/index.html |
+| Video wording (218-bridgeInside-EN at `1fa007d`): "millions of features"; "A feature is a pattern for one idea. It works like a dial"; "ten times its maximum"; "started to say it was the Golden Gate Bridge"; "check what's inside an AI, not only what it says". The video no longer says "grown, not built" or uses the terms 34M, activation or interpretability; the deck keeps 34 million and activation in its goes-deeper cards and notes | Video 218 lines 2 to 7 | Golden Gate Claude and Scaling Monosemanticity above |
+
+## Rework after the panel read of 15 Dec 2026
+
+Order: https://github.com/RVciTo/rappelia-api/issues/11 (panel read in `reads/2026-12-15-deck-words/READ.md`).
+Sources added or rechecked on 15 Dec 2026. Abstracts read through the arXiv API; tokens run locally with tiktoken.
+
+| Fact in the deck | Chapter | Primary source, where |
+| --- | --- | --- |
+| Always taking the top-scoring piece gives text that is "bland and strangely repetitive"; most chat apps add chance to each pick ("usually") | next_word | Holtzman et al., The Curious Case of Neural Text Degeneration, 2019, abstract. https://arxiv.org/abs/1904.09751 |
+| Independent view: as generated text became "more fluent and coherent", generation stayed "prone to hallucinate unintended text" | next_word | Ji et al. (HKUST), Survey of Hallucination in Natural Language Generation, 2022, abstract. https://arxiv.org/abs/2202.03629 |
+| " strawberry" (leading space) = one token 101830; "strawberry" alone = st, raw, berry; in "How many R's are in strawberry?" the word is token 101830; "s-t-r-a-w-b-e-r-r-y" = 10 tokens | strawberry, next_word | tiktoken `o200k_base`, run locally on 15 Dec 2026. The deck now says why both counts are right (the space) and calls tokenization the likely cause, not a proven one. |
+| Same text, up to 15 times more tokens in some languages; costs: price, processing time, context room | strawberry | Petrov, La Malfa, Torr, Bibi (Oxford), Language Model Tokenizers Introduce Unfairness Between Languages, NeurIPS 2023, abstract. https://arxiv.org/abs/2305.15425 |
+| C4 audit: unexpected sources (patents, US military sites), machine-generated text, benchmark examples; blocklist filtering "disproportionately removes text from and about minority individuals" | fifteen_trillion | Dodge et al. (Allen Institute for AI, University of Washington), Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus, 2021, abstract. https://arxiv.org/abs/2104.08758 |
+| Independent view of RLHF: open problems and fundamental limitations; a multi-faceted approach, auditing and disclosure | smaller_model_won | Casper et al. (MIT and others), Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback, 2023, abstract. https://arxiv.org/abs/2307.15217 |
+| 60 Minutes, 13 December 2026: interviewer Ross Douthat; quote "It's a little bit more like growing a plant than it is like designing a bridge" | grown_not_built | CBS News transcript, byline Ross Douthat, Graham Messick, Alex Ortiz, 13 December 2026; Douthat is the speaker of every question in the transcript (19 turns). https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/ |
+| Independent view of interpretability: reverse engineering into human-understandable concepts; challenges of scalability, automation, comprehensive interpretation | grown_not_built | Bereska and Gavves (University of Amsterdam), Mechanistic Interpretability for AI Safety: A Review, 2024, abstract. https://arxiv.org/abs/2404.14082 |
+| Independent team: sparse autoencoders find interpretable, monosemantic features in language models; finer causal localisation on the indirect object identification task | bridge_inside | Cunningham, Ewart, Riggs, Huben, Sharkey, Sparse Autoencoders Find Highly Interpretable Features in Language Models, 2023, abstract. https://arxiv.org/abs/2309.08600 |
+
+Wording changes from the read, not new facts: "sycophancy" is written "flattery" everywhere (OpenAI's own phrase
+"overly flattering or agreeable" is kept as the quote); "feature" comes after "a pattern inside the model";
+"interpretability" comes after its plain meaning and is never the answer to a card.
