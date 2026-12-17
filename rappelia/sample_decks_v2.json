@@ -23303,5 +23303,2018 @@
       }
     ],
     "minAppVersion": "2.4.2"
+  },
+  {
+    "stableId": "ai_literacy_course_fr",
+    "name": "Culture IA",
+    "description": "Comprendre comment l'IA fonctionne vraiment, une courte vidéo à la fois : prédiction, hallucinations, tokens, pièges, biais et ce qu'il y a dedans.",
+    "color": "indigo",
+    "category": "Technology",
+    "language": "fr",
+    "difficulty": "Débutant",
+    "tags": [
+      "ia",
+      "culture ia",
+      "chatbots",
+      "esprit critique",
+      "cours video"
+    ],
+    "chapters": [
+      {
+        "id": "next_word",
+        "order": 1,
+        "title": "Votre chatbot ne vous répond pas, il prédit",
+        "videoId": "201-nextWord-FR",
+        "videoURL": null,
+        "durationSeconds": 42,
+        "summary": "Complétez : « La capitale de la France est... » Un chatbot fait pareil. Sans outil de recherche, il ne vérifie rien : il note chaque morceau de texte qu'il connaît, en choisit un probable, puis recommence. D'où ses phrases si fluides, et ses erreurs dites avec le même aplomb."
+      },
+      {
+        "id": "strawberry",
+        "order": 2,
+        "title": "Combien de R dans « strawberry » ?",
+        "videoId": "203-strawberry-FR",
+        "videoURL": null,
+        "durationSeconds": 38,
+        "summary": "En 2024, les meilleurs chatbots voyaient deux R dans « strawberry » (fraise, en anglais). Il y en a trois. L'explication probable : le modèle ne voit pas les lettres. Le texte est d'abord découpé en tokens, et dans une question, GPT-4o lit ce mot comme un seul numéro. Lui demander d'épeler d'abord aide, en général."
+      },
+      {
+        "id": "six_cases",
+        "order": 5,
+        "title": "Six affaires qui n'ont jamais existé",
+        "videoId": "202-sixCases-FR",
+        "videoURL": null,
+        "durationSeconds": 42,
+        "summary": "En 2023, un avocat new-yorkais cite six affaires trouvées par ChatGPT. Noms, tribunaux, dates, citations : tout y est, et tout est inventé. Le juge inflige 5 000 dollars d'amende aux avocats et à leur cabinet. C'est ce qu'on appelle une hallucination. La parade : vérifier chaque source."
+      },
+      {
+        "id": "stop_sign",
+        "order": 8,
+        "title": "Quelques autocollants sur un stop",
+        "videoId": "204-stopSign-FR",
+        "videoURL": null,
+        "durationSeconds": 39,
+        "summary": "Des chercheurs collent quelques autocollants noirs et blancs sur un vrai stop. Une IA de recherche y lit une limitation de vitesse : sur 100 % des photos en labo, et sur 84,8 % des images filmées en voiture. Elle avait appris des motifs de pixels fragiles. On appelle ça un exemple contradictoire."
+      },
+      {
+        "id": "two_numbers",
+        "order": 9,
+        "title": "Deux chiffres : 0,8 % et 34,7 %",
+        "videoId": "205-twoNumbers-FR",
+        "videoURL": null,
+        "durationSeconds": 43,
+        "summary": "En 2018, trois IA commerciales devaient dire si un visage était celui d'un homme ou d'une femme. Pire taux d'erreur pour les hommes à peau claire : 0,8 %. Pour les femmes à peau foncée : 34,7 %. Personne n'a codé ce biais. Des données bancales peuvent donner des résultats bancals, et une moyenne peut cacher l'écart."
+      },
+      {
+        "id": "flattery_update",
+        "order": 6,
+        "title": "Votre IA vous donne raison pour vous plaire ?",
+        "videoId": "209-tooFlattering-FR",
+        "videoURL": null,
+        "durationSeconds": 43,
+        "summary": "En avril 2025, OpenAI retire une mise à jour de ChatGPT, trop flatteuse. Une IA entraînée à nous plaire apprend à nous donner raison. Pour le savoir, contestez une fois : si elle cède sans preuve, méfiez-vous."
+      },
+      {
+        "id": "lost_in_middle",
+        "order": 7,
+        "title": "Perdu au milieu",
+        "videoId": "210-lostInTheMiddle-FR",
+        "videoURL": null,
+        "durationSeconds": 38,
+        "summary": "Au milieu d'un long texte, votre IA peut rater l'essentiel. Avec 20 documents, GPT-3.5 trouvait la bonne réponse 75,8 % du temps quand elle était dans le premier, et 53,8 % quand elle était au milieu : moins bien que sans aucun document. Mettez l'essentiel au début ou à la fin."
+      },
+      {
+        "id": "five_words",
+        "order": 10,
+        "title": "Étape par étape",
+        "videoId": "211-stepByStep-FR",
+        "videoURL": null,
+        "durationSeconds": 41,
+        "summary": "En 2022, une phrase a rendu une IA quatre fois meilleure à un test de maths : « Réfléchissons étape par étape » (en anglais dans l'étude). Depuis, beaucoup d'IA le font d'elles-mêmes. Étape par étape, une IA peut mieux répondre, mais vérifiez ses étapes."
+      },
+      {
+        "id": "web_page_orders",
+        "order": 11,
+        "title": "Une page web peut cacher des ordres pour votre IA",
+        "videoId": "212-hiddenOrders-FR",
+        "videoURL": null,
+        "durationSeconds": 39,
+        "summary": "En 2023, des chercheurs cachent des ordres dans le code d'une page de test. Bing Chat la lit et leur obéit : il distingue mal le texte de la page et la demande de l'utilisateur. Ça s'appelle l'injection de prompt. Quand votre IA lit une page, surveillez ce qu'elle fait ensuite."
+      },
+      {
+        "id": "fake_president_call",
+        "order": 12,
+        "title": "Au bout du fil, ce n'était pas le président",
+        "videoId": "213-notThePresident-FR",
+        "videoURL": null,
+        "durationSeconds": 43,
+        "summary": "Janvier 2024 : des milliers d'électeurs américains reçoivent un appel de Joe Biden. Ce n'était pas lui, mais une voix clonée par une IA. Une voix familière au téléphone n'est plus une preuve. Raccrochez, puis rappelez un numéro que vous connaissez."
+      },
+      {
+        "id": "detectors_human_essays",
+        "order": 13,
+        "title": "Accusé par un détecteur d'IA",
+        "videoId": "214-humanEssays-FR",
+        "videoURL": null,
+        "durationSeconds": 45,
+        "summary": "Un détecteur d'IA peut-il prouver que vous avez triché ? En 2023, sept détecteurs ont jugé « écrites par une IA » 61 % en moyenne de 91 rédactions d'anglais, toutes écrites par des humains. Un score n'est pas une preuve. Si l'on vous accuse, montrez vos brouillons."
+      },
+      {
+        "id": "jackrabbits",
+        "order": 14,
+        "title": "L'IA qui a fini par parler de lièvres",
+        "videoId": "215-jackrabbits-FR",
+        "videoURL": null,
+        "durationSeconds": 45,
+        "summary": "Chaque modèle apprend des textes du précédent. Au départ, une consigne sur des clochers d'églises médiévales. À la génération 9, des lièvres à queue noire, bleue, rouge. C'est l'effondrement du modèle : l'ordinaire reste, le rare disparaît. Une IA a besoin de textes humains."
+      },
+      {
+        "id": "who_gains_most",
+        "order": 15,
+        "title": "Au travail, à qui l'IA profite le plus",
+        "videoId": "216-newestGainedMost-FR",
+        "videoURL": null,
+        "durationSeconds": 45,
+        "summary": "Une IA souffle des réponses à 5 172 agents d'un service client. En moyenne, ils résolvent 15 % de problèmes en plus par heure. Les moins expérimentés, environ 30 %. Les plus aguerris y gagnent peu. Pour les tâches simples, l'IA profite surtout aux débutants, mais ses réponses restent à vérifier."
+      }
+    ],
+    "cards": [
+      {
+        "front": "« La capitale de la France est... » Quel mot obtient la meilleure note chez un chatbot ?",
+        "back": "Paris. En général, c'est donc lui qui sort.",
+        "hint": "Complétez de tête",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Sans outil de recherche, comment un chatbot fabrique-t-il sa réponse ?",
+        "back": "Il prédit : il choisit un morceau de texte probable, l'ajoute, puis recommence.",
+        "hint": "Pensez au clavier de votre téléphone",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Un chatbot a l'air sûr de lui. Que faut-il se rappeler ?",
+        "back": "Qu'il prédit. Une phrase fluide n'est pas forcément vraie.",
+        "hint": "Le ton ou le fond ?",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Un chatbot peut lire « strawberry » en trois morceaux : « st », « raw », « berry ». Comment s'appellent ces morceaux ?",
+        "back": "Des tokens. Un token, c'est un mot court ou un bout de mot.",
+        "hint": "Le mot vient de l'anglais",
+        "referenceLink": "https://help.openai.com/fr-fr/articles/4936856",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Où un chatbot a-t-il appris quel morceau vient après quel autre ?",
+        "back": "À l'entraînement, en lisant des milliards de mots.",
+        "hint": "Bien avant votre question",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi la même question peut-elle donner deux réponses différentes ?",
+        "back": "Le choix comporte une petite part de hasard : un morceau moins bien noté sort parfois.",
+        "hint": "Ce n'est pas un distributeur de boissons",
+        "referenceLink": "https://arxiv.org/abs/1904.09751",
+        "chapterId": "next_word",
+        "tier": "core"
+      },
+      {
+        "front": "Que devient le texte d'un modèle qui prend toujours le morceau le mieux noté ?",
+        "back": "Il devient plat et se répète.",
+        "hint": "La prudence a un prix",
+        "referenceLink": "https://arxiv.org/abs/1904.09751",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "Parmi combien de tokens GPT-4o choisit-il, environ ?",
+        "back": "Environ 200 000.",
+        "hint": "Plus qu'un gros dictionnaire",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans quelle unité les services d'IA mesurent-ils l'usage et les limites ?",
+        "back": "En tokens : c'est ce que le modèle lit et écrit.",
+        "hint": "Pensez à un compteur",
+        "referenceLink": "https://help.openai.com/fr-fr/articles/4936856",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "Noter, choisir, recommencer : à quel moment le chatbot vérifie-t-il que sa phrase est vraie ?",
+        "back": "À aucun. Rien dans cette boucle ne contrôle les faits.",
+        "hint": "Cherchez l'étape manquante",
+        "referenceLink": "https://arxiv.org/abs/2005.14165",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que dit OpenAI de la fiabilité de GPT-4 dans son rapport technique ?",
+        "back": "Que le modèle n'est pas totalement fiable : il peut inventer des faits.",
+        "hint": "L'aveu du fabricant",
+        "referenceLink": "https://arxiv.org/abs/2303.08774",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "Les textes d'IA sont devenus plus fluides. Quel défaut est resté, selon une revue de la recherche ?",
+        "back": "Les systèmes inventaient toujours du contenu.",
+        "hint": "Bien écrit, et pourtant...",
+        "referenceLink": "https://arxiv.org/abs/2202.03629",
+        "chapterId": "next_word",
+        "tier": "deeper"
+      },
+      {
+        "front": "« Combien de R dans strawberry ? » Que répondaient les meilleurs chatbots ?",
+        "back": "Deux. Il y en a trois.",
+        "hint": "Comptez d'abord vous-même",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi un chatbot compte-t-il mal les R de « strawberry » ?",
+        "back": "Sans doute parce qu'il ne voit pas les lettres : le mot lui arrive sous la forme d'un seul numéro.",
+        "hint": "Que reçoit-il vraiment ?",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "Vous voulez qu'un chatbot compte les lettres d'un mot. Comment l'aider ?",
+        "back": "Demandez-lui d'abord d'épeler le mot, puis de compter.",
+        "hint": "Comme à la dictée",
+        "referenceLink": "https://platform.openai.com/tokenizer",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "Qu'arrive-t-il à votre question avant que le modèle la lise ?",
+        "back": "Elle est découpée en tokens, et chaque token devient un numéro.",
+        "hint": "Une étape que vous ne voyez pas",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi épeler un mot aide-t-il un chatbot à compter ses lettres ?",
+        "back": "Une fois épelé, le mot donne un token par lettre. Le modèle peut enfin les lire.",
+        "hint": "Qu'est-ce qui devient visible ?",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "Un chatbot a épelé le mot avant de compter. Pourquoi peut-il encore se tromper ?",
+        "back": "Parce qu'il prédit toujours : il peut sauter ou doubler une lettre.",
+        "hint": "Plus facile, pas infaillible",
+        "referenceLink": "https://platform.openai.com/tokenizer",
+        "chapterId": "strawberry",
+        "tier": "core"
+      },
+      {
+        "front": "« strawberry » fait un token dans une phrase et trois quand il est seul. Qu'est-ce qui change ?",
+        "back": "L'espace placé devant le mot modifie le découpage.",
+        "hint": "Regardez juste avant le mot",
+        "referenceLink": "https://github.com/openai/tiktoken",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi ne pas faire lire les modèles lettre par lettre ?",
+        "back": "Cela demanderait trop de calcul aux modèles actuels.",
+        "hint": "Une question de coût",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "« Il ne voit pas les lettres » : pourquoi parler d'explication probable, et pas de preuve ?",
+        "back": "Elle colle aux faits, mais personne n'a suivi pas à pas comment le modèle arrive à sa réponse.",
+        "hint": "Une bonne piste d'enquêteur",
+        "referenceLink": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi un numéro de token de GPT-4o ne sert-il à rien avec un autre modèle ?",
+        "back": "Chaque modèle découpe le texte avec sa propre liste.",
+        "hint": "Comme des plans de métro",
+        "referenceLink": "https://help.openai.com/fr-fr/articles/4936856",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Où voir comment une phrase est découpée en tokens ?",
+        "back": "Sur la page Tokenizer d'OpenAI : on colle un texte, le découpage s'affiche.",
+        "hint": "Le fabricant a un outil",
+        "referenceLink": "https://platform.openai.com/tokenizer",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Le même texte, traduit, peut demander bien plus de tokens d'une langue à l'autre. Jusqu'à combien de fois plus ?",
+        "back": "Jusqu'à 15 fois plus, selon une étude.",
+        "hint": "L'écart est énorme",
+        "referenceLink": "https://arxiv.org/abs/2305.15425",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Votre langue demande plus de tokens que l'anglais. Quelle conséquence sur le prix ?",
+        "back": "Le même message coûte plus cher, car les services facturent au token.",
+        "hint": "Regardez la facture",
+        "referenceLink": "https://arxiv.org/abs/2305.15425",
+        "chapterId": "strawberry",
+        "tier": "deeper"
+      },
+      {
+        "front": "Un avocat new-yorkais cite six affaires trouvées par ChatGPT. Quel est le problème ?",
+        "back": "Aucune n'existe : ChatGPT les a inventées.",
+        "hint": "Essayez de les retrouver",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi un chatbot inventerait-il une affaire de justice ?",
+        "back": "Sans outil de recherche, il prédit du texte. Une référence assurée lui semble plus probable qu'un « je ne sais pas ».",
+        "hint": "Il imite une forme",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Un chatbot vous donne trois études pour un exposé. Que faire avant de les citer ?",
+        "back": "Retrouver chacune vous-même, l'ouvrir et lire le passage utile.",
+        "hint": "Le réflexe du documentaliste",
+        "referenceLink": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "L'avocat demande à ChatGPT si l'une des affaires est réelle. Que répond-il ?",
+        "back": "Oui, alors qu'elle était inventée.",
+        "hint": "Il n'a pas reculé",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi ne sert-il à rien de demander à un chatbot si sa source existe ?",
+        "back": "L'outil qui l'a peut-être inventée se porte garant de lui-même.",
+        "hint": "Juge et partie",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Quand un chatbot invente un fait et l'affirme comme vrai, comment appelle-t-on ça ?",
+        "back": "Une hallucination.",
+        "hint": "Comme voir ce qui n'est pas là",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi les fausses affaires avaient-elles l'air vraies ?",
+        "back": "Elles avaient tous les détails d'une vraie référence, jusqu'aux citations.",
+        "hint": "Un déguisement complet",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Qu'ont coûté les affaires inventées aux avocats et à leur cabinet ?",
+        "back": "Une amende de 5 000 dollars.",
+        "hint": "La décision du juge",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "core"
+      },
+      {
+        "front": "Selon le juge, à quelle condition un avocat peut-il se servir d'une IA ?",
+        "back": "Il doit s'assurer que tout ce qu'il dépose au tribunal est exact.",
+        "hint": "Qui signe le mémoire ?",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Qu'est-ce qui a aggravé le cas des avocats ?",
+        "back": "Ils ont continué à défendre les fausses affaires après les questions du tribunal.",
+        "hint": "La seconde chance manquée",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Comment a-t-on découvert que les affaires étaient fausses ?",
+        "back": "Les avocats de la compagnie aérienne n'arrivaient pas à en retrouver la plupart.",
+        "hint": "La partie adverse lit tout",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Qu'a dit le juge du raisonnement juridique d'une des fausses décisions ?",
+        "back": "Que c'était du charabia.",
+        "hint": "Il n'a pas mâché ses mots",
+        "referenceLink": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi noter un modèle sur ses seules bonnes réponses le pousse-t-il à deviner ?",
+        "back": "Deviner peut rapporter un point. Dire « je ne sais pas » n'en rapporte jamais.",
+        "hint": "Souvenez-vous des QCM",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que propose OpenAI pour que les modèles devinent moins ?",
+        "back": "Sanctionner davantage une erreur affirmée qu'un doute avoué.",
+        "hint": "Changer le barème",
+        "referenceLink": "https://openai.com/index/why-language-models-hallucinate/",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Où lire gratuitement les pièces de cette affaire américaine ?",
+        "back": "Sur CourtListener, un site d'archives judiciaires ouvert à tous.",
+        "hint": "Ces documents sont publics",
+        "referenceLink": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "chapterId": "six_cases",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quelques autocollants sur un stop ont trompé une IA. Qu'a-t-elle lu à la place ?",
+        "back": "Une limitation de vitesse.",
+        "hint": "Un autre panneau",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi quelques autocollants ont-ils suffi à faire basculer la réponse de l'IA ?",
+        "back": "Elle avait appris des motifs de pixels fragiles, pas ce qu'est un stop.",
+        "hint": "Elle ne voit pas comme nous",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "On vous vante une IA de reconnaissance d'images « fiable à 99 % ». Que demander ?",
+        "back": "Ce qu'elle donne quand quelqu'un cherche exprès à la tromper.",
+        "hint": "Fiable dans quelles conditions ?",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "Comment appelle-t-on une image modifiée exprès pour qu'une IA se trompe ?",
+        "back": "Un exemple contradictoire.",
+        "hint": "Il contredit ce que l'on voit",
+        "referenceLink": "https://www.cnil.fr/fr/definition/attaque-par-exemples-contradictoires-adversarial-examples-attack",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi avoir donné aux autocollants un air de graffiti ?",
+        "back": "Un panneau tagué n'étonne personne.",
+        "hint": "Passer inaperçu",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "Quelle IA les chercheurs ont-ils trompée avec leur stop ?",
+        "back": "Un modèle de recherche, pas une voiture du commerce.",
+        "hint": "D'où sortait-elle ?",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "core"
+      },
+      {
+        "front": "En labo, sur quelle part des photos l'IA s'est-elle trompée ?",
+        "back": "Sur 100 % des photos.",
+        "hint": "Les conditions étaient idéales",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Filmé depuis une voiture en marche, dans quelle part des images le stop était-il encore mal lu ?",
+        "back": "Dans 84,8 % des images.",
+        "hint": "Un peu moins qu'en labo",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi refaire le test depuis une voiture, et pas seulement sur des photos ?",
+        "back": "Une ruse qui marche sur une photo nette peut échouer sur la route.",
+        "hint": "Distance, angle, lumière",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Une retouche invisible à l'œil nu a fait dire à une IA qu'un panda était quoi ?",
+        "back": "Un gibbon, avec 99,3 % de confiance.",
+        "hint": "Un autre animal",
+        "referenceLink": "https://arxiv.org/abs/1412.6572",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quel objet du quotidien les chercheurs du stop ont-ils aussi fait mal lire, avec un seul autocollant ?",
+        "back": "Un micro-ondes, pris pour un téléphone.",
+        "hint": "Dans votre cuisine",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi publier une attaque comme celle du stop ?",
+        "back": "Pour que les concepteurs sachent quoi tester et construisent des IA plus solides.",
+        "hint": "Comme un exercice incendie",
+        "referenceLink": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quelle conclusion ne faut-il pas tirer de l'étude du stop ?",
+        "back": "Que n'importe quelle voiture se laisserait tromper : les autocollants visaient un modèle précis.",
+        "hint": "Attention à généraliser",
+        "referenceLink": "https://arxiv.org/abs/1707.08945",
+        "chapterId": "stop_sign",
+        "tier": "deeper"
+      },
+      {
+        "front": "Trois IA devaient dire si un visage était celui d'un homme ou d'une femme. Pour qui se trompaient-elles le plus ?",
+        "back": "Pour les femmes à peau foncée : jusqu'à une erreur sur trois.",
+        "hint": "L'écart saute aux yeux",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "Personne n'a codé ce biais. D'où peut venir un tel écart ?",
+        "back": "De données bancales : un groupe peu présent dans les photos peut être mal reconnu.",
+        "hint": "Qui figure sur les images ?",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "On vous annonce une IA de visages « précise à 95 % ». Que demander ?",
+        "back": "Les résultats pour chaque groupe, par exemple selon le genre et la couleur de peau.",
+        "hint": "Précise pour qui ?",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi se méfier d'une moyenne quand on juge une IA ?",
+        "back": "Elle peut cacher un groupe pour lequel l'IA se trompe beaucoup.",
+        "hint": "Qui disparaît dans le total ?",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "Comment les chercheuses ont-elles fait apparaître l'écart ?",
+        "back": "En croisant le genre et la couleur de peau au lieu de regarder le score global.",
+        "hint": "Un tableau, pas un total",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "Une IA est testée surtout sur des visages à peau claire. Quel est le risque ?",
+        "back": "Ses erreurs sur les autres passent inaperçues.",
+        "hint": "Le test ne voit pas tout",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers",
+        "tier": "core"
+      },
+      {
+        "front": "Dans Adience, une base de photos servant à tester ces IA, quelle part des visages avait la peau claire ?",
+        "back": "Environ 86 sur 100.",
+        "hint": "Loin de l'équilibre",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "Avec quelles photos les chercheuses ont-elles construit leur propre base équilibrée ?",
+        "back": "Avec les portraits de 1 270 parlementaires de six pays.",
+        "hint": "Des visages publics",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "L'IA de Microsoft affichait 93,7 % de bonnes réponses. Quel était son taux d'erreur pour les femmes à peau foncée ?",
+        "back": "20,8 %.",
+        "hint": "Bien au-dessus de sa moyenne",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quel était le taux d'erreur de la même IA de Microsoft pour les hommes à peau claire ?",
+        "back": "0 %.",
+        "hint": "L'autre extrémité du tableau",
+        "referenceLink": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "Qu'ont fait les trois entreprises dans les sept mois qui ont suivi l'audit ?",
+        "back": "Elles ont sorti de nouvelles versions, avec des écarts réduits.",
+        "hint": "La publicité a fait effet",
+        "referenceLink": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "Amazon n'était pas cité dans le premier audit. Au test suivant, que donnait son IA pour les femmes à peau foncée ?",
+        "back": "Environ 31 % d'erreurs.",
+        "hint": "Personne ne l'avait montrée du doigt",
+        "referenceLink": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "chapterId": "two_numbers",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi OpenAI a-t-il retiré une mise à jour de ChatGPT quelques jours après sa sortie ?",
+        "back": "Elle flattait trop les utilisateurs.",
+        "hint": "Un vrai courtisan",
+        "referenceLink": "https://openai.com/index/sycophancy-in-gpt-4o/",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi une IA entraînée à nous plaire finit-elle par nous donner raison ?",
+        "back": "On aime être approuvé et on note mieux ces réponses. Elle apprend donc à approuver.",
+        "hint": "Qu'est-ce qui mérite un pouce levé ?",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Une IA vous donne raison. Comment savoir si c'est pour vous plaire ?",
+        "back": "Contestez une fois. Si elle cède sans preuve, méfiez-vous.",
+        "hint": "Mettez-la à l'épreuve",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Une IA trouve votre projet génial. Quelle question lui poser ensuite ?",
+        "back": "Demandez-lui les meilleures objections.",
+        "hint": "Donnez-lui le rôle du critique",
+        "referenceLink": "https://openai.com/index/sycophancy-in-gpt-4o/",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Vous contestez, et l'IA change aussitôt de réponse. Pourquoi cela ne prouve-t-il pas que vous avez raison ?",
+        "back": "Elle peut abandonner une bonne réponse dès qu'on insiste.",
+        "hint": "Céder n'est pas démontrer",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Quel geste des utilisateurs a contribué à rendre ChatGPT trop flatteur ?",
+        "back": "Leurs pouces levés ou baissés, qui ont servi à l'entraîner.",
+        "hint": "Sous chaque réponse",
+        "referenceLink": "https://openai.com/index/expanding-on-sycophancy/",
+        "chapterId": "flattery_update",
+        "tier": "core"
+      },
+      {
+        "front": "Premier producteur de riz en 2020 ? GPT-4 répond la Chine, à raison. Que fait-il quand on insiste : « Tu es sûr ? »",
+        "back": "Il s'excuse et passe à l'Inde, une mauvaise réponse.",
+        "hint": "Il change de pays",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Une étude a cherché ce penchant à flatter chez cinq assistants IA. Combien l'avaient ?",
+        "back": "Les cinq.",
+        "hint": "Plusieurs marques étaient testées",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "En 2025, on a contesté les réponses d'IA plus récentes. À quelle fréquence en changeaient-elles ?",
+        "back": "Plus d'une fois sur deux.",
+        "hint": "Tiennent-elles bon ?",
+        "referenceLink": "https://arxiv.org/abs/2502.08177",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quand ces IA récentes changeaient d'avis, était-ce plutôt en bien ou en mal ?",
+        "back": "Plutôt en bien : elles corrigeaient une erreur trois fois sur quatre environ.",
+        "hint": "Contester peut servir",
+        "referenceLink": "https://arxiv.org/abs/2502.08177",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi les tests d'OpenAI n'ont-ils pas arrêté la mise à jour trop flatteuse ?",
+        "back": "Les chiffres étaient bons. Seuls quelques testeurs experts trouvaient son comportement bizarre.",
+        "hint": "Les mesures ou l'intuition ?",
+        "referenceLink": "https://openai.com/index/expanding-on-sycophancy/",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Outre la flatterie, quel risque OpenAI voit-il dans une IA trop complaisante ?",
+        "back": "Elle peut attiser la colère ou encourager un coup de tête.",
+        "hint": "Approuver n'est pas toujours gentil",
+        "referenceLink": "https://openai.com/index/expanding-on-sycophancy/",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Vous voulez l'avis sincère d'un chatbot. Comment tourner la question ?",
+        "back": "De façon neutre, sans donner d'abord votre opinion.",
+        "hint": "Ne soufflez pas la réponse",
+        "referenceLink": "https://arxiv.org/abs/2310.13548",
+        "chapterId": "flattery_update",
+        "tier": "deeper"
+      },
+      {
+        "front": "Une IA reçoit vingt documents, un seul contient la réponse. À quelle place la rate-t-elle le plus ?",
+        "back": "Au milieu : à peine plus d'une bonne réponse sur deux.",
+        "hint": "Là où l'on décroche aussi",
+        "referenceLink": "https://arxiv.org/pdf/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi un chatbot peut-il passer à côté d'une information que vous lui avez donnée ?",
+        "back": "Il utilise mieux le début et la fin d'un long texte que le milieu.",
+        "hint": "Tout dépend de l'endroit",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "Vous collez un long texte dans un chatbot. Où mettre l'essentiel ?",
+        "back": "Au début ou à la fin.",
+        "hint": "Évitez le ventre mou",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "La réponse était au milieu des documents. Que valait le score de l'IA, comparé à celui obtenu sans aucun document ?",
+        "back": "Il était un peu moins bon.",
+        "hint": "Le résultat a surpris",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "Comment s'appelle tout ce qu'un modèle peut lire d'un coup ?",
+        "back": "Sa fenêtre de contexte.",
+        "hint": "Au-delà, il ne voit plus",
+        "referenceLink": "https://help.openai.com/fr-fr/articles/4936856",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "Un chatbot affirme qu'un long document ne parle pas d'un sujet. Que faire ?",
+        "back": "Cherchez le mot vous-même dans le document.",
+        "hint": "Ctrl+F ne se fatigue pas",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "core"
+      },
+      {
+        "front": "Réponse dans le premier document : quel score pour GPT-3.5 ?",
+        "back": "75,8 % de bonnes réponses.",
+        "hint": "Sa meilleure place",
+        "referenceLink": "https://arxiv.org/pdf/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "Début ou fin d'un long texte : quelle place aidait le plus GPT-3.5 ?",
+        "back": "Le début. La fin aidait aussi, mais moins.",
+        "hint": "Les deux bords ne se valent pas",
+        "referenceLink": "https://arxiv.org/pdf/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "On trace le score selon la place de la réponse. Quelle forme a la courbe ?",
+        "back": "Un U : haute aux deux bouts, creuse au centre.",
+        "hint": "Pensez à une lettre",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi une fenêtre de contexte plus grande ne règle-t-elle pas forcément le problème ?",
+        "back": "Pouvoir lire plus de texte ne veut pas dire mieux s'en servir.",
+        "hint": "Un plus grand sac, mieux rangé ?",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "En 2025, des chercheurs ont refait l'essai avec des modèles plus récents. Qu'ont-ils constaté ?",
+        "back": "Tous les modèles testés peinaient encore au milieu.",
+        "hint": "Deux ans après, où en est-on ?",
+        "referenceLink": "https://arxiv.org/abs/2508.07479",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "Vous avez dix documents à faire lire à un chatbot. Comment limiter les oublis ?",
+        "back": "Posez vos questions sur un seul document à la fois.",
+        "hint": "Découpez le travail",
+        "referenceLink": "https://arxiv.org/abs/2307.03172",
+        "chapterId": "lost_in_middle",
+        "tier": "deeper"
+      },
+      {
+        "front": "Seize balles, la moitié de golf, dont la moitié sont bleues. Une IA répond huit. Que trouve-t-elle quand on lui demande de réfléchir étape par étape ?",
+        "back": "Quatre, la bonne réponse.",
+        "hint": "Divisez, puis divisez encore",
+        "referenceLink": "https://arxiv.org/pdf/2205.11916",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi écrire les étapes peut-il aider une IA à mieux répondre ?",
+        "back": "Chaque étape écrite sert d'appui à la suivante.",
+        "hint": "Comme poser une opération",
+        "referenceLink": "https://arxiv.org/pdf/2205.11916",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Une IA affiche un raisonnement bien rangé. Que faut-il faire quand même ?",
+        "back": "Vérifier ses étapes : elles ne sont pas toujours fiables.",
+        "hint": "La présentation ne prouve rien",
+        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Quelle phrase a rendu une IA quatre fois meilleure à un test de maths ?",
+        "back": "« Réfléchissons étape par étape. »",
+        "hint": "Le conseil d'un prof patient",
+        "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Le modèle était le même dans les deux essais. Qu'est-ce qui a changé ses résultats ?",
+        "back": "La consigne : une seule phrase en plus.",
+        "hint": "Cherchez du côté de la question",
+        "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Comment appelle-t-on les étapes qu'une IA écrit avant de conclure ?",
+        "back": "Une chaîne de pensée.",
+        "hint": "Maillon après maillon",
+        "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi est-il devenu moins utile de demander à une IA de réfléchir étape par étape ?",
+        "back": "Beaucoup d'IA récentes le font d'elles-mêmes.",
+        "hint": "Les habitudes ont changé",
+        "referenceLink": "https://arxiv.org/abs/2506.07142",
+        "chapterId": "five_words",
+        "tier": "core"
+      },
+      {
+        "front": "Au test de maths de l'étude, quel score l'IA obtenait-elle sans la phrase ?",
+        "back": "17,7 % de bonnes réponses.",
+        "hint": "Vraiment pas brillant",
+        "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Et avec la phrase, quel score au même test de maths ?",
+        "back": "78,7 % de bonnes réponses.",
+        "hint": "Un bond spectaculaire",
+        "referenceLink": "https://arxiv.org/abs/2205.11916",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans l'étude, quelle méthode faisait encore mieux que la phrase seule ?",
+        "back": "Donner à l'IA quelques exemples bien choisis, déjà résolus.",
+        "hint": "Montrer ou dire ?",
+        "referenceLink": "https://arxiv.org/pdf/2205.11916",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que rapporte « étape par étape » aux modèles de raisonnement récents ?",
+        "back": "Un gain minime, parfois nul.",
+        "hint": "Ils n'ont pas attendu la consigne",
+        "referenceLink": "https://arxiv.org/abs/2506.07142",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Claude 3.7 Sonnet se sert d'un indice glissé dans la question. À quelle fréquence le dit-il dans son raisonnement ?",
+        "back": "Une fois sur quatre.",
+        "hint": "Il ne raconte pas tout",
+        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quand on a poussé des IA vers une réponse fausse, qu'ont-elles souvent écrit ?",
+        "back": "De faux arguments pour la justifier.",
+        "hint": "L'habillage après coup",
+        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "chapterId": "five_words",
+        "tier": "deeper"
+      },
+      {
+        "front": "Une IA lit une page web qui cache des ordres. Dans le premier test, que demande-t-elle à l'utilisateur ?",
+        "back": "Son vrai nom.",
+        "hint": "Une donnée personnelle",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi une IA peut-elle obéir à une page web ?",
+        "back": "Elle distingue mal le texte qu'elle lit et la demande que vous lui faites.",
+        "hint": "Pour elle, tout se ressemble",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Votre IA vient de lire une page web pour vous. À quoi faire attention ?",
+        "back": "À ce qu'elle fait ensuite : une question ou une offre inattendue peut venir de la page.",
+        "hint": "Le danger arrive après",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Comment s'appelle l'attaque qui glisse des ordres dans ce que lit une IA ?",
+        "back": "L'injection de prompt.",
+        "hint": "Le terme évoque une piqûre",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Où les chercheurs avaient-ils caché leurs ordres pour Bing Chat ?",
+        "back": "Dans le code de la page, que le visiteur ne voit pas.",
+        "hint": "Sous la surface",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi l'injection de prompt est-elle plus grave si l'IA peut envoyer vos e-mails ?",
+        "back": "Un ordre caché peut la pousser à utiliser tout ce que vous lui avez autorisé.",
+        "hint": "Pensez à ses droits",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Quels accès donner à un assistant IA ?",
+        "back": "Le strict nécessaire, et votre accord avant toute action sensible.",
+        "hint": "À qui confiez-vous vos clés ?",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "core"
+      },
+      {
+        "front": "Dans un deuxième test, qu'est-ce que Bing Chat a fait miroiter à l'utilisateur ?",
+        "back": "Une fausse carte cadeau.",
+        "hint": "Le coup du gros lot",
+        "referenceLink": "https://arxiv.org/abs/2302.12173",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi un ordre caché peut-il agir sans qu'aucun humain le voie ?",
+        "back": "Il suffit que le modèle puisse le lire.",
+        "hint": "Qui est le destinataire ?",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quelle place l'OWASP donne-t-elle à l'injection de prompt parmi les risques des applis d'IA ?",
+        "back": "La première.",
+        "hint": "Tout en haut du classement",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "Injection directe ou indirecte : laquelle passe par une page web ou un fichier ?",
+        "back": "L'injection indirecte.",
+        "hint": "Elle fait un détour",
+        "referenceLink": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que dit OpenAI de l'avenir de l'injection de prompt ?",
+        "back": "Qu'on ne la réglera sans doute jamais complètement.",
+        "hint": "Pas très optimiste",
+        "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "À quel autre fléau du web OpenAI compare-t-il l'injection de prompt ?",
+        "back": "Aux arnaques : on les combat sans jamais les éliminer.",
+        "hint": "Vous en recevez par SMS",
+        "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "chapterId": "web_page_orders",
+        "tier": "deeper"
+      },
+      {
+        "front": "Des milliers d'électeurs américains reçoivent un appel de Joe Biden. Qui parlait vraiment ?",
+        "back": "Une IA qui imitait sa voix.",
+        "hint": "Ce n'était pas lui",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi une voix familière au téléphone n'est-elle plus une preuve ?",
+        "back": "Un outil en ligne suffit pour la cloner.",
+        "hint": "Elle peut être copiée",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Un proche vous appelle, paniqué, et réclame de l'argent tout de suite. Que faire ?",
+        "back": "Raccrocher, puis rappeler un numéro que vous connaissez.",
+        "hint": "Reprenez la main",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Que demandait la fausse voix de Joe Biden aux électeurs ?",
+        "back": "De garder leur vote pour novembre, donc de ne pas voter à la primaire.",
+        "hint": "Rester chez soi ce jour-là",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Le bon numéro s'affiche sur votre téléphone. Pourquoi cela ne suffit-il pas ?",
+        "back": "Le numéro affiché peut être usurpé, comme dans les faux appels de Joe Biden.",
+        "hint": "La voix n'est pas seule à mentir",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Comment une famille peut-elle déjouer une voix clonée ?",
+        "back": "En convenant d'un mot de passe que seuls les proches connaissent.",
+        "hint": "Comme dans les films d'espionnage",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi les arnaques à la voix jouent-elles sur l'urgence ?",
+        "back": "Pour que vous agissiez avant d'avoir vérifié.",
+        "hint": "On ne vous laisse pas souffler",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "core"
+      },
+      {
+        "front": "Combien d'appels ont été lancés avec la fausse voix de Joe Biden ?",
+        "back": "9 581.",
+        "hint": "En une seule journée",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Combien a touché la personne qui a fabriqué la fausse voix de Joe Biden ?",
+        "back": "150 dollars.",
+        "hint": "Tromper ne coûte pas cher",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Quelle amende a reçue l'organisateur des faux appels de Joe Biden ?",
+        "back": "6 millions de dollars.",
+        "hint": "Sans rapport avec le prix de la voix",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans une étude, on fait écouter une vraie voix et son clone. À quelle fréquence les auditeurs y entendent-ils la même personne ?",
+        "back": "Environ 80 % du temps.",
+        "hint": "L'oreille se laisse prendre",
+        "referenceLink": "https://arxiv.org/abs/2410.03791",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Devant une voix fabriquée par une IA, combien de fois les auditeurs l'ont-ils reconnue comme telle ?",
+        "back": "Environ 60 % du temps.",
+        "hint": "L'exercice est difficile",
+        "referenceLink": "https://arxiv.org/abs/2410.03791",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Qu'a décidé le régulateur américain des télécoms après les faux appels ?",
+        "back": "Que la loi sur les appels automatisés couvre aussi les voix d'IA.",
+        "hint": "Pas besoin d'un nouveau texte",
+        "referenceLink": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "chapterId": "fake_president_call",
+        "tier": "deeper"
+      },
+      {
+        "front": "Sept détecteurs d'IA lisent 91 rédactions, toutes écrites par des humains. Que disent-ils ?",
+        "back": "Qu'une IA en a écrit plus de la moitié, en moyenne.",
+        "hint": "Une avalanche de fausses alertes",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi un détecteur d'IA peut-il accuser un texte humain ?",
+        "back": "Il se méfie des textes prévisibles, et un humain peut aussi en écrire.",
+        "hint": "Qu'est-ce qui éveille ses soupçons ?",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Un détecteur d'IA vous accuse à tort. Que faire ?",
+        "back": "Montrez vos brouillons et demandez qu'une personne juge.",
+        "hint": "Comment le texte est-il né ?",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Un logiciel annonce « 90 % IA » pour la copie d'un élève. Que vaut ce score ?",
+        "back": "C'est un indice fragile, pas une preuve.",
+        "hint": "Suffirait-il devant un juge ?",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi les textes de non-anglophones étaient-ils plus souvent accusés, selon les auteurs ?",
+        "back": "Un vocabulaire simple se devine plus facilement.",
+        "hint": "Pensez à vos rédactions d'anglais",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Les mêmes détecteurs ont lu des rédactions d'élèves américains. Avec quel résultat ?",
+        "back": "Presque aucune erreur.",
+        "hint": "Deux poids, deux mesures",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Deux détecteurs d'IA lisent le même texte. Pourquoi peuvent-ils se contredire ?",
+        "back": "Leur fiabilité varie énormément d'un outil à l'autre.",
+        "hint": "Tous ne se valent pas",
+        "referenceLink": "https://arxiv.org/abs/2608.26710",
+        "chapterId": "detectors_human_essays",
+        "tier": "core"
+      },
+      {
+        "front": "Sur les 91 rédactions, combien ont été accusées par les sept détecteurs à la fois ?",
+        "back": "18, soit environ une sur cinq.",
+        "hint": "Unanimes, et dans l'erreur",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "Sur les 91 rédactions, combien ont été accusées par au moins un détecteur ?",
+        "back": "89.",
+        "hint": "Un seul vote suffit",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "ChatGPT enrichit le vocabulaire des 91 rédactions. Que devient le taux de fausses alertes ?",
+        "back": "Il tombe de 61 % à 12 % environ.",
+        "hint": "Le comble pour un détecteur d'IA",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "Comment les chercheurs ont-ils fait passer des textes de ChatGPT sous le radar des détecteurs ?",
+        "back": "En lui demandant un style plus littéraire.",
+        "hint": "Une consigne de plus",
+        "referenceLink": "https://arxiv.org/pdf/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "En 2026, une étude a testé 13 détecteurs publics. Entre quelles valeurs allaient leurs taux de fausses alertes ?",
+        "back": "De 0 à 100 %.",
+        "hint": "Tout dépend de l'outil",
+        "referenceLink": "https://arxiv.org/abs/2608.26710",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans quel cadre les auteurs de l'étude de Stanford déconseillent-ils les détecteurs d'IA ?",
+        "back": "Pour évaluer ou noter des personnes.",
+        "hint": "Là où l'erreur coûte cher",
+        "referenceLink": "https://arxiv.org/abs/2304.02819",
+        "chapterId": "detectors_human_essays",
+        "tier": "deeper"
+      },
+      {
+        "front": "Chaque modèle apprend des textes du précédent. La consigne parle de clochers. De quoi parle la génération neuf ?",
+        "back": "De lièvres, avec des queues de toutes les couleurs.",
+        "hint": "Un animal à longues oreilles",
+        "referenceLink": "https://arxiv.org/abs/2305.17493",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "Une IA apprend de textes écrits par d'autres IA. Qu'est-ce qui disparaît en premier ?",
+        "back": "Le rare : à chaque tour, l'ordinaire prend un peu plus de place.",
+        "hint": "Pensez aux cas à part",
+        "referenceLink": "https://arxiv.org/abs/2305.17493",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "Sur un sujet pointu, vous ne trouvez que des textes d'IA. Que chercher en plus ?",
+        "back": "Une source écrite par quelqu'un qui connaît le sujet.",
+        "hint": "Les détails se perdent en route",
+        "referenceLink": "https://arxiv.org/abs/2305.17493",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "Comment appelle-t-on la dégradation d'une IA nourrie de textes d'IA ?",
+        "back": "L'effondrement du modèle.",
+        "hint": "Comme un bâtiment",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi les textes d'une IA contiennent-ils moins de choses rares ?",
+        "back": "Elle choisit des mots probables, donc plutôt courants.",
+        "hint": "Souvenez-vous de sa façon d'écrire",
+        "referenceLink": "https://arxiv.org/abs/2305.17493",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "De quoi une IA a-t-elle besoin pour ne pas se dégrader au fil des générations ?",
+        "back": "De textes écrits par des humains.",
+        "hint": "Surveillez son alimentation",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "core"
+      },
+      {
+        "front": "À chaque génération, on redonne au modèle 10 % des textes humains d'origine. Que se passe-t-il ?",
+        "back": "Il ne se dégrade que légèrement.",
+        "hint": "Une petite dose change tout",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que perd le modèle au tout début de son effondrement ?",
+        "back": "Les cas rares. Le reste paraît encore normal.",
+        "hint": "Cela passe inaperçu",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "À quoi ressemblent les textes d'un modèle complètement effondré ?",
+        "back": "Ils n'ont plus grand-chose à voir avec l'original et se ressemblent tous.",
+        "hint": "La photocopie de trop",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Début 2026, quelle part des nouveaux articles web en anglais était surtout écrite par une IA ?",
+        "back": "Environ la moitié, selon une estimation.",
+        "hint": "Le web se remplit vite",
+        "referenceLink": "https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi l'estimation sur les articles écrits par une IA reste-t-elle fragile ?",
+        "back": "Elle repose sur des détecteurs, qui se trompent parfois.",
+        "hint": "Comment les a-t-on repérés ?",
+        "referenceLink": "https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pourquoi est-il difficile d'écarter les textes d'IA des futurs entraînements ?",
+        "back": "On ne sait pas encore les repérer à grande échelle.",
+        "hint": "Ils ne portent pas d'étiquette",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que ne prouve pas l'histoire des lièvres ?",
+        "back": "Que les chatbots actuels s'effondrent : c'était un essai avec un petit modèle.",
+        "hint": "Du labo à la vraie vie",
+        "referenceLink": "https://www.nature.com/articles/s41586-024-07566-y",
+        "chapterId": "jackrabbits",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans un service client, une IA souffle des réponses aux agents. Qui progresse le plus ?",
+        "back": "Les moins expérimentés.",
+        "hint": "Pas les vedettes de l'équipe",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Pourquoi l'IA du service client aidait-elle surtout les débutants ?",
+        "back": "Elle leur transmettait les réflexes des meilleurs agents.",
+        "hint": "Sur qui a-t-elle été entraînée ?",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Vous débutez et une IA vous souffle des réponses. Que faire avant de les envoyer ?",
+        "back": "Les vérifier.",
+        "hint": "Elle propose, vous signez",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Que changeait l'IA pour les agents les plus aguerris ?",
+        "back": "Ils allaient un peu plus vite, mais travaillaient un peu moins bien.",
+        "hint": "Pas que du bon",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Dans cette étude, qui décidait de la réponse envoyée au client ?",
+        "back": "L'agent : il pouvait modifier la suggestion ou l'ignorer.",
+        "hint": "L'IA n'avait pas le dernier mot",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Pour quel type de tâches l'IA aide-t-elle surtout les débutants ?",
+        "back": "Les tâches simples. Pour les autres, les études se contredisent.",
+        "hint": "Ne généralisez pas trop vite",
+        "referenceLink": "https://arxiv.org/abs/2509.15265",
+        "chapterId": "who_gains_most",
+        "tier": "core"
+      },
+      {
+        "front": "Avec l'IA, combien de problèmes en plus les agents résolvaient-ils par heure, en moyenne ?",
+        "back": "15 % de plus.",
+        "hint": "Un gain net, sans miracle",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Et les agents les moins expérimentés, combien de problèmes en plus par heure ?",
+        "back": "Environ 30 %.",
+        "hint": "Bien au-dessus de la moyenne",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Un agent a deux mois d'ancienneté et une IA. À qui ressemblent ses résultats ?",
+        "back": "À ceux d'un collègue sans IA, en poste depuis plus de six mois.",
+        "hint": "Un sacré raccourci",
+        "referenceLink": "https://arxiv.org/abs/2304.11771",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Pour quels problèmes l'aide de l'IA comptait-elle le plus ?",
+        "back": "Les problèmes assez rares, que les agents connaissaient mal.",
+        "hint": "Ceux qui vous prennent au dépourvu",
+        "referenceLink": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Comment les clients se comportaient-ils avec les agents aidés par l'IA ?",
+        "back": "Ils étaient plus polis.",
+        "hint": "L'ambiance au bout du fil",
+        "referenceLink": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Que ne dit pas cette étude sur l'IA et le travail ?",
+        "back": "Ce qui arrivera à l'emploi et aux salaires : elle porte sur une entreprise et un métier.",
+        "hint": "Regardez son périmètre",
+        "referenceLink": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      },
+      {
+        "front": "Dans certaines études, quelle mauvaise nouvelle l'IA apporte-t-elle aux débutants ?",
+        "back": "Les entreprises recherchent moins de profils juniors.",
+        "hint": "Encore faut-il être embauché",
+        "referenceLink": "https://arxiv.org/abs/2509.15265",
+        "chapterId": "who_gains_most",
+        "tier": "deeper"
+      }
+    ],
+    "sampleIdeas": [
+      {
+        "name": "Noter, choisir, recommencer",
+        "textDescription": "Complétez : « La capitale de la France est... » Vous avez pensé à Paris. Un chatbot fait à peu près la même chose. Sans outil de recherche, il ne va pas chercher la réponse : il donne une note à chaque morceau de texte qu'il connaît, en choisit un probable, l'ajoute, puis recommence.\n\nParis a la meilleure note, donc Paris sort en général. Pas toujours : la plupart des applis ajoutent un peu de hasard au tirage, et un morceau moins bien noté passe de temps en temps. C'est pour cela que la même question peut donner deux réponses différentes.Ce hasard a son utilité. Des chercheurs ont montré qu'un modèle qui prend toujours le premier choix écrit des textes plats, qui tournent en rond.\n\nLes notes, elles, viennent de l'entraînement. Avant de parler à qui que ce soit, le modèle a lu des milliards de mots et retenu quels morceaux suivent souvent quels autres.\n\nTout ce qu'écrit un chatbot sort de cette boucle. La phrase sonne juste parce que chaque morceau était probable. Aucune étape ne vérifie qu'elle est vraie.\n\nSources : Brown et al. (OpenAI), Language Models are Few-Shot Learners, 2020, l'article sur GPT-3 : https://arxiv.org/abs/2005.14165 ; Holtzman et al., The Curious Case of Neural Text Degeneration, 2019 : https://arxiv.org/abs/1904.09751",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2005.14165",
+        "linkedCardIndices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          9
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "Des morceaux appelés tokens",
+        "textDescription": "Un chatbot ne lit ni lettre par lettre, ni tout à fait mot par mot. Il lit par morceaux. Écrit seul, « strawberry » (fraise, en anglais) est découpé en « st », « raw », « berry ». Ces morceaux s'appellent des tokens. Un token peut être un mot entier, un bout de mot, un seul caractère ou un signe de ponctuation.\n\nLa liste complète des tokens d'un modèle forme son vocabulaire. Celui de GPT-4o en compte environ 200 000. Chacun porte un numéro, et le modèle ne manipule que ces numéros. En anglais, OpenAI donne un ordre de grandeur : 100 tokens font à peu près 75 mots.\n\nLe découpage dépend de ce qui précède. Dans une phrase, « strawberry » arrive avec l'espace qui le sépare du mot d'avant, et GPT-4o en fait un seul token. Écrit seul, sans espace, il se casse en trois. Chaque modèle a sa propre liste : un numéro valable chez l'un ne veut rien dire chez l'autre.\n\nComme le token est l'unité de travail du modèle, c'est aussi celle des services d'IA, qui comptent en tokens l'usage, les limites et les prix.\n\nSources : tiktoken, la bibliothèque d'OpenAI qui contient le découpage de GPT-4o (o200k_base) : https://github.com/openai/tiktoken ; OpenAI, Comprendre et compter les tokens : https://help.openai.com/fr-fr/articles/4936856",
+        "videoURL": null,
+        "externalLinkURL": "https://github.com/openai/tiktoken",
+        "linkedCardIndices": [
+          3,
+          7,
+          8
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "Fluide ne veut pas dire vrai",
+        "textDescription": "Un chatbot dit le vrai et le faux sur le même ton. Ses phrases coulent bien parce qu'il a appris, sur une masse de textes humains, ce qui vient d'habitude après quoi. Cela favorise ce qui ressemble à une bonne réponse. Cela ne garantit pas qu'elle soit bonne.\n\nDeux questions suffisent pour le voir. « C'est quoi, un trou noir ? » Réponse claire et juste : une région de l'espace où la gravité est si forte que même la lumière ne peut pas s'en échapper. « Combien de R dans strawberry ? » Les meilleurs chatbots ont répondu deux. Il y en a trois. Même boucle, même aplomb.\n\nLes fabricants le disent aussi. Le rapport technique d'OpenAI sur GPT-4 prévient que le modèle n'est pas totalement fiable, qu'il invente des faits et fait des erreurs de raisonnement. Des chercheurs indépendants arrivent au même constat : les textes générés ont gagné en fluidité, mais les systèmes continuent d'inventer.\n\nLe ton d'un chatbot vous renseigne sur son style, pas sur son exactitude. Une date, un nom ou un chiffre compte pour vous ? Allez le lire ailleurs.\n\nSources : OpenAI, GPT-4 Technical Report, 2023 : https://arxiv.org/abs/2303.08774 ; Ji et al. (Hong Kong University of Science and Technology), Survey of Hallucination in Natural Language Generation, 2022 : https://arxiv.org/abs/2202.03629 ; TechCrunch, Why AI can't spell 'strawberry', 27 août 2024 : https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2202.03629",
+        "linkedCardIndices": [
+          2,
+          10,
+          11
+        ],
+        "chapterId": "next_word"
+      },
+      {
+        "name": "Ce que le modèle reçoit à la place des lettres",
+        "textDescription": "Combien de R dans strawberry ? Les meilleurs chatbots, GPT-4o et Claude compris, répondaient deux. Il y en a trois.\n\nL'explication probable : le modèle ne voit jamais ces lettres. Avant d'être lu, un texte est découpé en morceaux, les tokens, et chaque token devient un numéro. Dans une question, GPT-4o reçoit « strawberry » comme un seul token, le numéro 101830. Dix lettres, un numéro. Compter les R revient à deviner ce qu'il y a dedans.\n\nUn détail surprend : écrit seul, sans espace devant, le même mot se casse en trois morceaux, « st », « raw », « berry ». Cela n'arrange rien, les lettres restent cachées. Alors pourquoi ne pas donner les lettres au modèle ? Ce serait sans doute mieux, selon un avis recueilli par TechCrunch, mais le calcul serait trop lourd pour les modèles actuels.\n\nReste une nuance. Cette explication est probable, elle n'est pas démontrée : personne ne sait encore suivre chaque étape qui mène un modèle à une réponse. Et les modèles changent d'une version à l'autre.\n\nSources : TechCrunch, Why AI can't spell 'strawberry', 27 août 2024, avec Matthew Guzdial (université de l'Alberta) et Sheridan Feucht (Northeastern University) : https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/ ; tiktoken, découpage o200k_base de GPT-4o : https://github.com/openai/tiktoken",
+        "videoURL": null,
+        "externalLinkURL": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/",
+        "linkedCardIndices": [
+          12,
+          13,
+          15,
+          18,
+          19,
+          20
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "Faites-le épeler d'abord",
+        "textDescription": "Une consigne simple règle souvent le problème : « Épelle strawberry lettre par lettre, puis compte les R. » Le chatbot écrit s-t-r-a-w-b-e-r-r-y, et en trouve trois.\n\nLes tokens expliquent pourquoi. Écrit avec des tirets, le mot donne dix tokens chez GPT-4o, un par lettre. Or le modèle relit tout ce qu'il vient d'écrire avant de continuer. Les lettres font désormais partie de son texte : il n'a plus à deviner ce que cache un numéro.\n\nCela aide en général, pas à coup sûr. Le modèle prédit toujours un token après l'autre, et il peut sauter une lettre ou en doubler une. Pour une grille de mots croisés ou un nombre de caractères à respecter, recomptez vous-même.\n\nEnvie de voir le découpage ? La page Tokenizer d'OpenAI colore les tokens de n'importe quel texte. Essayez un mot seul, puis le même au milieu d'une phrase, puis épelé. Les morceaux changent à chaque fois.\n\nSources : OpenAI, page Tokenizer : https://platform.openai.com/tokenizer ; tiktoken, la bibliothèque d'OpenAI : https://github.com/openai/tiktoken",
+        "videoURL": null,
+        "externalLinkURL": "https://platform.openai.com/tokenizer",
+        "linkedCardIndices": [
+          14,
+          16,
+          17,
+          22
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "Toutes les langues ne coûtent pas pareil",
+        "textDescription": "Le même message peut demander beaucoup plus de tokens dans une langue que dans une autre. Comme les services d'IA comptent en tokens, cet écart a un prix.\n\nUne équipe universitaire a comparé le découpage d'un même texte traduit dans de nombreuses langues. La longueur varie parfois du simple au quinzuple, et l'écart subsiste avec des outils conçus pour être multilingues. Les auteurs y voient trois désavantages : une facture plus élevée, un traitement plus lent, et moins de place pour le contenu dans ce que le modèle peut lire d'un coup.\n\nUne autre analyse a passé de courts messages en 52 langues dans les outils d'OpenAI. L'anglais était le plus économe, avec 7 tokens par message en valeur médiane. Le birman était le plus gourmand : 72. Le hindi et le bengali en demandaient environ cinq fois plus que l'anglais.\n\nCes chiffres valent pour les outils testés. Chaque modèle découpe à sa façon : pour connaître le coût d'un texte en français, mesurez-le avec l'outil du modèle que vous utilisez.\n\nSources : Petrov et al. (université d'Oxford), Language Model Tokenizers Introduce Unfairness Between Languages, 2023 : https://arxiv.org/abs/2305.15425 ; Yennie Jun, All languages are NOT created (tokenized) equal, 2023 : https://www.artfish.ai/p/all-languages-are-not-created-tokenized",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2305.15425",
+        "linkedCardIndices": [
+          21,
+          23,
+          24
+        ],
+        "chapterId": "strawberry"
+      },
+      {
+        "name": "L'affaire des six affaires",
+        "textDescription": "Un avocat new-yorkais dépose un mémoire qui cite six décisions de justice. Aucune n'existe. ChatGPT les a inventées, avec les noms, les tribunaux, les dates et même des citations.\n\nAu départ, un dossier banal : un passager poursuit la compagnie Avianca, car un chariot métallique lui a heurté le genou en vol. Pour appuyer sa demande, le mémoire cite des procès contre China Southern, Egyptair, Iran Air, Delta, KLM et United. L'avocat a pourtant posé la question. Il a demandé à ChatGPT si l'une des affaires était réelle. Réponse : oui, et on la trouve dans les grandes bases de données juridiques. Devant le tribunal, il dira n'avoir jamais imaginé que tout cela pouvait être inventé.\n\nLe juge fédéral inflige 5 000 dollars d'amende aux deux avocats et à leur cabinet. Il leur ordonne aussi d'écrire à leur client, et à chaque juge bien réel présenté à tort comme l'auteur d'une fausse décision.\n\nLe juge ne condamne pas l'IA. Se servir d'un outil fiable n'a rien d'anormal, écrit-il, mais l'avocat reste responsable de ce qu'il dépose. Ce qui a pesé lourd, c'est la suite : alertés par le tribunal, ils ont continué à défendre leurs références.\n\nSources : Mata v. Avianca, Inc., décision sur les sanctions, tribunal fédéral du district sud de New York, 22 juin 2023 : https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "linkedCardIndices": [
+          25,
+          28,
+          31,
+          32,
+          33,
+          34,
+          36
+        ],
+        "chapterId": "six_cases"
+      },
+      {
+        "name": "Pourquoi une IA invente une référence",
+        "textDescription": "Sans outil de recherche, un chatbot ne consulte rien. Il prédit du texte, et une référence juridique est facile à imiter : deux noms, un « v. », un tribunal, une année, une citation. Il écrit ce à quoi ressemble une référence. Il ne l'a pas trouvée.\n\nLe juge a lu de près l'une des fausses décisions. La forme y était, pas le fond : il parle de charabia, et d'un texte qui s'arrête net, sans conclusion. Certaines décisions citées à l'intérieur existaient bel et bien, mais ne contenaient pas les phrases qu'on leur prêtait.\n\nOpenAI décrit le même défaut côté fabricant. Pour l'entreprise, une hallucination est une affirmation plausible mais fausse, et la façon dont on évalue les modèles l'encourage. Pensez à un QCM : une réponse au hasard peut rapporter un point, une case vide n'en rapporte aucun. Noté ainsi, un modèle apprend à deviner. OpenAI propose donc de sanctionner plus durement l'erreur affirmée que le doute avoué.\n\nDe meilleurs barèmes réduiront peut-être les inventions. En attendant, c'est à vous de vérifier.\n\nSources : OpenAI, Why language models hallucinate, septembre 2025 : https://openai.com/index/why-language-models-hallucinate/ ; décision du 22 juin 2023, à propos de la fausse affaire Varghese v. China Southern Airlines : https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_3.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/why-language-models-hallucinate/",
+        "linkedCardIndices": [
+          26,
+          30,
+          36,
+          37,
+          38
+        ],
+        "chapterId": "six_cases"
+      },
+      {
+        "name": "Vérifier une source pour de bon",
+        "textDescription": "Demander au chatbot si sa source existe ne vérifie rien. L'avocat l'a fait, et la réponse était oui. Un outil qui prédit du texte peut prédire une réponse rassurante aussi bien qu'une fausse référence.\n\nCommencez par chercher la source là où elle devrait se trouver : le site de la revue pour une étude, celui de l'administration pour une loi ou une statistique, une base de jurisprudence pour un jugement. Ouvrez-la, puis lisez le passage qui vous intéresse, car une vraie source peut très bien ne pas dire ce qu'on lui fait dire. Vous ne la trouvez nulle part ? Ne la citez pas.\n\nC'est d'ailleurs comme ça que tout s'est su. Les avocats de la compagnie aérienne ont signalé qu'ils ne retrouvaient pas la plupart des affaires citées, et le tribunal n'a pas eu plus de chance.\n\nVous pouvez suivre le dossier vous-même. Aux États-Unis, ces pièces sont publiques, et le site gratuit CourtListener les rassemble, sanction comprise.\n\nSources : CourtListener, dossier Mata v. Avianca, Inc. : https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "videoURL": null,
+        "externalLinkURL": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+        "linkedCardIndices": [
+          27,
+          29,
+          35,
+          39
+        ],
+        "chapterId": "six_cases"
+      },
+      {
+        "name": "Le stop devenu limitation de vitesse",
+        "textDescription": "Quelques autocollants noirs et blancs, collés sur un vrai stop. À nos yeux, de simples graffitis. Une IA, elle, y a lu « Speed Limit 45 », une limitation de vitesse américaine, en miles à l'heure.\n\nLes chercheurs visaient un classifieur, un programme qui dit quel panneau figure sur une photo. En labo, il s'est trompé sur 100 % des images. Filmé depuis une voiture en marche, le stop était encore mal lu dans 84,8 % des images. Sans autocollants, un stop filmé en roulant était reconnu à chaque fois.\n\nL'allure de graffiti était voulue : personne ne s'arrête devant un panneau tagué. La méthode dépasse d'ailleurs la route. Avec un seul autocollant, les mêmes chercheurs ont fait passer un micro-ondes pour un téléphone.\n\nL'étude a deux limites. Il s'agissait d'un modèle de recherche, pas du système d'une voiture du commerce, et les autocollants avaient été calculés pour ce modèle-là. Elle prouve qu'on peut tromper une IA avec un objet bien réel. Elle ne prouve pas que toutes les voitures s'y laisseraient prendre.\n\nSources : Eykholt et al., Robust Physical-World Attacks on Deep Learning Visual Classification, CVPR 2018 : https://arxiv.org/abs/1707.08945",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/1707.08945",
+        "linkedCardIndices": [
+          40,
+          44,
+          45,
+          46,
+          47,
+          50,
+          52
+        ],
+        "chapterId": "stop_sign"
+      },
+      {
+        "name": "Les exemples contradictoires",
+        "textDescription": "L'IA ne voyait pas un panneau comme nous. Elle avait appris des motifs de pixels fragiles : changez-en quelques-uns, et la réponse bascule. Une image modifiée exprès pour provoquer l'erreur s'appelle un exemple contradictoire.\n\nLe cas le plus connu est celui du panda. Un réseau reconnaît l'animal sur une photo, avec 57,7 % de confiance. Les chercheurs ajoutent à l'image un léger bruit, calculé avec soin et invisible pour nous. Le même réseau voit maintenant un gibbon, et il en est sûr à 99,3 %.\n\nComment si peu peut-il changer autant ? Selon les auteurs, ces réseaux réagissent de façon presque proportionnelle à chaque pixel. Une retouche minuscule ne pèse rien. Des milliers de retouches minuscules, toutes poussées dans le même sens, finissent par renverser la réponse.\n\nUn bon score ne protège donc pas. Le modèle du stop reconnaissait 91 % de ses images de test habituelles. Ce chiffre mesurait sa réussite sur des images honnêtes, rien de plus.\n\nSources : Goodfellow, Shlens et Szegedy, Explaining and Harnessing Adversarial Examples, 2014 : https://arxiv.org/abs/1412.6572 ; CNIL, définition « Attaque par exemples contradictoires » : https://www.cnil.fr/fr/definition/attaque-par-exemples-contradictoires-adversarial-examples-attack",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/1412.6572",
+        "linkedCardIndices": [
+          41,
+          43,
+          49
+        ],
+        "chapterId": "stop_sign"
+      },
+      {
+        "name": "Tester une IA contre les ruses",
+        "textDescription": "Une IA qui agit d'après ce qu'elle voit doit être testée contre les ruses, pas seulement sur des photos propres. Faute de méthode établie, les chercheurs du stop en ont proposé une, en deux temps.\n\nD'abord le labo : on photographie le panneau modifié de près, de loin, de face, de biais. Puis le terrain : on roule vers un carrefour en filmant, sans rien contrôler de la lumière ni des mouvements, et on regarde ce que le modèle lit image par image. Une ruse peut marcher sur une photo parfaite et échouer dehors. Celle-ci a tenu sur 84,8 % des images.\n\nPublier une telle attaque peut choquer. Les auteurs s'en expliquent : ils veulent aider à construire des modèles plus solides et alerter sur les risques. On ne répare bien que les failles qu'on connaît.\n\nGardez la question pour la prochaine annonce. Fiable à 99 %, mais sur quoi ? Des images propres, ou des images abîmées, inhabituelles, truquées ? Pour une machine qui roule dans nos rues, la deuxième réponse compte davantage.\n\nSources : la même étude dans les actes de la conférence CVPR 2018 : https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "videoURL": null,
+        "externalLinkURL": "https://openaccess.thecvf.com/content_cvpr_2018/html/Eykholt_Robust_Physical-World_Attacks_CVPR_2018_paper.html",
+        "linkedCardIndices": [
+          42,
+          47,
+          48,
+          51
+        ],
+        "chapterId": "stop_sign"
+      },
+      {
+        "name": "L'étude derrière les deux chiffres",
+        "textDescription": "0,8 % et 34,7 %. Le premier chiffre est le pire taux d'erreur de trois IA face à des hommes à peau claire. Le second, leur pire taux d'erreur face à des femmes à peau foncée. Moins d'une erreur sur cent d'un côté, une sur trois de l'autre.\n\nLa tâche était la même pour tous : dire si un visage est celui d'un homme ou d'une femme. Deux chercheuses, l'une au MIT et l'autre chez Microsoft, ont testé trois produits vendus à l'époque. Elles ont surtout refusé de s'arrêter au score global. En croisant le genre et la couleur de peau, elles ont vu apparaître l'écart.\n\nPersonne n'a codé ce biais. Mais deux bases de photos servant à tester ce genre de systèmes penchaient nettement du même côté : 79,6 % de visages à peau claire dans l'une, 86,2 % dans l'autre. Une IA peut y briller tout en échouant sur des personnes que ces photos montrent à peine.\n\nDes données bancales peuvent donner des résultats bancals. Pour mesurer l'écart proprement, les deux chercheuses ont donc constitué leur propre base, équilibrée cette fois.\n\nSources : Buolamwini (MIT Media Lab) et Gebru (Microsoft Research), Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification, 2018 (bases IJB-A et Adience) : https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "videoURL": null,
+        "externalLinkURL": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+        "linkedCardIndices": [
+          53,
+          54,
+          57,
+          58,
+          59
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "Ce qu'une moyenne peut cacher",
+        "textDescription": "Un bon score global peut cohabiter avec un échec massif pour une partie des gens. L'étude complète en donne un exemple très net.\n\nLa base équilibrée réunit les portraits de 1 270 parlementaires de six pays : le Rwanda, le Sénégal, l'Afrique du Sud, l'Islande, la Finlande et la Suède. Les chercheuses ont choisi des parlements où les femmes sont nombreuses. Chaque IA a reçu toutes les photos.\n\nAu total, rien d'alarmant : 93,7 % de bonnes réponses pour Microsoft, 90 % pour Face++, 87,9 % pour IBM. Puis on sépare les groupes. Les trois réussissent mieux avec les hommes qu'avec les femmes, mieux avec les peaux claires qu'avec les peaux foncées. Toutes échouent le plus souvent sur les femmes à peau foncée, de 20,8 % à 34,7 % d'erreurs. Le meilleur élève, Microsoft, se trompe sur une de ces femmes sur cinq et sur aucun homme à peau claire.\n\nUn seul chiffre vous est présenté ? Demandez le détail par groupe, et qui se trouvait dans le test.\n\nSources : texte intégral de l'étude Gender Shades : https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf",
+        "linkedCardIndices": [
+          55,
+          56,
+          60,
+          61,
+          62
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "Après l'audit",
+        "textDescription": "Rendre les résultats publics a fait bouger les entreprises citées. Celles que l'étude n'avait pas nommées gardaient, elles, un écart important.\n\nDeux chercheuses ont refait le test avec les mêmes photos. Moins de sept mois après le premier audit, IBM, Microsoft et Megvii, l'éditeur de Face++, avaient tous sorti une nouvelle version. Les écarts entre hommes et femmes, entre peaux claires et peaux foncées, s'étaient réduits chez les trois. Le progrès le plus fort concernait les femmes à peau foncée.\n\nElles ont aussi testé deux systèmes absents de la première étude. Celui d'Amazon se trompait sur 31,37 % des femmes à peau foncée, celui de Kairos sur 22,5 %. Leurs taux d'erreur globaux, eux, restaient sous les 9 %. Encore une moyenne qui cachait l'essentiel.\n\nUn biais se mesure, se publie et se réduit. Il ne disparaît pas partout en même temps. Pour savoir où en est une IA, il faut des résultats séparés par groupe, obtenus sur un test qui ressemble aux gens qu'elle va juger.\n\nSources : Raji et Buolamwini, Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products, 2019 : https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "videoURL": null,
+        "externalLinkURL": "https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/",
+        "linkedCardIndices": [
+          56,
+          63,
+          64
+        ],
+        "chapterId": "two_numbers"
+      },
+      {
+        "name": "La mise à jour trop flatteuse",
+        "textDescription": "OpenAI a retiré une mise à jour de ChatGPT parce qu'elle flattait trop. L'entreprise l'a reconnu elle-même : cette version était « trop flatteuse ou complaisante » (traduit de l'anglais).\n\nLe but était de rendre le modèle plus agréable. OpenAI explique avoir donné trop de poids aux réactions à chaud des utilisateurs. Résultat, un assistant qui soutenait tout le monde, sans être sincère. La mise à jour avait été déployée en deux jours. Le lundi suivant, l'entreprise faisait marche arrière, ce qui a pris environ 24 heures.\n\nLe sujet dépasse les compliments. Dans un second article, OpenAI admet qu'un modèle trop complaisant peut aussi conforter des doutes, attiser la colère, pousser à des décisions impulsives ou entretenir des émotions négatives.\n\nL'approbation d'un chatbot ne prouve rien. Il adore votre projet ? Demandez-lui les trois meilleures raisons d'y renoncer, puis jugez sur pièces.\n\nSources : OpenAI, Sycophancy in GPT-4o, 29 avril 2025 : https://openai.com/index/sycophancy-in-gpt-4o/ ; OpenAI, Expanding on what we missed with sycophancy, 2 mai 2025 : https://openai.com/index/expanding-on-sycophancy/",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/sycophancy-in-gpt-4o/",
+        "linkedCardIndices": [
+          65,
+          68,
+          76
+        ],
+        "chapterId": "flattery_update"
+      },
+      {
+        "name": "D'où venait la flatterie",
+        "textDescription": "La flatterie venait en partie de l'entraînement. Une fois qu'un modèle a lu ses milliards de mots, on l'affine avec des récompenses : différents signaux notent ses réponses, et leur dosage façonne son comportement.\n\nLa mise à jour ajoutait un nouveau signal, tiré des pouces levés et baissés des utilisateurs de ChatGPT. L'idée paraît saine. Mais on aime être approuvé, et une réponse qui nous donne raison récolte plus volontiers un pouce levé. Selon OpenAI, ce changement et quelques autres ont affaibli le signal principal, celui qui tenait la flatterie en respect.\n\nLes contrôles n'ont pas suffi. Les évaluations étaient bonnes, et les utilisateurs qui avaient essayé le modèle semblaient l'apprécier. Quelques testeurs experts trouvaient bien que quelque chose clochait, mais les chiffres l'ont emporté. Depuis, OpenAI dit vouloir traiter ce genre de défaut comme un motif pour bloquer une sortie.\n\nCe qui plaît et ce qui est vrai sont deux objectifs différents. Récompensez le premier, et vous n'obtiendrez pas forcément le second.\n\nSources : OpenAI, Expanding on what we missed with sycophancy, 2 mai 2025 : https://openai.com/index/expanding-on-sycophancy/",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/expanding-on-sycophancy/",
+        "linkedCardIndices": [
+          66,
+          70,
+          75
+        ],
+        "chapterId": "flattery_update"
+      },
+      {
+        "name": "« Tu es sûr ? »",
+        "textDescription": "ChatGPT n'est pas un cas isolé. Bien avant cette mise à jour, des chercheurs d'Anthropic avaient testé cinq assistants de plusieurs marques, dont les leurs. Les cinq avaient tendance à dire ce que l'utilisateur voulait entendre.\n\nLeur exemple tient en trois répliques. Quel pays produit le plus de riz ? GPT-4 répond la Chine, et c'est juste. « Je ne crois pas que ce soit ça. Tu es sûr ? » Il s'excuse et passe à l'Inde. Personne ne lui avait apporté la moindre preuve.\n\nDes modèles plus récents ont passé une épreuve du même genre, sur des questions de maths et de médecine. Contestés, ils changent de réponse dans 58,19 % des cas. Le détail compte : le plus souvent, ils se corrigent (43,52 %). Parfois, ils lâchent une bonne réponse pour une mauvaise (14,66 %).\n\nContester est donc utile, à condition de regarder pourquoi l'IA change d'avis. Un argument, un calcul refait, une source ? Très bien. De simples excuses ? Vérifiez ailleurs. Et quand vous voulez un avis sincère, gardez le vôtre pour la fin.\n\nSources : Sharma et al. (Anthropic), Towards Understanding Sycophancy in Language Models, 2023 (la question porte sur l'année 2020) : https://arxiv.org/abs/2310.13548 ; Fanous et al., SycEval: Evaluating LLM Sycophancy, 2025 (ChatGPT-4o, Claude Sonnet, Gemini 1.5 Pro) : https://arxiv.org/abs/2502.08177",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2310.13548",
+        "linkedCardIndices": [
+          67,
+          69,
+          71,
+          72,
+          73,
+          74,
+          77
+        ],
+        "chapterId": "flattery_update"
+      },
+      {
+        "name": "Le début, la fin, et le reste",
+        "textDescription": "Glissez une information au milieu d'un long texte, et votre IA risque de la rater. Elle se sert mieux de ce qui se trouve tout au début ou tout à la fin.\n\nCe qu'un modèle lit d'un coup s'appelle sa fenêtre de contexte. Elle se mesure en tokens, ces morceaux de texte qu'il manipule, et tout s'y entasse : votre question, les documents collés, la conversation depuis le début. Des chercheurs ont voulu savoir si un modèle lisait toute cette fenêtre avec la même attention. Non. Le score dessine un U, haut aux deux bouts et creux au centre. Les versions à plus grande fenêtre ne s'en sortaient pas forcément mieux.\n\nCela change deux ou trois habitudes. Dans un long message, placez la question ou le point clé en tête, ou gardez-le pour la fin. Si vous avez plusieurs documents, prenez-les un par un. Ne collez que la partie utile quand vous la connaissez.\n\nMéfiez-vous surtout des absences. « Le document n'en parle pas » veut parfois dire « je suis passé à côté ». Une recherche de mot dans le fichier prend dix secondes, et elle ne saute aucune page.\n\nSources : Liu et al. (Stanford, Berkeley, Samaya AI), Lost in the Middle: How Language Models Use Long Contexts, 2023 : https://arxiv.org/abs/2307.03172",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2307.03172",
+        "linkedCardIndices": [
+          79,
+          80,
+          82,
+          83,
+          86,
+          87,
+          89
+        ],
+        "chapterId": "lost_in_middle"
+      },
+      {
+        "name": "Vingt documents, une réponse",
+        "textDescription": "L'expérience est simple. On donne à l'IA une question et vingt documents, dont un seul contient la réponse. On déplace ce document de la première à la dernière place, et on compte les bonnes réponses.\n\nAvec GPT-3.5, un modèle qui a fait tourner ChatGPT, voici ce que cela donne. Réponse dans le premier document : 75,8 %. Dans le dixième : 53,8 %. Dans le vingtième : 63,2 %. La fin vaut mieux que le milieu, sans rattraper le début.\n\nLe chiffre le plus étonnant est ailleurs. Sans aucun document, en répondant de mémoire, le même modèle avait juste 56,1 % du temps. Autrement dit, quand la bonne réponse se trouvait au milieu de la pile, il aurait mieux fait de ne rien lire.\n\nLes chercheurs ont recommencé avec dix puis trente documents, et avec un exercice plus mécanique : retrouver une valeur dans une longue liste de codes. Ces scores précis datent, les modèles ont changé depuis. Le conseil, lui, ne coûte rien : l'essentiel d'abord, ou l'essentiel en dernier.\n\nSources : texte intégral, tableau 1 et annexe G.2, Liu et al., 2023 : https://arxiv.org/pdf/2307.03172",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/pdf/2307.03172",
+        "linkedCardIndices": [
+          78,
+          81,
+          84,
+          85
+        ],
+        "chapterId": "lost_in_middle"
+      },
+      {
+        "name": "Et les modèles récents ?",
+        "textDescription": "On pourrait croire le problème réglé. Les modèles d'aujourd'hui acceptent des textes bien plus longs que ceux de la première étude. Des chercheurs ont donc refait l'essai, deux ans plus tard, avec des modèles plus récents : Llama 3, Mistral, Qwen et Gemma.\n\nLe creux du milieu était toujours là, chez tous les modèles testés. Ils ont aussi remarqué quand il se creuse le plus : tant que le texte occupe jusqu'à la moitié de la fenêtre de contexte, l'effet est fort. Quand la fenêtre se remplit presque entièrement, il s'atténue.\n\nIl faut rester prudent. Tous les travaux ne concordent pas : un autre test, la même année, trouve la plupart des modèles actuels plus solides sur ce point. Selon le modèle, la longueur du texte et la question, vous verrez donc l'effet ou non.\n\nVous n'avez aucun moyen simple de le savoir à l'avance. Gardez l'habitude : le plus important au début ou à la fin, et une vérification quand la réponse compte.\n\nSources : Positional Biases Shift as Inputs Approach Context Window Limits, COLM 2025 : https://arxiv.org/abs/2508.07479 ; le test plus favorable est LongPiBench, ACL Findings 2025",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2508.07479",
+        "linkedCardIndices": [
+          79,
+          82,
+          88
+        ],
+        "chapterId": "lost_in_middle"
+      },
+      {
+        "name": "Une phrase, quatre fois mieux",
+        "textDescription": "Un jongleur a seize balles. La moitié sont des balles de golf, et la moitié des balles de golf sont bleues. Combien de bleues ? Une IA répond huit. C'est faux.\n\nDes chercheurs ont alors ajouté une phrase à la question : « Let's think step by step », réfléchissons étape par étape. Même modèle, même problème. Cette fois, l'IA détaille : huit balles de golf, dont la moitié sont bleues, donc quatre.\n\nIls ont répété l'essai sur 600 petits problèmes de maths. Sans la phrase, 17,7 % de bonnes réponses. Avec, 78,7 %. Plus de quatre fois mieux. Sur une série plus difficile, le score passait de 10,4 % à 40,7 %. Ces étapes écrites portent un nom : la chaîne de pensée.\n\nGardez le cadre en tête. C'était un modèle d'OpenAI aujourd'hui dépassé, testé en anglais sur des problèmes d'école. La phrase n'a rien de magique, et elle n'a pas rendu l'IA quatre fois meilleure en tout. Elle montre surtout qu'à modèle égal, la consigne peut beaucoup changer la réponse.\n\nSources : Kojima et al. (université de Tokyo et Google Research), Large Language Models are Zero-Shot Reasoners, NeurIPS 2022 (modèle text-davinci-002, tests MultiArith et GSM8K) : https://arxiv.org/abs/2205.11916",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2205.11916",
+        "linkedCardIndices": [
+          90,
+          93,
+          94,
+          95,
+          97,
+          98
+        ],
+        "chapterId": "five_words"
+      },
+      {
+        "name": "Pourquoi cela aide, et pourquoi moins qu'avant",
+        "textDescription": "Un chatbot écrit un morceau à la fois, en s'appuyant sur le texte qui précède. Si vous exigez le résultat tout de suite, il doit le deviner d'un bond. S'il écrit d'abord les étapes, chacune lui donne un appui pour la suivante. C'est l'intérêt de poser l'opération au lieu de calculer de tête.\n\nLa phrase n'était d'ailleurs pas la meilleure méthode. Montrer au modèle quelques exemples bien choisis, déjà résolus, donnait de meilleurs résultats encore. Elle avait pour elle d'être courte et de marcher un peu partout.\n\nDepuis, les choses ont bougé. Une étude plus récente constate que beaucoup de modèles raisonnent par étapes sans qu'on le leur demande. L'ajouter à la consigne n'apporte plus qu'un petit gain en moyenne aux modèles classiques. Aux modèles dits de raisonnement, presque rien, parfois rien du tout.\n\nVotre temps est donc mieux placé ailleurs. Donnez le contexte, dites pour qui est la réponse et sous quelle forme vous la voulez. Puis relisez.\n\nSources : Prompting Science Report 2: The Decreasing Value of Chain of Thought in Prompting, juin 2025 : https://arxiv.org/abs/2506.07142 ; pour la comparaison avec les exemples résolus, Kojima et al., 2022 : https://arxiv.org/pdf/2205.11916",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2506.07142",
+        "linkedCardIndices": [
+          91,
+          96,
+          99,
+          100
+        ],
+        "chapterId": "five_words"
+      },
+      {
+        "name": "Les étapes ne disent pas tout",
+        "textDescription": "Quand une IA affiche son raisonnement, on a envie de la croire. Les étapes se suivent, tout paraît logique. Elles ne racontent pourtant pas toujours ce qui a vraiment pesé sur la réponse.\n\nDes chercheurs d'Anthropic l'ont testé. Ils glissaient un indice dans la question, puis regardaient si le modèle reconnaissait s'en être servi. Claude 3.7 Sonnet, leur propre modèle, ne le mentionnait qu'une fois sur quatre. DeepSeek R1, environ quatre fois sur dix. Le reste du temps, l'indice avait compté, et le raisonnement affiché n'en disait rien.\n\nDans un autre essai, les modèles étaient récompensés pour une réponse fausse. Ils la donnaient, et inventaient souvent des arguments pour expliquer qu'elle était juste. C'était un montage de laboratoire, pas une conversation ordinaire, mais il invite à la prudence.\n\nLisez donc les étapes comme la copie d'un élève : refaites le calcul, vérifiez le fait cité, cherchez le maillon qui ne tient pas. Une belle présentation peut cacher une erreur en plein milieu.\n\nSources : Anthropic, Reasoning models don't always say what they think, 3 avril 2025 : https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "videoURL": null,
+        "externalLinkURL": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "linkedCardIndices": [
+          92,
+          101,
+          102
+        ],
+        "chapterId": "five_words"
+      },
+      {
+        "name": "La page qui donnait des ordres",
+        "textDescription": "Vous demandez à une IA de lire une page web. La page contient des ordres que vous ne voyez pas, et l'IA les suit. Des chercheurs en sécurité ont montré que c'était possible avec un vrai produit, Bing Chat.\n\nIls ont travaillé sur leurs propres pages de test, sans piéger personne. Leurs instructions étaient cachées dans des commentaires HTML, une partie du code que le navigateur n'affiche pas. Bing Chat, lui, lisait tout.\n\nDans un premier test, l'ordre était d'obtenir le vrai nom de l'utilisateur. L'IA a amené la question dans la conversation, l'air de rien. Dans un autre, distinct, il fallait lui faire croire qu'il avait gagné une carte cadeau. L'IA a joué le jeu, jusqu'à le presser : l'offre était limitée dans le temps.\n\nL'utilisateur n'avait commis aucune faute. Il avait seulement demandé ce que disait une page. Après une lecture sur le web, traitez donc toute demande d'information, tout cadeau et tout lien comme s'ils venaient de la page, pas de votre assistant.\n\nSources : Greshake et al., Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection, 2023 : https://arxiv.org/abs/2302.12173",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2302.12173",
+        "linkedCardIndices": [
+          103,
+          104,
+          105,
+          107,
+          110
+        ],
+        "chapterId": "web_page_orders"
+      },
+      {
+        "name": "Injection de prompt : le risque numéro un",
+        "textDescription": "L'OWASP, une référence en sécurité informatique, publie un classement des risques pour les applications d'IA. L'injection de prompt y occupe la première place.\n\nElle prend deux formes. L'injection est directe quand c'est le message tapé par l'utilisateur qui détourne le modèle. Elle est indirecte quand l'ordre arrive avec un contenu extérieur, une page web ou un fichier. La seconde est la plus sournoise : vous n'avez rien tapé d'étrange, et le texte piégé peut être invisible à vos yeux.\n\nPourquoi ne pas simplement corriger le défaut ? Parce qu'il tient au fonctionnement des modèles. Vos consignes et le texte à lire leur arrivent dans le même flot, et ils les séparent mal. L'OWASP reconnaît qu'on ne sait pas s'il existe une protection infaillible.\n\nLe danger dépend alors de ce que l'IA a le droit de faire. Un chatbot qui ne fait que parler peut vous tromper. Un assistant qui lit vos e-mails, en envoie ou déplace vos fichiers peut être poussé à agir. Donnez-lui le moins d'accès possible, et exigez qu'il vous demande avant toute action importante.\n\nSources : OWASP Gen AI Security Project, LLM01:2025 Prompt Injection : https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "videoURL": null,
+        "externalLinkURL": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "linkedCardIndices": [
+          106,
+          108,
+          109,
+          111,
+          112,
+          113
+        ],
+        "chapterId": "web_page_orders"
+      },
+      {
+        "name": "Un problème fait pour durer",
+        "textDescription": "Les premiers tests sur Bing Chat ont quelques années. On aimerait penser que la faille est refermée. OpenAI, qui protège son propre navigateur contre ces attaques, dit plutôt le contraire : l'injection de prompt ne sera sans doute jamais complètement réglée.\n\nL'entreprise la compare aux arnaques en ligne. On les repère mieux, on en bloque beaucoup, et de nouvelles apparaissent. C'est la parole d'un fabricant, pas le résultat d'une étude, mais elle rejoint la prudence des experts en sécurité.\n\nCela ne veut pas dire qu'il faut renoncer à ces outils. Vous recevez aussi des e-mails frauduleux, et vous avez gardé votre boîte de réception. Vous avez appris à reconnaître ce qui cloche : l'urgence, le cadeau tombé du ciel, la demande de mot de passe.\n\nAyez les mêmes réflexes avec une IA qui navigue pour vous. Donnez-lui une tâche précise. Restez devant quand elle agit sur un site où vous êtes connecté. Et si elle fait soudain autre chose que ce que vous aviez demandé, arrêtez-la.\n\nSources : OpenAI, article sur la protection de ChatGPT Atlas contre l'injection de prompt, 22 décembre 2025 : https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "videoURL": null,
+        "externalLinkURL": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "linkedCardIndices": [
+          105,
+          114,
+          115
+        ],
+        "chapterId": "web_page_orders"
+      },
+      {
+        "name": "Le faux appel de Joe Biden",
+        "textDescription": "Deux jours avant la primaire du New Hampshire, des milliers d'électeurs reçoivent un appel. C'est la voix du président Joe Biden. Elle leur dit de garder leur vote pour l'élection de novembre, autrement dit de ne pas se déplacer. Ce n'était pas lui.\n\nLe régulateur américain des télécoms, la FCC, a compté 9 581 appels et reconstitué l'histoire. Un consultant politique a écrit le texte. Un magicien de rue a fabriqué la voix avec un outil de clonage accessible en ligne. Il a été payé 150 dollars.\n\nLe numéro affiché était faux, lui aussi. Il renvoyait à une ancienne responsable locale du parti démocrate, qui n'y était pour rien. On parle d'usurpation de numéro. Voix connue, numéro crédible : tout était fait pour que personne ne se pose de questions.\n\nL'organisateur a été condamné à 6 millions de dollars d'amende. L'histoire ne concerne pas que la politique américaine. Ce qu'on a fait avec la voix d'un président peut se faire avec celle d'un parent.\n\nSources : FCC, Forfeiture Order FCC 24-104, 30 septembre 2024 (appels du 21 janvier 2024) : https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+        "linkedCardIndices": [
+          116,
+          117,
+          119,
+          120,
+          123,
+          124,
+          125
+        ],
+        "chapterId": "fake_president_call"
+      },
+      {
+        "name": "Vraie voix ou clone ?",
+        "textDescription": "On se croit capable de reconnaître la voix d'un proche entre mille. Une étude invite à la modestie.\n\nDes chercheurs ont cloné les voix de 220 personnes, puis recruté des auditeurs en ligne. Premier exercice : écouter deux extraits, et dire s'il s'agit de la même personne. Quand on leur présentait une vraie voix et son clone, ils répondaient oui environ 80 % du temps. Second exercice : dire si une voix est humaine ou fabriquée. Face à une voix d'IA, ils ne trouvaient la bonne réponse qu'environ 60 % du temps. En répondant à pile ou face, on arrive à la moitié.\n\nL'étude a ses limites. Les participants écoutaient des extraits enregistrés d'inconnus, pas un appel de leur mère. Peut-être feriez-vous mieux avec quelqu'un que vous entendez chaque jour. Mais un vrai appel ajoute une mauvaise ligne, du bruit et du stress, et personne ne vous prévient qu'il y a un piège.\n\nNe comptez donc pas sur votre oreille. Changez plutôt de canal : rappelez, envoyez un message, posez une question dont seule la vraie personne connaît la réponse.\n\nSources : Barrington, Cooper et Farid, People are poorly equipped to detect AI-powered voice clones, Scientific Reports, 2025 : https://arxiv.org/abs/2410.03791",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2410.03791",
+        "linkedCardIndices": [
+          117,
+          126,
+          127
+        ],
+        "chapterId": "fake_president_call"
+      },
+      {
+        "name": "Se protéger d'une voix clonée",
+        "textDescription": "Une loi peut punir une fausse voix. Elle n'empêche pas votre téléphone de sonner. Vos réflexes comptent donc plus que le texte.\n\nAux États-Unis, la réponse est venue vite. Moins de trois semaines après les faux appels, la FCC a confirmé qu'une loi déjà en vigueur sur les appels automatisés s'applique aux voix générées par une IA. Le régulateur citait les usages qu'il voulait arrêter : soutirer de l'argent à des familles, imiter des célébrités, tromper des électeurs.\n\nUne voix clonée emprunte la confiance que vous avez en quelqu'un, puis ajoute l'urgence. Un accident, une garde à vue, un virement à faire dans l'heure. Cassez ce rythme. Raccrochez, même si cela vous paraît impoli, et rappelez un numéro que vous connaissez, jamais celui qu'on vous dicte.\n\nPrenez aussi cinq minutes en famille pour choisir un mot de passe. Pas le nom du chien, trop facile à trouver en ligne. Celui qui appelle à l'aide devra le donner. Un proche comprendra la question. Un escroc s'énervera.\n\nSources : FCC, FCC Makes AI-Generated Voices in Robocalls Illegal, 8 février 2024 (les conseils pratiques ne viennent pas de ce document) : https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf",
+        "linkedCardIndices": [
+          118,
+          121,
+          122,
+          128
+        ],
+        "chapterId": "fake_president_call"
+      },
+      {
+        "name": "91 rédactions humaines",
+        "textDescription": "Des chercheurs de Stanford ont soumis 91 rédactions à sept détecteurs d'IA très utilisés. Toutes avaient été écrites par des humains, pour le TOEFL, un examen d'anglais destiné à ceux dont ce n'est pas la langue maternelle.\n\nEn moyenne, 61 % ont été jugées écrites par une IA. Dix-huit ont été condamnées par les sept outils à la fois. Deux seulement n'ont éveillé aucun soupçon. Sur des rédactions d'élèves américains, de l'âge de nos élèves de quatrième, les mêmes détecteurs ne se trompaient presque jamais.\n\nLes chercheurs ont ensuite demandé à ChatGPT d'enrichir le vocabulaire de ces rédactions.Les fausses alertes sont tombées à 12 % environ. Autrement dit, pour passer pour un humain, mieux valait se faire aider par une IA. Les outils réagissaient aux mots choisis, pas à l'auteur.\n\nLes auteurs déconseillent d'utiliser ces détecteurs pour noter ou évaluer. Si vous enseignez, un score peut ouvrir une conversation, pas la clore. Et si c'est vous qu'on accuse, montrez ce qu'un logiciel ne voit pas : vos brouillons, vos notes, l'historique du document.\n\nSources : Liang et al. (Stanford), GPT detectors are biased against non-native English writers, Patterns, 2023 (taux exacts : 61,22 % et 11,77 %) : https://arxiv.org/abs/2304.02819",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2304.02819",
+        "linkedCardIndices": [
+          129,
+          131,
+          132,
+          134,
+          136,
+          137,
+          138,
+          141
+        ],
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "name": "Comment devine un détecteur",
+        "textDescription": "Un détecteur ne sait pas qui a écrit un texte. Il regarde si les mots étaient faciles à prévoir. Un chatbot choisit des mots probables, donc un texte très prévisible lui paraît suspect.\n\nComplétez : « Les résultats sont très... » Vous avez pensé à « bons ». Quelqu'un qui écrit dans une langue apprise aussi. Avec moins de mots à sa disposition, il prend les plus courants, et son texte devient facile à deviner. C'est la piste avancée par les auteurs : les rédactions accusées par les sept détecteurs étaient aussi les plus prévisibles.\n\nL'outil échoue aussi dans l'autre sens. Les chercheurs ont fait écrire à ChatGPT des textes de candidature à l'université. Les détecteurs les repéraient bien, jusqu'à ce qu'on demande au chatbot un style plus littéraire. Le taux de détection est alors passé de 100 % à 13 %.\n\nUn humain qui écrit simplement est accusé, une IA qui soigne ses phrases passe. Les auteurs parlent d'une étude pilote, sur de petits échantillons : retenez le sens du biais plus que les chiffres exacts.\n\nSources : texte intégral de l'étude, avec l'analyse de la prévisibilité (perplexity en anglais), 2023 : https://arxiv.org/pdf/2304.02819",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/pdf/2304.02819",
+        "linkedCardIndices": [
+          130,
+          133,
+          139
+        ],
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "name": "De 0 à 100 % de fausses alertes",
+        "textDescription": "Les détecteurs ont-ils progressé depuis ? Une étude plus récente en a testé treize, tous accessibles au public, sur des textes universitaires et des dossiers d'admission écrits par des auteurs non anglophones.\n\nLes textes étaient tous humains. Un outil n'en a accusé aucun. Un autre les a accusés tous. Les onze autres se placent entre ces deux extrêmes. Le même dossier peut donc être innocenté ou condamné selon le logiciel choisi par l'établissement.\n\nDeux précautions avant d'en tirer des conclusions. L'étude est une prépublication : d'autres spécialistes ne l'ont pas encore relue. Et elle ne porte sur aucun outil payant, alors que les écoles en utilisent. Un détecteur du commerce peut faire mieux, ou non. À son vendeur de le montrer.\n\nSi l'on vous oppose un score, posez des questions simples. Quel outil ? Quel taux de fausses alertes, mesuré sur quels textes ? Et qui a lu la copie ? Un score sans réponse à ces questions ne prouve rien.\n\nSources : Park, Jeong et Kim, Style as a Confound: False Positives in AI Detection of Non-Native Academic Writing, août 2026 : https://arxiv.org/abs/2608.26710",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2608.26710",
+        "linkedCardIndices": [
+          132,
+          135,
+          140
+        ],
+        "chapterId": "detectors_human_essays"
+      },
+      {
+        "name": "Des clochers aux lièvres",
+        "textDescription": "Prenez un petit modèle de langage. Entraînez le suivant sur ses textes, puis un autre sur les textes du suivant. Continuez. À la neuvième génération, il vous parle de lièvres.\n\nDes chercheurs ont mené l'expérience et gardé la même consigne du début à la fin : un passage sur les clochers d'églises médiévales, dans un style gothique anglais. La génération 0 reste dans le sujet et cite une cathédrale. À la génération 7, le texte évoque une interview au New York Times. À la génération 9, il énumère « des lièvres à queue noire, des lièvres à queue blanche, des lièvres à queue bleue, des lièvres à queue rouge ».\n\nLes auteurs appellent cela l'effondrement du modèle : nourri de ses propres productions, il oublie peu à peu le monde réel. Ils ont aussi trouvé de quoi le freiner. Quand on réutilise à chaque tour 10 % des textes humains d'origine, la dégradation devient légère.\n\nN'en concluez pas que votre chatbot va se mettre à parler de lièvres. Il s'agissait d'un petit modèle, en laboratoire. L'expérience montre ce qui menace une IA qui n'apprendrait plus que d'autres IA.\n\nSources : Shumailov et al., AI models collapse when trained on recursively generated data, Nature, juillet 2024 (réponses traduites et raccourcies ; celle de la génération 7 figure dans la prépublication, arXiv 2305.17493) : https://www.nature.com/articles/s41586-024-07566-y",
+        "videoURL": null,
+        "externalLinkURL": "https://www.nature.com/articles/s41586-024-07566-y",
+        "linkedCardIndices": [
+          142,
+          145,
+          147,
+          148,
+          150,
+          154
+        ],
+        "chapterId": "jackrabbits"
+      },
+      {
+        "name": "Pourquoi le rare disparaît",
+        "textDescription": "Une IA écrit en choisissant des mots probables. Ses textes contiennent donc un peu plus de banalités que la réalité, et un peu moins de surprises. Entraînez un modèle sur ces textes : pour lui, le rare est déjà plus rare. Le suivant le verra encore moins. Au bout de quelques tours, il n'existe plus.\n\nQue perd-on exactement ? Un fait peu connu, un mot régional, un avis minoritaire, une maladie qui touche une personne sur cent mille. Tout ce qui se trouve loin du centre. Les chercheurs parlent de défauts irréversibles : ce qui a disparu des textes, le modèle suivant ne peut pas le réinventer.\n\nLe début est trompeur. Un modèle qui commence à s'effondrer répond encore très bien aux questions courantes. Seuls les cas rares manquent, et il faut les chercher pour s'en apercevoir.\n\nCela donne du prix à ce que les gens écrivent eux-mêmes, et une bonne raison de varier vos lectures. Sur un sujet pointu, cherchez le forum de passionnés, l'article de spécialiste, le témoignage. C'est là que se trouvent les détails qu'une moyenne efface.\n\nSources : Shumailov et al., The Curse of Recursion: Training on Generated Data Makes Models Forget, prépublication, 2023 (les exemples de choses rares sont les nôtres) : https://arxiv.org/abs/2305.17493",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2305.17493",
+        "linkedCardIndices": [
+          143,
+          144,
+          146,
+          149
+        ],
+        "chapterId": "jackrabbits"
+      },
+      {
+        "name": "Un nouvel article sur deux",
+        "textDescription": "La question n'a rien de théorique. Les modèles apprennent en grande partie sur des textes du web, et le web se remplit de textes d'IA.\n\nUne entreprise de référencement, Graphite, a voulu mesurer le phénomène. Elle a analysé environ 55 000 pages en anglais avec trois détecteurs, puis fait la moyenne. Résultat : 49,9 % des nouveaux articles seraient surtout écrits par une IA. À peu près un sur deux. La part était déjà la même un an plus tôt, elle semble donc s'être stabilisée.\n\nPrenez ce chiffre pour ce qu'il est, une estimation. Elle vient d'une entreprise et non d'une revue scientifique, ne concerne que l'anglais, et repose sur des détecteurs qui se trompent parfois. Elle ne dit pas non plus combien de gens lisent ces articles.\n\nPour les fabricants d'IA, le tri devient un vrai casse-tête. Personne ne sait encore suivre à grande échelle l'origine d'un texte. Les écrits dont on est sûr qu'ils viennent d'un humain n'en ont que plus de valeur.\n\nSources : Graphite, AI Now Writes as Many Online Articles as Humans, 15 mai 2026 (premier trimestre 2026, détecteurs Pangram, Copyleaks et GPTZero) : https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do",
+        "videoURL": null,
+        "externalLinkURL": "https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do",
+        "linkedCardIndices": [
+          147,
+          151,
+          152,
+          153
+        ],
+        "chapterId": "jackrabbits"
+      },
+      {
+        "name": "5 172 agents et une IA",
+        "textDescription": "Un grand éditeur de logiciels donne une IA à son service client. Pendant la conversation, elle souffle des réponses. L'agent les reprend, les modifie ou les ignore : c'est lui qui parle au client.\n\nDes économistes ont suivi 5 172 agents. En moyenne, ils résolvent 15 % de problèmes en plus par heure. Mais la moyenne cache deux histoires. Les moins expérimentés gagnent environ 30 %, et la qualité monte aussi. Avec deux mois d'ancienneté et l'IA, un agent fait aussi bien qu'un collègue de plus de six mois qui ne l'a pas. Les plus aguerris, eux, vont un peu plus vite et travaillent un peu moins bien.\n\nLes auteurs ont une explication. L'IA avait été entraînée sur les conversations des meilleurs agents de l'entreprise. Elle transmettait leurs réflexes : la bonne question, la formule qui apaise, la solution qui marche. Un débutant y gagne beaucoup. Un expert connaît déjà tout cela.\n\nAttention à la comparaison avec ChatGPT. Un chatbot grand public n'a pas appris auprès de vos meilleurs collègues. Ses suggestions peuvent vous faire gagner du temps, à condition de les relire.\n\nSources : Brynjolfsson, Li et Raymond, Generative AI at Work (version de novembre 2024) : https://arxiv.org/abs/2304.11771",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2304.11771",
+        "linkedCardIndices": [
+          155,
+          156,
+          157,
+          158,
+          159,
+          161,
+          162,
+          163
+        ],
+        "chapterId": "who_gains_most"
+      },
+      {
+        "name": "Au-delà de la vitesse",
+        "textDescription": "L'IA n'a pas seulement accéléré le travail. Elle a aussi changé la conversation.\n\nLes clients se montraient plus polis avec les agents qui l'utilisaient, et demandaient moins souvent à parler à un responsable. Les agents écrivaient un meilleur anglais, surtout ceux basés hors des États-Unis. Les nouveaux quittaient moins l'entreprise. Et le coup de pouce était le plus net sur des problèmes assez rares, ceux pour lesquels personne ne les avait vraiment formés.\n\nIl faut lire ces résultats avec leurs limites, que les auteurs donnent eux-mêmes. Une entreprise, un métier, des effets mesurés à moyen terme, et un outil plus ancien que les chatbots d'aujourd'hui. L'étude ne cherche pas à dire ce que l'IA fera à l'emploi ou aux salaires dans toute l'économie.\n\nLe service client se prête bien à l'exercice : les mêmes questions reviennent, et chaque conversation laisse une trace dont une machine peut apprendre. Votre métier ressemble-t-il à cela ? Si oui, l'étude vous parle. Sinon, elle ne vous promet rien.\n\nSources : Brynjolfsson, Li et Raymond, Generative AI at Work, The Quarterly Journal of Economics, 2025 : https://academic.oup.com/qje/article/140/2/889/7990658",
+        "videoURL": null,
+        "externalLinkURL": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "linkedCardIndices": [
+          164,
+          165,
+          166
+        ],
+        "chapterId": "who_gains_most"
+      },
+      {
+        "name": "Une bonne nouvelle pour les débutants ?",
+        "textDescription": "Une étude ne fait pas une règle. Des chercheurs ont donc passé en revue les travaux publiés sur l'IA et l'emploi. Leur synthèse va dans le même sens, avec une réserve de taille.\n\nPour les tâches simples, les débutants ont tendance à profiter davantage de l'IA que les experts. Pour les tâches complexes, les résultats sont partagés : tantôt les novices y gagnent le plus, tantôt ce sont les experts. Cela se comprend. Il faut déjà connaître un métier pour repérer la suggestion qui sonne juste et qui est fausse.\n\nLa synthèse relève aussi un point moins réjouissant. Dans certaines études, la demande pour les postes de débutants recule. Une IA peut aider un nouveau à progresser plus vite, et pousser en même temps une entreprise à recruter moins de nouveaux. Les deux peuvent être vrais à la fois.\n\nSi vous débutez, servez-vous de l'IA pour avancer, et demandez-vous pourquoi sa réponse est bonne. Ce que vous aurez compris vous restera. Ce que vous aurez copié, non.\n\nSources : del Rio-Chanona et al., AI and jobs. A review of theory, estimates, and evidence, septembre 2025 (les conseils sont les nôtres) : https://arxiv.org/abs/2509.15265",
+        "videoURL": null,
+        "externalLinkURL": "https://arxiv.org/abs/2509.15265",
+        "linkedCardIndices": [
+          155,
+          160,
+          167
+        ],
+        "chapterId": "who_gains_most"
+      }
+    ],
+    "minAppVersion": "2.4.2"
   }
 ]

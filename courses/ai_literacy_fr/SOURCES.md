@@ -30,5 +30,4 @@ copywriter-fr did not reopen them, except where noted.
 - who_gains_most: "use AI to learn from the best" (that assistant was trained on the firm's best agents, a public
   chatbot is not).
 
-content-factory PR 145 could not be opened by copywriter-fr (no GitHub access in the run). The list above comes from
-the fact-check notes inside the French scripts: compare it with the PR before the deck is reviewed.
+Compared with https://github.com/RVciTo/content-factory/pull/145 on 17 Dec 2026 (web-developer): for 209, 211 and 212 the fix1 notes (GPT-4 not ChatGPT-4, thumbs data as a possible cause, rice as one example; the math gain true for one test; OWASP rank instead of the unsourced line, softened detection claim) agree with chapters ch06, ch08 and ch09. PR 145 also fixes 207B, 208B, 217B, 218B: those chapters are not written yet and must be checked against `fix1/` when they are.
