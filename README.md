@@ -86,13 +86,19 @@ rappelia-api/
 ├── .github/workflows/validate.yml
 ├── README.md                    # this file
 └── rappelia/
-    ├── sample_decks.json        # array of decks (the catalog)
+    ├── sample_decks.json        # array of decks (the catalog, read by app 2.4.1 and older)
+    ├── sample_decks_v2.json     # same catalog, read by app 2.4.2+; a deck may carry `minAppVersion`
     └── collections.json         # array of collections (groupings)
 ```
 
 Both files are **single JSON arrays**, UTF-8, no BOM, no trailing commas, no
 comments. The app uses Swift's `JSONDecoder` with strict parsing — any
 malformed file breaks the Explore tab for every user until reverted.
+
+`sample_decks_v2.json` is the catalog of app 2.4.2 and later (Remote Config key
+`remote_decks_url_v2`). It is `sample_decks.json` plus an optional per-deck
+`minAppVersion` (e.g. `"2.4.2"`): an app older than that skips the deck. Change both
+files together until 2.4.1 is retired.
 
 ---
 
