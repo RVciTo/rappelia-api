@@ -8,8 +8,8 @@ CHAPTER = {
         "title": "Five words that improved its math",
         "videoId": "211-stepByStep-EN",
         "videoURL": None,
-        "durationSeconds": 41,
-        "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on the MultiArith word problems. Asking for steps often helps on multi-step problems, but it doesn't make the reasoning reliable.",
+        "durationSeconds": 42,
+        "summary": "How you ask changes what you get. In 2022, adding \"Let's think step by step\" raised InstructGPT (text-davinci-002) from 17.7% to 78.7% on one test, the MultiArith math word problems. Working in steps can help an AI answer better, but its steps can be wrong too, so ask for the steps and check them.",
     },
     "core": [
         ("16 balls, half are golf balls, half of those are blue. Asked straight, a model said 8. What did \"Let's think step by step\" make it answer?",
@@ -18,13 +18,13 @@ CHAPTER = {
         ("Why can asking for steps help a model that writes one token at a time?",
          "Each written step becomes text the next prediction can build on.",
          "Think of a staircase", KOJIMAPDF),
-        ("You need help with a multi-step problem. How can you phrase the request?",
-         "Give the context and ask it to work through the problem step by step.",
-         "Think of briefing a tutor", KOJIMA),
-        ("Which five words made an AI much better at math word problems?",
+        ("You have a hard question for an AI. What should you do?",
+         "Ask for the steps, then check them.",
+         "Show your working", KOJIMA),
+        ("Which five words changed an AI's answers on math word problems?",
          "\"Let's think step by step.\"",
          "Think of a math teacher's request", KOJIMA),
-        ("How much did \"Let's think step by step\" help on simple math word problems?",
+        ("On a test of 600 math word problems, how did the five words change the score?",
          "Accuracy rose from under one in five to nearly four in five.",
          "Compare before and after", KOJIMA),
         ("A chatbot shows neat steps that lead to an answer. What should you still do?",
@@ -50,17 +50,17 @@ CHAPTER = {
         ("In the study, how was the final answer pulled out after the model wrote its reasoning?",
          "With a second prompt, such as \"Therefore, the answer (arabic numerals) is\".",
          "How to get a clean number out", KOJIMAPDF),
-        ("Besides OpenAI's model, which model also gained from the phrase?",
-         "Google's very large PaLM model.",
-         "Think of another big lab", KOJIMA),
+        ("On the same test, how many of the wrong step-by-step answers examined held a logical mistake?",
+         "68% of the 50 examined, against 6% of the 50 right ones.",
+         "Look inside the steps", KOJIMA),
     ],
     "notes": [
         {
             "name": "Five words that improved its math",
             "link": KOJIMA,
-            "cards": ["c0", "c3", "c4", "c6", "d0", "d1", "d2", "d5"],
+            "cards": ["c0", "c3", "c4", "c6", "d0", "d1", "d2"],
             "text": (
-                "One sentence in a prompt made an AI about four times better at math word problems: \"Let's think step by "
+                "One sentence in a prompt raised an AI's score about fourfold on a test of math word problems: \"Let's think step by "
                 "step.\" Take a juggler with 16 balls, where half are golf balls and half of those are blue. Asked straight, "
                 "the model answered 8. With the phrase, it reasoned: 8 golf balls, so 4 blue.\n\n"
                 "The example comes from a study by researchers at the University of Tokyo and Google Research. With "
@@ -79,7 +79,7 @@ CHAPTER = {
         {
             "name": "Why steps help, and their limit",
             "link": KOJIMAPDF,
-            "cards": ["c0", "c1", "c2", "c5", "d3", "d4"],
+            "cards": ["c0", "c1", "c2", "c5", "d3", "d4", "d5"],
             "text": (
                 "A chatbot writes one token at a time, each chosen from the text so far. Asked for the answer straight away, it "
                 "must predict the final number in one jump. Asked to think step by step, it first writes in-between steps, and "
@@ -89,11 +89,14 @@ CHAPTER = {
                 "is\" to pull out a clean final answer. It still scored below carefully crafted worked examples, but far above "
                 "asking the plain question.\n\n"
                 "Steps are not proof. A model can write tidy steps with a wrong one in the middle, or reach a right answer by a "
-                "wrong path. So read the steps as well as the answer, and run numbers that matter through a calculator.\n\n"
+                "wrong path. In the paper, 68% of 50 wrong answers examined held a logical mistake, and 6% of 50 right ones had "
+                "incorrect reasoning. So read the steps as well as the answer, and run numbers that matter through a calculator.\n\n"
                 "Other basics help in the same way, because they give the model better text to predict from: say who the answer "
-                "is for, give the context it needs, state the format you want, and ask one thing at a time. Newer chatbots "
-                "often reason step by step on their own, but a clear question still gets a better answer.\n\n"
-                "Sources: the full paper, with its two-stage prompting method: https://arxiv.org/pdf/2205.11916"
+                "is for, give the context it needs, state the format you want, and ask one thing at a time. Many newer chatbots "
+                "reason step by step on their own, and for them a request to do so has had little impact, so the five words "
+                "are not a magic tip for every AI.\n\n"
+                "Sources: the full paper, with its two-stage prompting method: https://arxiv.org/pdf/2205.11916; on newer models, "
+                "https://arxiv.org/abs/2506.07142"
             ),
         },
     ],

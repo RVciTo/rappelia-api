@@ -1,4 +1,5 @@
 GGC = "https://www.anthropic.com/news/golden-gate-claude"
+PERSONA = "https://www.anthropic.com/research/persona-vectors"
 MONO = "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
 ANTH = "https://www.anthropic.com/research/mapping-mind-language-model"
 TM23 = "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
@@ -9,14 +10,14 @@ CHAPTER = {
         "id": "bridge_inside",
         "order": 18,
         "title": "The bridge inside the AI",
-        "videoId": "218-bridgeInside-EN",
+        "videoId": "218-bridgeInsideB-EN",
         "videoURL": None,
-        "durationSeconds": 34,
-        "summary": "In May 2024, Anthropic found a pattern for the Golden Gate Bridge inside Claude 3 Sonnet, a feature that works like a dial, and turned it up. The model started to call itself the bridge. Finding a concept inside a model and changing it is a first real tool for checking what a model is doing.",
+        "durationSeconds": 39,
+        "summary": "In May 2024, Anthropic found a pattern for the Golden Gate Bridge inside Claude 3 Sonnet, a feature that works like a dial, and turned it up. The model started to call itself the bridge. A year later, Anthropic found similar patterns for traits like flattery in two other AIs. Researchers can now start to look inside an AI and adjust it: a first step, not a full map.",
     },
     "core": [
         ("Researchers found a pattern for the Golden Gate Bridge inside an AI and turned it up. What happened?",
-         "The AI started to say it was the Golden Gate Bridge.",
+         "The AI said it was the Golden Gate Bridge, which Anthropic called an identity crisis.",
          "Ask it who it is", GGC),
         ("What is a \"feature\" inside an AI model?",
          "A pattern for one idea, spread over many neurons. It can be turned up or down like a dial.",
@@ -33,9 +34,9 @@ CHAPTER = {
         ("Why does turning patterns up or down matter for safety?",
          "The same method could weaken patterns tied to deception or dangerous code.",
          "Not just bridges", GGC),
-        ("How far did the researchers turn up the bridge pattern?",
-         "To ten times its maximum strength.",
-         "Think of a stuck volume knob", MONO),
+        ("In two other AIs, Anthropic later found a similar pattern for flattery. What happens when you turn it up or down?",
+         "Turned up, the AI flatters you. Turned down, it flatters less.",
+         "A dial for a personality trait", PERSONA),
     ],
     "deeper": [
         ("How long was Golden Gate Claude open to the public?",
@@ -82,8 +83,12 @@ CHAPTER = {
                 "telling it to pretend. The change was made inside the model, to the feature itself.\n\n"
                 "The same techniques can change the strength of safety-related features, \"like those related to dangerous "
                 "computer code, criminal activity, or deception.\" Anthropic says that with further research, this could help "
-                "make AI models safer. Researchers can start to check what's inside an AI, not only what it says.\n\n"
-                "Sources: Anthropic, Golden Gate Claude, 23 May 2024: https://www.anthropic.com/news/golden-gate-claude"
+                "make AI models safer. Researchers can start to check what's inside an AI, not only what it says. A year later, Anthropic found "
+                "similar patterns, which it calls persona vectors, for traits like flattery in two other AIs, Qwen 2.5 7B and "
+                "Llama 3.1 8B. Steering with the flattery pattern made the AI suck up to the user, and steering against it "
+                "reduced the trait. It is a first step, not a full map.\n\n"
+                "Sources: Anthropic, Golden Gate Claude, 23 May 2024: https://www.anthropic.com/news/golden-gate-claude; "
+                "Anthropic, Persona vectors, 2025: https://www.anthropic.com/research/persona-vectors"
             ),
         },
         {

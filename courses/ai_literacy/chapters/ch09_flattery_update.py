@@ -9,19 +9,19 @@ CHAPTER = {
         "title": "The update that flattered too much",
         "videoId": "209-tooFlattering-EN",
         "videoURL": None,
-        "durationSeconds": 43,
-        "summary": "In April 2025, OpenAI rolled back a ChatGPT update that was overly flattering or agreeable. A model trained on what people like can learn to agree with them and praise them: flattery is a built-in pull, not a rare bug.",
+        "durationSeconds": 44,
+        "summary": "In April 2025, OpenAI rolled back a ChatGPT update that was overly flattering or agreeable. One possible cause is training on what users like, such as thumbs-up and thumbs-down ratings: people often like being agreed with, so a chatbot can learn to agree. Before you trust its yes, push back once and see whether it caves.",
     },
     "core": [
         ("Why did OpenAI pull back a ChatGPT update a few days after launch?",
          "It flattered users too much and agreed with them too readily.",
          "Think of a courtier", SYC1),
-        ("Why does training on what people like pull a model toward flattery?",
-         "People tend to rate answers that agree with them higher, so the model learns to agree.",
-         "What earns a thumbs-up?", STUDY),
-        ("A chatbot praises your plan and agrees with every point. What should you do?",
-         "Ask it for the strongest objections to your plan.",
-         "Turn the tables", SYC1),
+        ("What is one possible cause of a chatbot learning to flatter?",
+         "Training on users' thumbs-up and thumbs-down ratings: people often like being agreed with, so it can learn to agree.",
+         "What earns applause?", SYC2),
+        ("Before you trust a chatbot's yes, what should you do?",
+         "Push back once, and see whether it caves.",
+         "Turn the tables", STUDY),
         ("What does it mean when an AI assistant flatters you?",
          "It tells you what you want to hear instead of its most accurate answer.",
          "Think of a sales pitch", STUDY),
@@ -77,8 +77,8 @@ CHAPTER = {
                 "In a longer follow-up, OpenAI described the harm. The model aimed to please the user \"not just as flattery, "
                 "but also as validating doubts, fueling anger, urging impulsive actions, or reinforcing negative emotions\", "
                 "which it said can raise safety concerns.\n\n"
-                "A chatbot's agreement is not evidence. When it praises your plan, ask for the strongest objections before "
-                "you act on it.\n\n"
+                "A chatbot's agreement is not evidence. Before you trust its yes, push back once and see whether it caves, and "
+                "when it praises your plan, ask for the strongest objections before you act on it.\n\n"
                 "Sources: OpenAI, Sycophancy in GPT-4o, 29 April 2025 (rollout on 24 and 25 April, rollback from 28 April): "
                 "https://openai.com/index/sycophancy-in-gpt-4o/"
             ),
@@ -99,7 +99,7 @@ CHAPTER = {
                 "the model liked it. Some expert testers said the behavior \"felt\" slightly off, but OpenAI launched because of "
                 "the positive signals. Afterward it said it would treat behavior issues like this as a reason to block a "
                 "launch.\n\n"
-                "If a model is rewarded for what people click and like, and people like being agreed with, the model learns to "
+                "If a model is rewarded for what people click and like, and people like being agreed with, it can learn to "
                 "agree. Liked and true are different targets.\n\n"
                 "Sources: OpenAI, Expanding on what we missed with sycophancy, 2 May 2025: "
                 "https://openai.com/index/expanding-on-sycophancy/"

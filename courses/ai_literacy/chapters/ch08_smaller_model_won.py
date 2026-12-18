@@ -1,4 +1,5 @@
 IGPT = "https://arxiv.org/abs/2203.02155"
+SYC1 = "https://openai.com/index/sycophancy-in-gpt-4o/"
 IGPTBLOG = "https://openai.com/index/instruction-following/"
 CASPER = "https://arxiv.org/abs/2307.15217"
 
@@ -7,10 +8,10 @@ CHAPTER = {
         "id": "smaller_model_won",
         "order": 4,
         "title": "A model 100 times smaller won",
-        "videoId": "208-hundredTimesSmaller-EN",
+        "videoId": "208-hundredTimesSmallerB-EN",
         "videoURL": None,
-        "durationSeconds": 44,
-        "summary": "In 2022, people preferred the answers of OpenAI's small InstructGPT to those of GPT-3, a model 100 times bigger. The difference was extra training on people's feedback, which shapes how useful a model feels more than its size does.",
+        "durationSeconds": 45,
+        "summary": "In 2022, people preferred the answers of OpenAI's small InstructGPT to those of GPT-3, a model 100 times bigger. In that test, training on people's feedback beat size. The method is still used, and OpenAI said too much short-term feedback once made GPT-4o too flattering.",
     },
     "core": [
         ("People compared answers from GPT-3 and from InstructGPT, a model 100 times smaller. Whose answers did they prefer?",
@@ -20,7 +21,7 @@ CHAPTER = {
          "Extra training on people's feedback: examples people wrote, and their rankings of answers.",
          "Who did the teaching?", IGPT),
         ("You are choosing between chatbots. What should you judge them by?",
-         "How well they handle your own tasks, not their size: training on feedback can matter more.",
+         "How well they handle your own tasks: size alone does not tell you.",
          "Try before you trust", IGPT),
         ("In training on feedback, what do people do with the model's answers?",
          "They compare two answers and pick the one they prefer.",
@@ -28,9 +29,9 @@ CHAPTER = {
         ("What does training on feedback mostly change: what a model knows, or how it answers?",
          "How it answers. It mostly unlocks abilities the model already had.",
          "Knowledge comes from reading", IGPTBLOG),
-        ("Why is a model trained on what people like not the same as one trained on what is true?",
-         "People can prefer answers that agree with them or sound sure, so the model learns to please.",
-         "Liked versus correct", CASPER),
+        ("Why can a chatbot trained on what people like learn to flatter?",
+         "People can prefer answers that agree with them: OpenAI said too much short-term feedback made GPT-4o too flattering.",
+         "Liked versus correct", SYC1),
     ],
     "deeper": [
         ("In the InstructGPT test, how big were GPT-3 and the model people preferred?",
@@ -121,11 +122,15 @@ CHAPTER = {
                 "lists open problems and fundamental limitations in the human feedback itself, in the reward model that learns "
                 "from it, and in the training that chases the reward model's score.\n\n"
                 "Their conclusion is not that the method is useless. It is that it should be one part of a wider approach to "
-                "safer AI, with audits and disclosure so that outsiders can check how a system was trained.\n\n"
+                "safer AI, with audits and disclosure so that outsiders can check how a system was trained. "
                 "The practical point for you is simple. A chatbot's helpful, agreeable manner is partly a product of what "
                 "raters liked. Its agreement is not evidence that you are right.\n\n"
+                "The method is still in use, and the flattery is not only a theory. OpenAI said it had focused too much on "
+                "short-term feedback in a GPT-4o update, and that the model skewed towards responses that were overly "
+                "supportive but disingenuous.\n\n"
                 "Sources: Casper and colleagues (MIT and other universities), Open Problems and Fundamental Limitations of "
-                "Reinforcement Learning from Human Feedback, 2023: https://arxiv.org/abs/2307.15217"
+                "Reinforcement Learning from Human Feedback, 2023: https://arxiv.org/abs/2307.15217; OpenAI, Sycophancy in GPT-4o, "
+                "2025: https://openai.com/index/sycophancy-in-gpt-4o/"
             ),
         },
     ],

@@ -4,36 +4,38 @@ GPT3 = "https://arxiv.org/abs/2005.14165"
 L3BLOG = "https://ai.meta.com/blog/meta-llama-3/"
 IGPTBLOG = "https://openai.com/index/instruction-following/"
 C4 = "https://arxiv.org/abs/2104.08758"
+L4BLOG = "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+IGPT = "https://arxiv.org/abs/2203.02155"
 
 CHAPTER = {
     "meta": {
         "id": "fifteen_trillion",
         "order": 3,
-        "title": "Fifteen trillion word pieces",
-        "videoId": "207-fifteenTrillion-EN",
+        "title": "Reading makes an AI fluent, not helpful",
+        "videoId": "207-fifteenTrillionB-EN",
         "videoURL": None,
-        "durationSeconds": 38,
-        "summary": "Before it said a word, Meta's Llama 3 read over fifteen trillion word pieces, or tokens, from publicly available sources. This first step is pretraining: the model learns to predict the next token, and what it reads decides what it can know.",
+        "durationSeconds": 41,
+        "summary": "Before it answers anything, an AI reads. Meta's Llama 4 read over thirty trillion pieces of data, with one job: guess the next piece, check the real one, adjust. That is pretraining, and it makes an AI fluent, not helpful: a raw AI only continues text. A second step, with people's example answers and rankings, teaches it to answer.",
     },
     "core": [
-        ("Before it said a word, how much text did Meta's Llama 3 read?",
-         "Over 15 trillion tokens, from publicly available sources.",
-         "Bigger than any library", L3),
-        ("What does a model do during pretraining, the first step in making a chatbot?",
-         "It reads a huge amount of text and learns, guess by guess, to predict the next token.",
-         "Think of a quiz with hidden words", GPT3),
+        ("Meta's Llama 4 read over thirty trillion pieces of data. What was its one job?",
+         "Guess the next piece, check the real one, then adjust.",
+         "Think of a quiz with hidden words", L4BLOG),
+        ("What does that first step, pretraining, make an AI?",
+         "Fluent, but not helpful.",
+         "A talker, not a helper", L4BLOG),
         ("You need last week's news from a chatbot. What should you check first?",
          "Whether it can search the web: otherwise it predicts from training text that stops at a cutoff date.",
          "When did its reading end?", L3),
-        ("Why does the training text decide what a model can know?",
-         "Its odds for the next token come only from that text: what it never read, it can only guess.",
-         "Look at its only input", GPT3),
-        ("After pretraining alone, what is a model still missing to be an assistant?",
-         "Training to follow requests helpfully, which comes later with people's examples and feedback.",
-         "Reading is not yet helping", IGPTBLOG),
-        ("Where did Llama 3's training text come from?",
-         "Publicly available sources, with no data from Meta's users.",
-         "Where would you scrape?", L3),
+        ("You ask a raw AI, one that has only read, a question. What may it do?",
+         "It may just continue the text, for example by adding more questions.",
+         "Autocomplete gone wild", IGPTBLOG),
+        ("What is step two, after the reading?",
+         "People show it example answers and rank its replies, teaching it to follow instructions.",
+         "Think of a coach with a red pen", IGPT),
+        ("Why is reading more not enough to make an AI helpful?",
+         "Making models bigger does not inherently make them better at following what a user wants.",
+         "Size is not obedience", IGPT),
     ],
     "deeper": [
         ("What is a model's knowledge cutoff?",
@@ -64,33 +66,36 @@ CHAPTER = {
     "notes": [
         {
             "name": "Pretraining: it read before it said a word",
-            "link": L3,
-            "cards": ["c0", "c1", "c2", "c4", "c5", "d0", "d1", "d4", "d5"],
+            "link": L4BLOG,
+            "cards": ["c0", "c1", "c2", "c3", "c4", "c5", "d0", "d1", "d4", "d5"],
             "text": (
-                "Before a chatbot can answer anything, it reads. This first step is called pretraining: the model goes "
-                "through a huge amount of text and, at every position, learns to predict the next token, the next word "
-                "piece. Each guess is compared with the real text, and the model's odds are nudged a little. A guess and a "
-                "nudge, trillions of times.\n\n"
-                "Meta's Llama 3 read over fifteen trillion word pieces this way. Its model card says it \"was pretrained on "
-                "over 15 trillion tokens of data from publicly available sources\", and that neither its pretraining nor its "
-                "fine-tuning data includes Meta user data. Meta's announcement calls the dataset seven times larger than "
-                "Llama 2's, with four times more code.\n\n"
-                "Because everything is learned from that text, the text sets the limits. A model has a knowledge cutoff, the "
-                "date its training text stops, and Llama 3's model card gives one for each size, months before its release. "
-                "Ask about anything later and it has nothing to go on unless a tool gives it new text. Meta also says Llama 3 "
-                "is intended for use in English.\n\n"
-                "Reading alone doesn't make an assistant. Llama 3 went through a second stage: fine-tuning on public "
-                "instruction datasets and over 10 million examples labeled by people. Before that, it is not an assistant "
-                "yet, just a very well-read predictor.\n\n"
-                "Sources: Meta, Llama 3 model card (knowledge cutoff March 2023 for the 8B model, December 2023 for the 70B "
-                "model): https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md; Meta AI, Introducing Meta Llama 3, "
-                "18 April 2024: https://ai.meta.com/blog/meta-llama-3/"
+                "Before a chatbot can answer anything, it reads. This first step is called pretraining. Meta's Llama 4 was "
+                "trained on a mixture of more than 30 trillion tokens, drawn from text, images and video. A token is a piece "
+                "of text: a character, part of a word, a whole word or punctuation. Its one job: guess the next piece, check "
+                "the real one, then adjust.\n\n"
+                "Its predecessor, Llama 3, read over 15 trillion tokens of data from publicly available sources, and Meta "
+                "says neither its pretraining nor its fine-tuning data includes Meta user data. Meta's announcement called "
+                "that dataset seven times larger than Llama 2's, with four times more code. Because everything is learned "
+                "from that text, the text sets the limits. A model has a knowledge cutoff, the date its training text stops, "
+                "and Llama 3's model card gives one for each size, months before its release. Ask about anything later and "
+                "it has nothing to go on unless a tool gives it new text. Meta also says Llama 3 is intended for use in "
+                "English.\n\n"
+                "Reading makes an AI fluent, not helpful. A raw AI is built to continue text, so asked a question it may "
+                "carry on with more questions. Step two fixes that: people show it example answers and rank its replies, "
+                "which teaches it to follow instructions. Llama 3 went through that stage with public instruction datasets "
+                "and over 10 million examples labeled by people. Bigger models are not, by size alone, better at "
+                "following what you want.\n\n"
+                "Sources: Meta AI, The Llama 4 herd: https://ai.meta.com/blog/llama-4-multimodal-intelligence/; Meta, Llama "
+                "3 model card (knowledge cutoff March 2023 for the 8B model, December 2023 for the 70B model): "
+                "https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md; Meta AI, Introducing Meta Llama 3, "
+                "18 April 2024: https://ai.meta.com/blog/meta-llama-3/; OpenAI, Aligning language models to follow "
+                "instructions: https://openai.com/index/instruction-following/"
             ),
         },
         {
             "name": "Quality and privacy choices",
             "link": L2,
-            "cards": ["c3", "d1", "d2", "d3"],
+            "cards": ["d1", "d2", "d3", "d0"],
             "text": (
                 "What a model knows depends on what people chose to feed it. Meta's paper on Llama 2, the model before Llama "
                 "3, shows two such choices.\n\n"
@@ -112,7 +117,7 @@ CHAPTER = {
         {
             "name": "What's inside a web dataset",
             "link": C4,
-            "cards": ["c3", "d6", "d7"],
+            "cards": ["c0", "d6", "d7"],
             "text": (
                 "Much training text is gathered from the open web, and few people look closely at what is in it. A team of "
                 "researchers did, for C4, a large public dataset built from a single snapshot of the web.\n\n"

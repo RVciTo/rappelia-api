@@ -4,7 +4,11 @@ Order: https://github.com/RVciTo/rappelia-api/issues/11 (Hervé, 15 Dec 2026).
 Branch `feat/11-ai-literacy-course`. The PR is the deck's preview: **never merge it**
 before Hervé validates the public words (merging `main` publishes to every user).
 
-## State (refreshed 15 Dec 2026, content-factory `1fa007d`)
+## State (refreshed 18 Dec 2026)
+
+Chapters 19 to 35 (English) are built from the B scripts of content-factory `main` at `590d655468ac206ad03e4799cd4884d5c2ada1e5`
+(https://github.com/RVciTo/Rappelia/issues/266). Chapters 1 to 18: content-factory `1fa007d`, with 3, 4, 6, 10, 11, 16 and 18
+aligned with content-factory PR 145 (see SOURCES.md). The French deck is its own story (rappelia-api issue 17).
 
 Course order follows the chapter map: content-factory `courses/ai-literacy/CHAPTERS.md` on branch
 `feat/137-ai-literacy-chapters` (commit `8190a42`, https://github.com/RVciTo/content-factory/issues/137).
@@ -14,22 +18,39 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | --: | --- | --- | --- | --- |
 | 1 | ch01 | `next_word` | 201-nextWord-EN | written, video rendered |
 | 2 | ch03 | `strawberry` | 203-strawberry-EN | written, video rendered |
-| 3 | ch07 | `fifteen_trillion` | 207-fifteenTrillion-EN | written, reconciled with script.json |
-| 4 | ch08 | `smaller_model_won` | 208-hundredTimesSmaller-EN | written, reconciled with script.json |
+| 3 | ch07 | `fifteen_trillion` | 207-fifteenTrillionB-EN | written, aligned with PR 145 (B version; A or B pick open, issue 146) |
+| 4 | ch08 | `smaller_model_won` | 208-hundredTimesSmallerB-EN | written, aligned with PR 145 (B version; A or B pick open, issue 146) |
 | 5 | ch02 | `six_cases` | 202-sixCases-EN | written, video rendered |
-| 6 | ch09 | `flattery_update` | 209-tooFlattering-EN | written, reconciled with script.json |
+| 6 | ch09 | `flattery_update` | 209-tooFlattering-EN | written, aligned with content-factory PR 145 |
 | 7 | ch10 | `lost_in_middle` | 210-lostInTheMiddle-EN | written, reconciled with script.json |
 | 8 | ch04 | `stop_sign` | 204-stopSign-EN | written, video rendered |
 | 9 | ch05 | `two_numbers` | 205-twoNumbers-EN | written, video rendered |
-| 10 | ch11 | `five_words` | 211-stepByStep-EN | written, reconciled with script.json |
-| 11 | ch12 | `web_page_orders` | 212-hiddenOrders-EN | written, reconciled with script.json |
+| 10 | ch11 | `five_words` | 211-stepByStep-EN | written, aligned with content-factory PR 145 |
+| 11 | ch12 | `web_page_orders` | 212-hiddenOrders-EN | written, aligned with content-factory PR 145 |
 | 12 | ch13 | `fake_president_call` | 213-notThePresident-EN | written, reconciled with script.json |
 | 13 | ch14 | `detectors_human_essays` | 214-humanEssays-EN | written, reconciled with script.json |
 | 14 | ch15 | `jackrabbits` | 215-jackrabbits-EN | written, reconciled with script.json |
 | 15 | ch16 | `who_gains_most` | 216-newestGainedMost-EN | written, reconciled with script.json |
-| 16 | ch17 | `race_without_finishing` | 217-neverFinished-EN | written, reconciled with script.json |
+| 16 | ch17 | `race_without_finishing` | 217-neverFinishedB-EN | written, aligned with PR 145 (B version; A or B pick open, issue 146) |
 | 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
-| 18 | ch18 | `bridge_inside` | 218-bridgeInside-EN | written, reconciled with script.json |
+| 18 | ch18 | `bridge_inside` | 218-bridgeInsideB-EN | written, aligned with PR 145 (B version; A or B pick open, issue 146) |
+| 19 | ch19 | `think_longer` | 219-thinkLongerB-EN | written from the B script at content-factory `590d655` |
+| 20 | ch20 | `shown_thoughts` | 220-shownThoughtsB-EN | written from the B script at content-factory `590d655` |
+| 21 | ch21 | `agent_email_orders` | 221-emailOrdersB-EN | written from the B script at content-factory `590d655` |
+| 22 | ch22 | `poison_250` | 222-poison250B-EN | written from the B script at content-factory `590d655` |
+| 23 | ch23 | `half_new_articles` | 223-halfNewArticlesB-EN | written from the B script at content-factory `590d655` |
+| 24 | ch24 | `collapse_not_destiny` | 224-collapseNotB-EN | written from the B script at content-factory `590d655` |
+| 25 | ch25 | `spot_the_deepfake` | 225-deepfakeBlindB-EN | written from the B script at content-factory `590d655` |
+| 26 | ch26 | `family_code_word` | 226-codeWordB-EN | written from the B script at content-factory `590d655` |
+| 27 | ch27 | `agent_task_length` | 227-agentLengthB-EN | written from the B script at content-factory `590d655` |
+| 28 | ch28 | `feel_faster` | 228-feelFasterB-EN | written from the B script at content-factory `590d655` |
+| 29 | ch29 | `ai_watermarks` | 229-synthIdMissingB-EN | written from the B script at content-factory `590d655` |
+| 30 | ch30 | `ai_search_sources` | 230-wrongSourceB-EN | written from the B script at content-factory `590d655` |
+| 31 | ch31 | `ai_energy_per_prompt` | 231-nineSecondsB-EN | written from the B script at content-factory `590d655` |
+| 32 | ch32 | `teens_ai_companions` | 232-talkAboutItB-EN | written from the B script at content-factory `590d655` |
+| 33 | ch33 | `ai_chats_privacy` | 233-chatsTrainB-EN | written from the B script at content-factory `590d655` |
+| 34 | ch34 | `ai_safety_testing` | 234-testedAIB-EN | written from the B script at content-factory `590d655` |
+| 35 | ch35 | `ai_agent_shop` | 235-aiShopB-EN | written from the B script at content-factory `590d655` |
 
 Card and note counts: run `python3 courses/ai_literacy/build.py` (it prints them per chapter).
 
