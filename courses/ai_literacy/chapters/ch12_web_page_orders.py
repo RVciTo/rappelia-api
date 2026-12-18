@@ -9,15 +9,15 @@ CHAPTER = {
         "title": "A web page can give your AI orders",
         "videoId": "212-hiddenOrders-EN",
         "videoURL": None,
-        "durationSeconds": 39,
-        "summary": "A model can't reliably tell instructions from the data it reads. In 2023, researchers hid orders in a web page's HTML comments, invisible to visitors, and Bing Chat followed them. This is prompt injection.",
+        "durationSeconds": 40,
+        "summary": "A model can mix up the text of a page with your request. In 2023, researchers hid orders in a test page's HTML comments, invisible to visitors, and Bing Chat followed them: it asked for the user's real name in one test and pushed a fake gift card in another. This is prompt injection.",
     },
     "core": [
         ("A chatbot read a web page with hidden orders in it. What did it then try to get from the user?",
          "Their real name, which it then tried to send out through a link.",
          "Something you'd tell a friend", GRESHAKEPDF),
         ("Why can a chatbot follow orders hidden in a page it reads?",
-         "It can't reliably tell the page's text apart from your request.",
+         "It can mix up the page's text and your request.",
          "Data or instruction?", GRESHAKE),
         ("After a chatbot reads a web page for you, it suggests a link to claim a reward. What should you do?",
          "Treat it as possibly planted by the page: don't click or enter details.",
@@ -28,8 +28,8 @@ CHAPTER = {
         ("Researchers hid orders for Bing Chat in a web page. Where did they put them?",
          "In the page's code, in comments that visitors never see.",
          "Not in the visible text", GRESHAKEPDF),
-        ("Why is prompt injection more dangerous for an AI that can send emails or move files?",
-         "Whatever it is allowed to do, a hidden instruction can try to make it do.",
+        ("Why does prompt injection matter more for an AI that can send emails or move files?",
+         "How bad it can get depends largely on what the AI is allowed to do.",
          "Think about its access", OWASP),
         ("How much access should you give an AI tool?",
          "Only what it needs, with your approval for anything sensitive.",
@@ -48,8 +48,8 @@ CHAPTER = {
         ("What is indirect prompt injection?",
          "When instructions arrive inside content the AI takes in, such as a website or a file.",
          "Through a side door", OWASP),
-        ("Where does prompt injection rank in OWASP's list of risks for AI apps?",
-         "First on the list.",
+        ("Where does the security project OWASP list prompt injection among AI app risks?",
+         "First on its list.",
          "Think of a security checklist", OWASP),
         ("Who needs to be able to read an injected instruction for it to work?",
          "Only the model. People never need to see it.",
@@ -64,8 +64,8 @@ CHAPTER = {
             "link": GRESHAKE,
             "cards": ["c0", "c1", "c2", "c4", "d0", "d1"],
             "text": (
-                "A web page can hide orders for your AI. When a chatbot reads a page for you, it can't reliably tell the page's "
-                "text from your request, so instructions planted in the page can steer it.\n\n"
+                "A web page can hide orders for your AI. When a chatbot reads a page for you, it can mix up the page's "
+                "text and your request, so instructions planted in the page can steer it.\n\n"
                 "Security researchers showed this on a real product. Their summary: these applications \"blur the line between "
                 "data and instructions\". To test it safely, they used a Microsoft Edge feature that lets Bing Chat read the "
                 "page open in the browser, and put their instructions in local HTML comments, a part of a page's code that "
@@ -81,20 +81,20 @@ CHAPTER = {
             ),
         },
         {
-            "name": "Prompt injection: the number one risk",
+            "name": "Prompt injection: first on the list",
             "link": OWASP,
             "cards": ["c3", "c5", "c6", "d2", "d3", "d4", "d5", "d6"],
             "text": (
-                "Security experts rank hidden instructions as the top risk for apps built on AI chatbots. The OWASP Gen AI "
-                "Security Project keeps a Top 10 of such risks, and prompt injection is LLM01, the first entry.\n\n"
+                "The OWASP Gen AI Security Project lists hidden instructions first among the risks for apps built on AI chatbots. "
+                "It keeps a Top 10 of such risks, and prompt injection is LLM01, the first entry.\n\n"
                 "OWASP separates two kinds. Direct prompt injection happens when what the user types changes the model's "
                 "behavior in unintended ways. Indirect prompt injection happens when the model takes in outside content, "
                 "\"such as websites or files\", that carries instructions. The hidden text doesn't need to be readable by "
                 "people, only by the model.\n\n"
                 "Why not just fix it? OWASP is candid: given how models work, \"it is unclear if there are fool-proof methods of "
-                "prevention for prompt injection.\" A model reads instructions and data as the same stream of tokens, so it "
-                "can't reliably tell which is which.\n\n"
-                "The risk grows with what the AI can do. A chatbot that only talks can mislead you. An assistant that can read "
+                "prevention for prompt injection.\" A model takes in instructions and data as the same stream of tokens, so "
+                "it can mix one up with the other.\n\n"
+                "OWASP says how bad it can get depends largely on what the AI is allowed to do. A chatbot that only talks can mislead you. An assistant that can read "
                 "your email, send messages or move files can be steered into doing those things. OWASP's advice includes "
                 "giving the model only the access it needs and requiring human approval for sensitive actions. The same rule "
                 "works for you: give an AI tool only the access it needs.\n\n"
