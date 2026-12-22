@@ -5,10 +5,13 @@ validates (a merge to `main` publishes to every user).
 
 ## State
 
-Builder ready (`build.py`, run with `--partial` until all 18 chapters exist). 13 chapters written (`ch01` to `ch13`, 168 cards, 39 notes); build, `validate.py` and `app_decode_check.sh` pass. The five waiting chapters are added as `ch14` to `ch18` (appended, card positions do not move). `typographie.py` stays beside `build.py`: every chapter imports it.
+All 18 chapters are written (236 cards, 54 notes); build (no `--partial` needed), `validate.py` and the app decode check
+pass. `ch14` to `ch18` were added on 22 Dec 2026, appended so card positions do not move. `typographie.py` stays beside
+`build.py`: every chapter imports it. Still to do: independent review, panel read, Hervé's validation.
 The builder takes `id`, `order`, `durationSeconds` and `minAppVersion` from the English deck, checks counts
 (10 to 18 cards, 6 to 8 core, 2 to 4 notes, closing `Sources : ` paragraph with the note link), and writes both
 `sample_decks.json` and `sample_decks_v2.json`. The English course is only read.
+A chapter with no rendered video gives a bare-number `videoId` (README 3.3) and gets no `durationSeconds`.
 
 ## What the French copywriter writes
 
@@ -33,12 +36,16 @@ a source link. A claim the corrected English Shorts dropped (https://github.com/
 | ch11 | 13 | detectors_human_essays | 214 | written |
 | ch12 | 14 | jackrabbits | 215 | written |
 | ch13 | 15 | who_gains_most | 216 | written |
-| ch14 to ch18 | 3, 4, 16, 17, 18 | fifteen_trillion, smaller_model_won, race_without_finishing, grown_not_built, bridge_inside | 207, 208, 217, 206, 218 | waits for the pick on https://github.com/RVciTo/content-factory/issues/146 |
+| ch14 | 3 | fifteen_trillion | 207B, fix1 | written |
+| ch15 | 4 | smaller_model_won | 208B, fix1 | written |
+| ch16 | 16 | race_without_finishing | 217B, fix1 | written |
+| ch17 | 17 | grown_not_built | 206C | written |
+| ch18 | 18 | bridge_inside | none: video 218 dropped | written from the English chapter's text |
 
-Order 17 (`grown_not_built`, video 206) is in the English deck too: the issue lists "1 to 18", so it is built with the wait group.
+Picks: https://github.com/RVciTo/content-factory/issues/146 (closed 22 Dec 2026).
 
 ## Then
 
 1. `python3 courses/ai_literacy_fr/build.py`, `python3 scripts/validate.py`, `bash scripts/app_decode_check.sh`.
-2. Independent review, panel read, one Validation issue. Links of the five first descriptions move to `ai_literacy_course_fr` in content-factory once the deck is live.
+2. Independent review, panel read, one Validation issue. The deck description says one short video at a time; chapter 18 has none. Links of the five first descriptions move to `ai_literacy_course_fr` in content-factory once the deck is live.
 3. The deck page route `/fr/heva-pulse/rappelia/deck/ai_literacy_course_fr?chapter=next_word` is checked on the preview after the chapters exist (same chapter ids as English).

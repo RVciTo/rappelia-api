@@ -31,3 +31,16 @@ copywriter-fr did not reopen them, except where noted.
   chatbot is not).
 
 Compared with https://github.com/RVciTo/content-factory/pull/145 on 17 Dec 2026 (web-developer): for 209, 211 and 212 the fix1 notes (GPT-4 not ChatGPT-4, thumbs data as a possible cause, rice as one example; the math gain true for one test; OWASP rank instead of the unsourced line, softened detection claim) agree with chapters ch06, ch08 and ch09. PR 145 also fixes 207B, 208B, 217B, 218B: those chapters are not written yet and must be checked against `fix1/` when they are.
+
+## Chapters 14 to 18 (22 Dec 2026, ios-developer)
+
+Scripts read on content-factory `main` on 22 Dec 2026: 206C, and the `fix1` files of 207B, 208B and 217B. Their `facts`
+blocks carry the quotes; the sources were not reopened. Other facts come from the English chapters and their log.
+
+| Chapter | Differs from the English deck | Source |
+|---|---|---|
+| fifteen_trillion | Llama 4, more than 30,000 billion tokens of text, images and video (English: Llama 3, over 15 trillion) | https://ai.meta.com/blog/llama-4-multimodal-intelligence/, script 207 fix1 |
+| smaller_model_won | "Preferred", tied to the one test; GPT-4o flattery added | https://openai.com/index/sycophancy-in-gpt-4o/, script 208 fix1 |
+| race_without_finishing | Opens on the 2025 chess test (o3: no fair win, board rewritten in 74% of 50 runs) | https://arxiv.org/abs/2502.13295, script 217 fix1 |
+| grown_not_built | The flattery pattern is left out, as version C of the video removed it | script 206C |
+| bridge_inside | French text of the English chapter; no video | `courses/ai_literacy/chapters/ch18_bridge_inside.py` |

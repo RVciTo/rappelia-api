@@ -67,6 +67,8 @@ for f in files:
     meta = {"id": cid, "order": e['order'], "title": ch['meta']['title'],
             "videoId": ch['meta'].get('videoId') or e['videoId'].replace('-EN', '-FR'),
             "videoURL": None, "durationSeconds": e['durationSeconds'], "summary": ch['meta']['summary']}
+    if meta['videoId'].isdigit():  # bare number: no rendered video, so no length to show
+        del meta['durationSeconds']
     deck['chapters'].append(meta)
     check_text(f'{cid} résumé', meta['summary']); check_text(f'{cid} titre', meta['title'])
     base = len(deck['cards']); keys = {}
