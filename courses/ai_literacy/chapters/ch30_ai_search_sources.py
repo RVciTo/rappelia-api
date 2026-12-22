@@ -1,4 +1,3 @@
-NIEMAN = "https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/"
 CJR = "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php"
 EBU = "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste"
 
@@ -42,9 +41,9 @@ CHAPTER = {
         ("What did the test measure?",
          "Whether tools could attribute a passage to its source, not whether the facts were right.",
          "Credit, not truth", CJR),
-        ("How often did ChatGPT hedge when its citation was wrong?",
-         "It used hedging language in only 15 of its 134 incorrect citations.",
-         "A reluctant admission", NIEMAN),
+        ("How often did ChatGPT signal doubt in the test?",
+         "ChatGPT signalled doubt in only 15 of its 200 answers and was wrong on 134. It never declined.",
+         "A reluctant admission", CJR),
         ("What did a later study by public broadcasters in eighteen countries find about AI answers?",
          "31% of responses showed serious sourcing problems.",
          "A bigger test across borders", EBU),
@@ -60,15 +59,14 @@ CHAPTER = {
                 "Researchers at the Tow Center, part of Columbia's journalism school, gave eight AI search tools excerpts of "
                 "real news articles and asked each one for the headline, the original publisher, the publication date and the "
                 "link. Together, the tools gave incorrect answers to more than 60% of the queries. Most of them were more "
-                "likely to give a wrong answer than to admit a limit. ChatGPT, for instance, used hedging language in only 15 "
-                "of its 134 incorrect citations.\n\n"
+                "likely to give a wrong answer than to admit a limit. ChatGPT, for instance, signalled doubt in only 15 of its "
+                "200 answers, was wrong on 134, and never declined.\n\n"
                 "The test checks attribution, not whether the facts are right. And it dates from early in that year, when the "
                 "tools were different from today's. But the weakness it exposes, a confident answer that is wrong, has not "
                 "gone away, and a source you have not opened is a source you have not checked. The same weakness can hit "
                 "any tool that sounds sure of itself.\n\n"
                 "Sources: Columbia Journalism Review, Tow Center, AI search has a citation problem, March 2025: "
-                "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php. "
-                "Nieman Lab, for the ChatGPT figure: https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/"
+                "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php"
             ),
         },
         {

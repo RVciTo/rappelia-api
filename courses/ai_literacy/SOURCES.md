@@ -449,8 +449,9 @@ Where a line above differs from the chapter files, the chapter files are the cur
   card c4 of chapter 23. Their notes call them our tip.
 - Chapter 19 menus: https://help.openai.com/en/articles/11909943-gpt-5-in-chatgpt and
   https://support.claude.com/en/articles/10574485-using-extended-thinking, both read 22 Dec 2026. No Gemini menu step is stated.
-- Chapter 30, ChatGPT figure ("15 of its 134 incorrect citations"): Nieman Lab coverage,
-  https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/, as quoted by the
-  source check. CJR and Nieman Lab both answer 403 to scripts and were not reopened for this fix: confirm in a browser.
+- Chapter 30, ChatGPT figure: the CJR primary source says ChatGPT "incorrectly identified 134 articles, but signaled a lack
+  of confidence just fifteen times out of its two hundred responses, and never declined to provide an answer"
+  (https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php, read by Odysseus and by
+  QA in an archive copy, 22 Dec 2026). The earlier "15 of its 134 incorrect citations" was wrong.
 - Not done (minor): an icml.cc link for chapter 24 d2; iProov's 11% source-check figure and the University of Florida video
   figure in chapter 25.
