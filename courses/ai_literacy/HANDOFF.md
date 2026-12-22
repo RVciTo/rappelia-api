@@ -6,9 +6,11 @@ before Hervé validates the public words (merging `main` publishes to every user
 
 ## State (refreshed 22 Dec 2026)
 
-The source check of 22 Dec 2026 is applied to chapters 19 to 35 (SOURCES.md, last section). `build.py` writes
-`sample_decks.json` only: copy the deck into `sample_decks_v2.json`, keeping its `minAppVersion`. Some chapter titles now
-differ from their video titles (22, 27, 31, 33).
+The source check and the panel read of 22 Dec 2026 are applied to chapters 19 to 35 (SOURCES.md, last sections).
+`build.py` writes `sample_decks.json` only: copy the deck into `sample_decks_v2.json`, keeping its `minAppVersion`.
+`build.py` now asks 100 words or more of a note (was 150), needs no "what to do" card where the Short gives no tip
+(20, 22, 23, 24, 27, 31), and allows years in chapters 23 and 27, whose Shorts state a trend over years.
+In the table below, chapters 20, 23, 27 and 31 now follow the C scripts (content-factory `dc707a9`).
 
 Chapters 19 to 35 (English) are built from the B scripts of content-factory `main` at `590d655468ac206ad03e4799cd4884d5c2ada1e5`
 (https://github.com/RVciTo/Rappelia/issues/266). Chapters 1 to 18: content-factory `1fa007d`, with 3, 4, 6, 10, 11, 16 and 18
@@ -39,18 +41,18 @@ Files are numbered in production order (`chNN`), the deck order comes from each 
 | 17 | ch06 | `grown_not_built` | 206-grownNotBuilt-EN | written, video rendered (Golden Gate material moved to 218) |
 | 18 | ch18 | `bridge_inside` | 218-bridgeInsideB-EN | written, aligned with PR 145 (B version; A or B pick open, issue 146) |
 | 19 | ch19 | `think_longer` | 219-thinkLongerB-EN | written from the B script at content-factory `590d655` |
-| 20 | ch20 | `shown_thoughts` | 220-shownThoughtsB-EN | written from the B script at content-factory `590d655` |
+| 20 | ch20 | `shown_thoughts` | 220-shownThoughtsC-EN | written from the B script at content-factory `590d655` |
 | 21 | ch21 | `agent_email_orders` | 221-emailOrdersB-EN | written from the B script at content-factory `590d655` |
 | 22 | ch22 | `poison_250` | 222-poison250B-EN | written from the B script at content-factory `590d655` |
-| 23 | ch23 | `half_new_articles` | 223-halfNewArticlesB-EN | written from the B script at content-factory `590d655` |
+| 23 | ch23 | `half_new_articles` | 223-halfNewArticlesC-EN | written from the B script at content-factory `590d655` |
 | 24 | ch24 | `collapse_not_destiny` | 224-collapseNotB-EN | written from the B script at content-factory `590d655` |
 | 25 | ch25 | `spot_the_deepfake` | 225-deepfakeBlindB-EN | written from the B script at content-factory `590d655` |
 | 26 | ch26 | `family_code_word` | 226-codeWordB-EN | written from the B script at content-factory `590d655` |
-| 27 | ch27 | `agent_task_length` | 227-agentLengthB-EN | written from the B script at content-factory `590d655` |
+| 27 | ch27 | `agent_task_length` | 227-agentLengthC-EN | written from the B script at content-factory `590d655` |
 | 28 | ch28 | `feel_faster` | 228-feelFasterB-EN | written from the B script at content-factory `590d655` |
 | 29 | ch29 | `ai_watermarks` | 229-synthIdMissingB-EN | written from the B script at content-factory `590d655` |
 | 30 | ch30 | `ai_search_sources` | 230-wrongSourceB-EN | written from the B script at content-factory `590d655` |
-| 31 | ch31 | `ai_energy_per_prompt` | 231-nineSecondsB-EN | written from the B script at content-factory `590d655` |
+| 31 | ch31 | `ai_energy_per_prompt` | 231-nineSecondsC-EN | written from the B script at content-factory `590d655` |
 | 32 | ch32 | `teens_ai_companions` | 232-talkAboutItB-EN | written from the B script at content-factory `590d655` |
 | 33 | ch33 | `ai_chats_privacy` | 233-chatsTrainB-EN | written from the B script at content-factory `590d655` |
 | 34 | ch34 | `ai_safety_testing` | 234-testedAIB-EN | written from the B script at content-factory `590d655` |

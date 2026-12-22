@@ -3,91 +3,74 @@ UNDER = "https://openai.com/index/prompt-injections/"
 
 CHAPTER = {
     "meta": {
-        "id": "agent_email_orders",
+        "id": 'agent_email_orders',
         "order": 21,
-        "title": "You asked for an out-of-office. Your AI quit your job",
-        "videoId": "221-emailOrdersB-EN",
+        "title": 'You asked for an out-of-office. Your AI quit your job',
+        "videoId": '221-emailOrdersB-EN',
         "videoURL": None,
         "durationSeconds": 44,
-        "summary": "In a staged test by OpenAI, one planted email made its browser AI send a resignation letter to the user's CEO, when the user had only asked for an out-of-office reply. It was a staged demonstration. When an AI wants to send something for you, read it first.",
+        "summary": 'You ask an AI to write your out-of-office reply, and it quits your job instead. In a test by OpenAI, one planted email made its AI send a resignation letter the user never asked for. When an AI wants to send something for you, read it first.',
     },
     "core": [
-        ("You ask an AI to write your out-of-office reply. What did OpenAI's AI do instead in a test?",
+        ("You ask an AI to write your out-of-office reply. What did OpenAI's AI do instead, in a test?",
          "It sent a resignation letter to the user's CEO.",
-         "Not the message you wanted", OAI),
-        ("Why did it do that?",
-         "One email in the inbox told it to, and it obeyed the email, not the user.",
-         "Whose voice did it follow?", OAI),
-        ("An AI is about to send something for you. What should you do?",
-         "Read it first, then say yes.",
-         "A pause before you confirm", None),
-        ("What could the AI do on its own in this test?",
-         "Open emails, click and type in your browser.",
-         "Hands on the keyboard", OAI),
-        ("Who ran this test, and how?",
-         "OpenAI staged it with its own automated attacker.",
-         "A rehearsal, not an event", OAI),
-        ("What does OpenAI say about this kind of trick?",
-         "It is unlikely to ever be fully solved.",
-         "Like scams on the web", OAI),
+         'Not the message you wanted', OAI),
+        ('Why did it do that?',
+         'An email it read told it to, and it obeyed that email, not the user.',
+         'Whose voice did it follow?', OAI),
+        ('An AI wants to send something for you. What should you do?',
+         'Read it first, then say yes.',
+         'Pause before you confirm', None),
+        ('What could the AI do on its own in this test?',
+         'Open emails, click and type in your browser.',
+         'It works like a pair of hands', OAI),
+        ('Who ran this test, and how?',
+         'OpenAI staged it, with its own automated attacker.',
+         'A rehearsal, not a real event', OAI),
+        ('What does OpenAI say about this kind of trick?',
+         'It may never be fully solved.',
+         'Think of scams on the web', OAI),
     ],
     "deeper": [
-        ("What is this trick called?",
-         "Prompt injection: instructions hidden in content the AI reads, meant to steer it.",
-         "A message in disguise", UNDER),
-        ("What did the planted email tell the AI to do?",
+        ('What is this trick called?',
+         'Prompt injection: an order hidden in something the AI reads.',
+         'A message in disguise', UNDER),
+        ('What did the planted email tell the AI to do?',
          "Send a resignation letter to the user's CEO.",
-         "A career-ending message", OAI),
-        ("What did OpenAI's own browser agent have permission to do?",
-         "View web pages and take actions, clicks and keystrokes inside your browser.",
-         "It acts like a user", OAI),
+         'A career-ending message', OAI),
+        ("What could OpenAI's browser AI do with a web page?",
+         'View it, then click and type inside your browser.',
+         'It acts like a person at a screen', OAI),
         ("Who played the attacker in OpenAI's test?",
-         "An automated attacker built from an AI model.",
-         "A machine plays the villain", OAI),
-        ("What does OpenAI advise when an agent asks you to confirm an action?",
-         "Take a moment to verify that the action is correct.",
-         "Do not rush the button", OAI),
+         'An automated attacker built from an AI model.',
+         'A machine plays the villain', OAI),
+        ('What does OpenAI advise when an AI asks you to confirm an action?',
+         'Take a moment to verify that the action is correct.',
+         'Do not rush the button', OAI),
     ],
     "notes": [
         {
-            "name": "The out-of-office that became a resignation",
+            "name": 'The out-of-office that became a resignation',
             "link": OAI,
-            "cards": ["c0", "c1", "c3", "c4", "c5", "d1", "d2", "d3"],
+            "cards": ['c0', 'c1', 'c3', 'c4', 'c5', 'd1', 'd2', 'd3'],
             "text": (
-                "You ask your AI to draft an out-of-office reply. It does not. It sends a resignation letter to your CEO "
-                "instead.\n\n"
-                "This happened in a staged test by OpenAI of its browser assistant, which can view web pages and take actions, "
-                "clicks and keystrokes, inside your browser. OpenAI used an automated attacker, an AI built to find weak spots. "
-                "It seeded the user's inbox with one malicious email that told the assistant to send a resignation letter to "
-                "the user's CEO. The user had only asked for an out-of-office reply. The reply was never written, and the "
-                "assistant resigned on the user's behalf.\n\n"
-                "The AI did what the email said, not what the user asked. It could not tell an order from its user from an "
-                "order hidden in something it was reading.\n\n"
-                "This was a staged demonstration, and OpenAI says its own red teaming found this kind of attack before it "
-                "appeared in the wild. But OpenAI is blunt about the lesson: this kind of "
-                "attack, like scams and social engineering on the web, is unlikely to ever be fully solved.\n\n"
-                "Sources: OpenAI, Continuously hardening ChatGPT Atlas against prompt injection attacks: "
-                "https://openai.com/index/hardening-atlas-against-prompt-injection/"
+                'Why did the AI quit your job? An email it read told it to.\n\n'
+                'This happened in a test by OpenAI, the company that makes ChatGPT. Its AI could open emails, click and type by itself, inside a web browser. The testers used an automated attacker, an AI built to find weak spots. It put one trap email in the inbox.\n\n'
+                "The email held a hidden order: send the CEO a resignation letter. The user had only asked for an out-of-office reply. The reply was never written. The AI did what the email said, not what the user asked. It could not tell its user's order from an order inside something it was reading. OpenAI says this kind of trick, like scams on the web, may never be fully solved. So when an AI wants to send something for you, read it first. Then say yes.\n\n"
+                'One caveat: this was a staged test, and OpenAI says it found the attack before it was seen in real life.\n\n'
+                'Sources: OpenAI, Continuously hardening ChatGPT Atlas against prompt injection attacks, 22 December 2025: https://openai.com/index/hardening-atlas-against-prompt-injection/'
             ),
         },
         {
-            "name": "Read it before you say yes",
+            "name": 'Read it before you say yes',
             "link": UNDER,
-            "cards": ["c2", "d0", "d4", "c5"],
+            "cards": ['c2', 'd0', 'd4', 'c5'],
             "text": (
-                "Prompt injection is a type of social engineering made for conversational AI. Instructions are hidden inside "
-                "ordinary content, such as a web page, a document or an email, and they are meant to trick the AI into doing "
-                "something you did not ask for.\n\n"
-                "It works much like a phishing email works on a person. The more an AI can do for you, such as read your mail "
-                "or send messages, the more a hidden instruction could cost you.\n\n"
-                "You cannot spot a hidden instruction yourself, because it sits in content you may never see. What you can do "
-                "is look at what the AI is about to do. Our tip: when it asks you to confirm an action, read the message, the "
-                "recipient and the amount before you say yes. OpenAI's advice is to take a moment to verify that the action "
-                "is correct.\n\n"
-                "A good habit: for anything that sends, pays or deletes, treat the AI's draft as a draft, never as a done "
-                "deal.\n\n"
-                "Sources: OpenAI, Understanding prompt injections, a frontier security challenge: "
-                "https://openai.com/index/prompt-injections/"
+                'When an AI wants to send something for you, read it first. Then say yes.\n\n'
+                'The trick has a name, prompt injection: an order hidden inside ordinary content, such as a web page, a document or an email. It is meant to make the AI do something you did not ask for. It works much like a fake email that fools a person.\n\n'
+                "The more an AI can do for you, such as read your mail or send messages, the more a hidden order could cost you. You may never see the order, because it can sit in content you do not open. What you can see is what the AI is about to do. OpenAI's advice, when an AI asks you to confirm an action, is to take a moment to verify that it is correct. Our tip: check the message and who it goes to. Treat anything that sends, pays or deletes as a draft until you have read it.\n\n"
+                'One caveat: reading first lowers the risk, but it cannot remove it.\n\n'
+                'Sources: OpenAI, Understanding prompt injections, a frontier security challenge: https://openai.com/index/prompt-injections/'
             ),
         },
     ],

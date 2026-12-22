@@ -455,3 +455,23 @@ Where a line above differs from the chapter files, the chapter files are the cur
   QA in an archive copy, 22 Dec 2026). The earlier "15 of its 134 incorrect citations" was wrong.
 - Not done (minor): an icml.cc link for chapter 24 d2; iProov's 11% source-check figure and the University of Florida video
   figure in chapter 25.
+
+### Panel read of 22 Dec 2026: rewrite of chapters 19 to 35
+
+Read: `personas/reads/2026-12-22-ai-literacy-19-35/READ.md` in RVciTo/Rappelia. Cards, notes and summaries follow the
+validated English Shorts at content-factory `dc707a9`: 20C, 23C, 27C, 31C, the `fix1` lines of 22, 32, 33 and 34, and the
+B scripts for the rest. Where a line above differs from the chapter files, the chapter files are the current text.
+
+Facts that come from the C scripts and were not in the source check of 22 Dec 2026 (the script's `facts` hold the quotes;
+pages not reopened in this rewrite):
+
+| Chapter | Fact | Source |
+| --- | --- | --- |
+| 23 | Almost none mostly AI-written in 2020; more than one in three one year after ChatGPT (35.92%, Q4 2023) | https://docs.google.com/spreadsheets/d/1EzkAbI_jvUi8UA9iYW9SRko3HmNSU2qbXu5FrQ5CjWI |
+| 27 | A few seconds (2019), a few minutes (2023), about an hour (early 2025); doubling about every 7 months | https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ and https://metr.org/assets/benchmark_results_1_1.yaml |
+| 27 | Doubling every 3.61 months | https://metr.org/blog/2026-11-20-q4-2026-capability-update/ |
+| 31 | Grok 4 training about 310 GWh (estimate, significant uncertainty) | https://epoch.ai/data-insights/grok-4-training-resources |
+| 31 | 10,791 kWh per US home a year, so about 29,000 homes (our arithmetic) | https://www.eia.gov/tools/faqs/faq.php?id=97&t=3 |
+
+Chapter 27 says the 40 hours is an estimate from many tasks, many far shorter. It does not say all were shorter: METR's
+task set holds scores up to 200 hours.
