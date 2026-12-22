@@ -16,12 +16,12 @@ CHAPTER = {
         ("Your phone rings. It is your sister, crying, and she needs money now. What might be going on?",
          "It is her voice copied by AI, not her.",
          "A familiar sound, a stranger", REPORT),
-        ("How much did victims report losing to fake calls for help in a single year?",
+        ("How much did victims report losing to distress scams in a single year?",
          "Over 5 million dollars.",
          "A big total", REPORT),
         ("A call asks you for money. What should you do?",
          "Ask for the family secret word. If there is no word, hang up.",
-         "A password for relatives", PSA24),
+         "A password for relatives", None),
         ("What can you agree with your family to protect against it?",
          "A secret word or phrase to verify who is calling.",
          "Pick it tonight", PSA24),
@@ -45,9 +45,9 @@ CHAPTER = {
         ("How does the FBI say to verify an identity by phone?",
          "Hang up, then call the phone number directly.",
          "Break the connection first", PSA24),
-        ("What did the FBI repeat in December 2025?",
-         "Create a secret word with family members, and independently find a number to call and verify.",
-         "The same advice, a year later", PSA25),
+        ("Where did the FBI repeat the secret-word advice in December 2025?",
+         "In a warning about people who impersonate senior US officials.",
+         "Not about family calls", PSA25),
         ("Why might the real total of losses differ from the reported figure?",
          "Because the figure counts only what victims reported.",
          "Silence hides cases", REPORT),
@@ -76,14 +76,15 @@ CHAPTER = {
             "link": PSA24,
             "cards": ["c2", "c3", "c4", "d2", "d3", "d4"],
             "text": (
-                "The FBI's advice is simple, and you can set it up in a minute.\n\n"
+                "The FBI's advice is simple, and you can set it up in a minute. Asking for the word, and hanging up if there is "
+                "none, is our tip on top of it.\n\n"
                 "Agree a secret word or phrase with your family, and pick it before anyone needs it. When a call asks for "
                 "money, ask for the word. A real relative will know it. A cloned voice will not. If there is no word, hang up.\n\n"
                 "Then verify the other way round: call the person back on a number you know is real, from your own contacts, "
                 "never the one that called you. The FBI's advice is to verify the identity of the person calling by hanging up "
                 "and then calling the phone number directly. "
-                "The FBI repeated the same advice a year later, in another public warning, and added that you should "
-                "independently identify a phone number for the person and call to verify.\n\n"
+                "A year later, in December, the FBI repeated the secret-word advice in a warning about impersonators of senior US "
+                "officials.\n\n"
                 "Pick your word tonight. Make it something you would never say by accident, and tell it to the relatives who "
                 "are most likely to be called.\n\n"
                 "Sources: FBI public service announcement of 3 December 2024: https://www.ic3.gov/PSA/2024/PSA241203. "

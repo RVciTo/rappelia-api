@@ -1,4 +1,5 @@
 COLLAPSE = "https://arxiv.org/abs/2404.01413"
+GRAPHITE = "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do"
 REPLICATION = "https://arxiv.org/abs/2410.16713"
 
 CHAPTER = {
@@ -13,13 +14,13 @@ CHAPTER = {
     },
     "core": [
         ("Think of the telephone game: each person copies the last, and the message falls apart. What does that picture for AI?",
-         "AI learning from AI text, round after round, tends to get worse.",
+         "When AI text replaces human text, round after round, the AI tends to get worse.",
          "A message passed along a line", COLLAPSE),
         ("In the study, what happened when AI text replaced the human text in each round?",
          "The AIs tended to get worse each round, a decline called model collapse.",
          "Photocopies of photocopies", COLLAPSE),
-        ("What should you do with the idea that AI can simply learn from AI?",
-         "It still matters: without it, AI fed on AI tends to get worse.",
+        ("What should you do if AI text is used to train an AI?",
+         "Keep real human data in the mix: replacing it with AI text tended to cause collapse, adding AI text alongside did not.",
          "The original is the anchor", COLLAPSE),
         ("What did the researchers try next?",
          "They kept the human originals in the mix and added the AI text alongside.",
@@ -29,7 +30,7 @@ CHAPTER = {
          "The anchor holds", COLLAPSE),
         ("Why might the next AI learn from AI-written text?",
          "Because about half of new English web articles are mostly written by AI, by one count.",
-         "Look at the web today", COLLAPSE),
+         "Look at the web today", GRAPHITE),
     ],
     "deeper": [
         ("What does model collapse mean?",
@@ -73,12 +74,13 @@ CHAPTER = {
             ),
         },
         {
-            "name": "A second study, a similar result",
+            "name": "A follow-up study, a similar result",
             "link": REPLICATION,
             "cards": ["c1", "c4", "d3", "d4"],
             "text": (
-                "A single study can be a fluke. Later work tested the same contrast in other settings.\n\n"
-                "A second group ran experiments on three kinds of tasks: estimating simple statistics, estimating "
+                "A follow-up by an overlapping team tested the same contrast in three other settings.\n\n"
+                "Several of its authors also wrote the first study, so it is not an independent replication. It was shown at a "
+                "workshop. The team ran experiments on three kinds of tasks: estimating simple statistics, estimating "
                 "distributions of data and fine-tuning a language model. They confirmed the first part of the story. "
                 "Replacing all the real data with successive generations of purely synthetic data suffered model collapse in "
                 "every setting studied.\n\n"

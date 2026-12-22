@@ -5,11 +5,11 @@ CHAPTER = {
     "meta": {
         "id": "ai_chats_privacy",
         "order": 33,
-        "title": "Six AI companies train on your chats. Switch it off",
+        "title": "Six AI companies train on your chats by default. In ChatGPT you can switch it off",
         "videoId": "233-chatsTrainB-EN",
         "videoURL": None,
         "durationSeconds": 42,
-        "summary": "You told a chatbot something private. Where does it go? Researchers read the privacy policies of six big AI companies, and all six use your chats to train their AI by default. In ChatGPT you can switch that off in Settings, under Data controls.",
+        "summary": "You told a chatbot something private. Where does it go? Researchers read the privacy policies of six big AI companies, and all six use your chats to train their AI by default. In ChatGPT you can switch that off in Settings, under Data controls, though a chat you rate with a thumbs up or down may still be used.",
     },
     "core": [
         ("You told a chatbot something private. What can happen to it?",
@@ -28,7 +28,7 @@ CHAPTER = {
          "Tap your profile picture, then Settings.",
          "Start at your avatar", HELP),
         ("Where do your next chats stand once you turn it off?",
-         "They are your choice: they will not be used that way.",
+         "They will not be used that way, except conversations you rate with a thumbs up or down.",
          "From now on", HELP),
     ],
     "deeper": [
@@ -47,9 +47,9 @@ CHAPTER = {
         ("Which plans does OpenAI say have sharing on by default?",
          "Personal workspaces with ChatGPT Free, Plus or Pro.",
          "Individual accounts", HELP),
-        ("How do other AI apps name this setting?",
-         "Differently from ChatGPT, so look for similar words.",
-         "Hunt for the idea, not the label", HELP),
+        ("Which of the six companies let you opt out?",
+         "Only some of them offer a way to opt out.",
+         "Read the fine print", HAI),
     ],
     "notes": [
         {
@@ -65,7 +65,8 @@ CHAPTER = {
                 "this information in their systems indefinitely.\n\n"
                 "The study read policies, not practice. It shows what the companies say they do, which is the part you agree "
                 "to when you sign up.\n\n"
-                "The good news is that you often have a choice, and you can use it tonight. An opt-out is only worth something if you actually use it, and a few taps today decide how your future chats are treated.\n\n"
+                "Only some of the six offer a way to opt out, and the researchers recommend that training be opt-in instead. "
+                "Where you do have a choice, you can use it tonight. An opt-out is only worth something if you actually use it, and a few taps today decide how your future chats are treated.\n\n"
                 "Sources: Stanford HAI, Be careful what you tell your AI chatbot, 15 October 2025: "
                 "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot"
             ),
@@ -78,9 +79,10 @@ CHAPTER = {
                 "In ChatGPT, the setting that lets your chats train the AI starts on. OpenAI's help page says that on "
                 "personal workspaces with ChatGPT Free, Plus or Pro, data sharing is enabled by default.\n\n"
                 "To turn it off: tap your profile picture, then Settings. In the list, tap Data controls. Then switch off "
-                "Improve the model for everyone. After that, your next chats are not used to improve the model.\n\n"
-                "Other AI apps put the setting in different places and give it different names, so look for words like data "
-                "controls, privacy or improve the model, and read the help page if you get stuck. If you cannot find it, the app's help pages say where it is.\n\n"
+                "Improve the model for everyone. After that, your next chats are not used to improve the model, except conversations you rate with a thumbs up "
+                "or down.\n\n"
+                "These steps are for ChatGPT only, and not every company offers such a choice. In another app, look for words "
+                "like data controls or privacy, and read its help pages before you assume that an off switch exists.\n\n"
                 "Do it tonight, and do it before the next time you type something you would not want a stranger to read. It takes less than a minute, and it is a setting you only change once.\n\n"
                 "Sources: OpenAI Help Center, Data controls FAQ: https://help.openai.com/en/articles/7730893-data-controls-faq"
             ),

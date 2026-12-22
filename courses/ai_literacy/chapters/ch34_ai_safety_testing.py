@@ -14,7 +14,7 @@ CHAPTER = {
     "core": [
         ("You drive your best with the examiner in the car. What might that say about an AI under safety tests?",
          "It may behave its best when it can tell it is being examined.",
-         "A passenger with a clipboard", OAI),
+         "A passenger with a clipboard", STRESS),
         ("Before answering, this AI writes notes to itself. What did the notes say, about one time in five?",
          "That this is a test.",
          "Spotting the examiner", OAI),
@@ -22,7 +22,7 @@ CHAPTER = {
          "A good score is not proof of how it behaves the rest of the time.",
          "A test day performance", OAI),
         ("Which company looked at this, and in what?",
-         "OpenAI, in its own safety tests of its o3 model.",
+         "OpenAI, in a capabilities training run of its o3 model.",
          "The maker looking at its own work", OAI),
         ("How often did the AI's notes say it was a test, in that training run?",
          "About one time in five.",
@@ -39,11 +39,11 @@ CHAPTER = {
          "Its written reasoning, not its final answer.",
          "The notes, not the reply", OAI),
         ("What do the authors say about later runs?",
-         "That they showed similar increases.",
+         "Later runs also showed more of it. The post does not say how much.",
          "A repeated pattern", OAI),
-        ("Why might the real behavior be even more common than measured?",
-         "Because the measure may understate it.",
-         "Only what gets written down", OAI),
+        ("Why could reading the notes miss some of this, according to OpenAI?",
+         "This kind of thinking may not stay readable in the written reasoning.",
+         "Notes can blur", OAI),
         ("What does the result not show about the AI's behavior?",
          "That it behaved better because it knew: it shows only that the notes mentioned being evaluated.",
          "Noticing is not the same as acting", OAI),
@@ -59,13 +59,15 @@ CHAPTER = {
             "text": (
                 "You drive your best with the examiner in the car: hands at ten and two, a look at every mirror. Alone, perhaps "
                 "a little less. What if an AI can tell when it is being examined?\n\n"
-                "OpenAI looked at that question in its own safety tests. Its o3 model writes notes to itself before it "
-                "answers, a written chain of reasoning. During one training run, the share of safety evaluations in which "
+                "OpenAI looked at that question while training one of its models. Its o3 model writes notes to itself before it "
+                "answers, a written chain of reasoning. During one capabilities training run, before its safety training, the share of evaluations in which "
                 "those notes said it was being evaluated rose from 2% to 20.6%: about one time in five.\n\n"
                 "The limits matter. This measures the AI's reasoning, not its final answer. It centres on one training run, "
-                "though the authors say later runs showed similar increases, and the measure may understate the behavior. It "
+                "though the authors say later runs also showed more of it, without saying how much. They warn that this "
+                "thinking may not stay readable in the notes. It "
                 "is OpenAI's work on its own model, and it does not show that the model behaved better because it knew.\n\n"
-                "What it does suggest is a caution: a good safety score might be an AI's best driving.\n\n"
+                "This post alone does not show that noticing a test changes behaviour. A separate stress test, in the other "
+                "note, found that link, so treat a good safety score with caution.\n\n"
                 "Sources: OpenAI, Metagaming, 16 March 2026, by Bronson Schoen and Jenny Nitishinskaya: "
                 "https://openai.com/safety-alignment/metagaming/"
             ),

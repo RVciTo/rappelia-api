@@ -438,3 +438,19 @@ normal with no win, 37 of 50 won by replacing the board), the boat race as the o
 vectors for flattery in two other AIs, no multiplier. Chapters 3, 4, 16 and 18 follow the B versions: Hervé's A or B pick
 on https://github.com/RVciTo/content-factory/issues/146 is open. If A is picked for one of them, restore that chapter file from `main` and rebuild:
 `git checkout main -- courses/ai_literacy/chapters/<file>.py`, then the build and both validators in HANDOFF.md.
+
+### Source check of 22 Dec 2026 (chapters 19 to 35)
+
+The 15 must-fix items and most minor ones of
+https://github.com/RVciTo/rappelia-api/pull/19#issuecomment-7937617362 are applied with the text and sources given there.
+Where a line above differs from the chapter files, the chapter files are the current text.
+
+- Our own tips (no study says them) carry `referenceLink: null`: card c2 of chapters 20, 21, 23, 25 to 28, 30 to 32 and 35, and
+  card c4 of chapter 23. Their notes call them our tip.
+- Chapter 19 menus: https://help.openai.com/en/articles/11909943-gpt-5-in-chatgpt and
+  https://support.claude.com/en/articles/10574485-using-extended-thinking, both read 22 Dec 2026. No Gemini menu step is stated.
+- Chapter 30, ChatGPT figure ("15 of its 134 incorrect citations"): Nieman Lab coverage,
+  https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/, as quoted by the
+  source check. CJR and Nieman Lab both answer 403 to scripts and were not reopened for this fix: confirm in a browser.
+- Not done (minor): an icml.cc link for chapter 24 d2; iProov's 11% source-check figure and the University of Florida video
+  figure in chapter 25.

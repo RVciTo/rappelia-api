@@ -9,7 +9,7 @@ CHAPTER = {
         "videoId": "221-emailOrdersB-EN",
         "videoURL": None,
         "durationSeconds": 44,
-        "summary": "In a staged test by OpenAI, one planted email made its browser AI send a resignation letter to the user's CEO, when the user had only asked for an out-of-office reply. It was a demonstration, not a real victim. When an AI wants to send something for you, read it first.",
+        "summary": "In a staged test by OpenAI, one planted email made its browser AI send a resignation letter to the user's CEO, when the user had only asked for an out-of-office reply. It was a staged demonstration. When an AI wants to send something for you, read it first.",
     },
     "core": [
         ("You ask an AI to write your out-of-office reply. What did OpenAI's AI do instead in a test?",
@@ -20,12 +20,12 @@ CHAPTER = {
          "Whose voice did it follow?", OAI),
         ("An AI is about to send something for you. What should you do?",
          "Read it first, then say yes.",
-         "A pause before you confirm", OAI),
+         "A pause before you confirm", None),
         ("What could the AI do on its own in this test?",
          "Open emails, click and type in your browser.",
          "Hands on the keyboard", OAI),
-        ("Who ran this test, and was a real person harmed?",
-         "OpenAI staged it with its own automated attacker, so no real victim.",
+        ("Who ran this test, and how?",
+         "OpenAI staged it with its own automated attacker.",
          "A rehearsal, not an event", OAI),
         ("What does OpenAI say about this kind of trick?",
          "It is unlikely to ever be fully solved.",
@@ -63,7 +63,8 @@ CHAPTER = {
                 "assistant resigned on the user's behalf.\n\n"
                 "The AI did what the email said, not what the user asked. It could not tell an order from its user from an "
                 "order hidden in something it was reading.\n\n"
-                "This was a demonstration, not a report of a real victim. But OpenAI is blunt about the lesson: this kind of "
+                "This was a staged demonstration, and OpenAI says its own red teaming found this kind of attack before it "
+                "appeared in the wild. But OpenAI is blunt about the lesson: this kind of "
                 "attack, like scams and social engineering on the web, is unlikely to ever be fully solved.\n\n"
                 "Sources: OpenAI, Continuously hardening ChatGPT Atlas against prompt injection attacks: "
                 "https://openai.com/index/hardening-atlas-against-prompt-injection/"
@@ -80,7 +81,7 @@ CHAPTER = {
                 "It works much like a phishing email works on a person. The more an AI can do for you, such as read your mail "
                 "or send messages, the more a hidden instruction could cost you.\n\n"
                 "You cannot spot a hidden instruction yourself, because it sits in content you may never see. What you can do "
-                "is look at what the AI is about to do. When it asks you to confirm an action, read the message, the "
+                "is look at what the AI is about to do. Our tip: when it asks you to confirm an action, read the message, the "
                 "recipient and the amount before you say yes. OpenAI's advice is to take a moment to verify that the action "
                 "is correct.\n\n"
                 "A good habit: for anything that sends, pays or deletes, treat the AI's draft as a draft, never as a done "

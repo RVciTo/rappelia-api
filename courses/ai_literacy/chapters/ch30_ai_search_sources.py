@@ -1,3 +1,4 @@
+NIEMAN = "https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/"
 CJR = "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php"
 EBU = "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste"
 
@@ -20,7 +21,7 @@ CHAPTER = {
          "Trace a sentence home", CJR),
         ("An AI gives you a link for a line of text. What should you do?",
          "Open the link and search the page for the line. If it is not there, don't use it.",
-         "Use your browser's find tool", CJR),
+         "Use your browser's find tool", None),
         ("How often did the tools get it wrong, taken together?",
          "More than 60% of the time.",
          "More misses than hits", CJR),
@@ -41,9 +42,9 @@ CHAPTER = {
         ("What did the test measure?",
          "Whether tools could attribute a passage to its source, not whether the facts were right.",
          "Credit, not truth", CJR),
-        ("How did ChatGPT behave when it was unsure?",
-         "It signalled low confidence in 15 of 200 responses and never declined.",
-         "A reluctant admission", CJR),
+        ("How often did ChatGPT hedge when its citation was wrong?",
+         "It used hedging language in only 15 of its 134 incorrect citations.",
+         "A reluctant admission", NIEMAN),
         ("What did a later study by public broadcasters in eighteen countries find about AI answers?",
          "31% of responses showed serious sourcing problems.",
          "A bigger test across borders", EBU),
@@ -59,14 +60,15 @@ CHAPTER = {
                 "Researchers at the Tow Center, part of Columbia's journalism school, gave eight AI search tools excerpts of "
                 "real news articles and asked each one for the headline, the original publisher, the publication date and the "
                 "link. Together, the tools gave incorrect answers to more than 60% of the queries. Most of them were more "
-                "likely to give a wrong answer than to admit a limit. ChatGPT, for instance, signalled low confidence in 15 of "
-                "200 responses and never declined to answer.\n\n"
+                "likely to give a wrong answer than to admit a limit. ChatGPT, for instance, used hedging language in only 15 "
+                "of its 134 incorrect citations.\n\n"
                 "The test checks attribution, not whether the facts are right. And it dates from early in that year, when the "
                 "tools were different from today's. But the weakness it exposes, a confident answer that is wrong, has not "
                 "gone away, and a source you have not opened is a source you have not checked. The same weakness can hit "
                 "any tool that sounds sure of itself.\n\n"
                 "Sources: Columbia Journalism Review, Tow Center, AI search has a citation problem, March 2025: "
-                "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php"
+                "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php. "
+                "Nieman Lab, for the ChatGPT figure: https://www.niemanlab.org/2025/03/ai-search-engines-fail-to-produce-accurate-citations-in-over-60-of-tests/"
             ),
         },
         {
@@ -74,7 +76,7 @@ CHAPTER = {
             "link": EBU,
             "cards": ["c2", "d4", "c0"],
             "text": (
-                "The fix is quick. When an AI gives you a source for a quote or a fact, do not stop at the link. Open it, then "
+                "The fix is quick, and it is our tip. When an AI gives you a source for a quote or a fact, do not stop at the link. Open it, then "
                 "search the page for the words you were given. Use your browser's find function and paste a distinctive phrase.\n\n"
                 "If the words are on the page, you have your source. If they are not, the AI may have named the wrong article, "
                 "or even invented the link. Don't use the quote until you have found it somewhere you can see it.\n\n"

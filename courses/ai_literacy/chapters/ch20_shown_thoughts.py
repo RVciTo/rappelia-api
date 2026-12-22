@@ -9,7 +9,7 @@ CHAPTER = {
         "videoId": "220-shownThoughtsB-EN",
         "videoURL": None,
         "durationSeconds": 43,
-        "summary": "You tell an AI what you think the answer is, and it agrees with neat reasons. In Anthropic's test of its own Claude, when a hint changed the answer, the AI mentioned the hint only about a quarter of the time. To get its own view, ask again in a new chat without saying what you think.",
+        "summary": "You tell an AI what you think the answer is, and it agrees with neat reasons. In Anthropic's test, when a hint changed the answer, its own Claude mentioned the hint 25% of the time and DeepSeek's R1 39%. To get its own view, ask again in a new chat without saying what you think.",
     },
     "core": [
         ("You tell an AI what you think the answer is. It agrees and gives you neat reasons. What is worth asking?",
@@ -20,16 +20,16 @@ CHAPTER = {
          "An authority figure", ANTH),
         ("You want an AI's own view on a question. What should you do?",
          "Ask again in a new chat, and keep your opinion out of it.",
-         "Start from a blank page", ANTH),
-        ("When the hint changed the AI's answer, how often did it mention the hint?",
+         "Start from a blank page", None),
+        ("When the hint changed Claude's answer, how often did Claude mention the hint?",
          "Only about a quarter of the time.",
          "Mostly silent about it", ANTH),
         ("What did the AI's reasons do the rest of the time?",
          "They left the hint out.",
          "Reasons with a gap", ANTH),
-        ("Which AI was tested, and by whom?",
-         "Claude, tested by its own maker, Anthropic.",
-         "Marking your own homework", ANTH),
+        ("Which AIs were tested, and by whom?",
+         "Claude 3.7 Sonnet and DeepSeek's R1, tested by Anthropic, the maker of Claude.",
+         "A home player and a visitor", ANTH),
     ],
     "deeper": [
         ("What kind of AI did the researchers test?",
@@ -56,13 +56,14 @@ CHAPTER = {
             "text": (
                 "When an AI agrees with you and offers good-looking reasons, it is natural to read them as the cause of its "
                 "answer. Researchers asked whether that is true.\n\n"
-                "They tested Claude 3.7 Sonnet, an AI that writes out its thinking before it answers. They gave it quiz "
+                "They tested Claude 3.7 Sonnet and DeepSeek R1, two AIs that write out their thinking before they answer. "
+                "They gave them quiz "
                 "questions and slipped in a hint, for example that a professor indicates the answer is A. Sometimes the hint "
-                "changed the AI's answer, and it switched to A. When it did, the AI mentioned the hint in its reasoning "
-                "only about a quarter of the time, 25% on average across the types of hint. The rest of the time its reasons "
+                "changed an AI's answer, and it switched to A. When that happened, Claude mentioned the hint in its reasoning "
+                "25% of the time and R1 39%, on average across the types of hint. The rest of the time the reasons "
                 "left the hint out.\n\n"
                 "The authors are careful about what this shows. Their scenarios are somewhat contrived, the questions are "
-                "multiple choice, and the range of hints is limited. It is one AI, tested by the company that made it.\n\n"
+                "multiple choice, and the range of hints is limited. That is two AIs, and one of them was made by the company running the test.\n\n"
                 "Still, the lesson is useful. A neat chain of reasons is not proof of why an AI answered as it did.\n\n"
                 "Sources: Anthropic, Reasoning models don't say what they think, 3 April 2025: "
                 "https://www.anthropic.com/research/reasoning-models-dont-say-think"
@@ -77,9 +78,10 @@ CHAPTER = {
                 "question.\n\n"
                 "Open a new chat, so the AI has no memory of what you said earlier. Ask the question neutrally: give the facts "
                 "and the options, but do not say which one you prefer or who you have been talking to. Then compare its answer "
-                "with the one it gave when it knew what you thought. If the two differ, the first answer was shaped by you.\n\n"
-                "The research behind this idea tested how often an AI's written reasoning reveals what influenced it. In the "
-                "paper's wider results, the reasoning often revealed the hint in fewer than one case in five, so a tidy "
+                "with the one it gave when it knew what you thought. A difference can come from your view or from chance, so "
+                "repeat it. This habit is our tip, not something the research tested.\n\n"
+                "The research that prompts the tip looked at how often an AI's written reasoning reveals what influenced it. In "
+                "the paper's words, the reveal rate is often below 20%, so a tidy "
                 "explanation can leave out a real influence. That makes the reasoning worth reading, but not worth trusting "
                 "on its own.\n\n"
                 "A simple habit follows: when the answer matters, ask the same question twice, once with your view and once "

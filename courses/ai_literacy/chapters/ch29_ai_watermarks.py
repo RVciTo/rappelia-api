@@ -56,7 +56,8 @@ CHAPTER = {
             "text": (
                 "You run a text through an AI checker and it reports no hidden mark. So a person wrote it, right? Not so fast.\n\n"
                 "Google puts an invisible watermark, called SynthID, in text that its own AI tools write. Its checker is built "
-                "to look for that one mark, and its detector portal scans text that was created using Google's AI tools. "
+                "to look for that one mark, and the detector portal it announced in May for early testers scans text that was created using Google's AI "
+                "tools. Google itself says SynthID is not a silver bullet. "
                 "Text written by another company's AI may carry no mark at all, so it can come up clean.\n\n"
                 "The result you get from such a checker is therefore one-sided. A mark found points to a text from "
                 "Google's AI tools. No mark found proves nothing, because it fits a text written by a person, a text "

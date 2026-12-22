@@ -20,13 +20,13 @@ CHAPTER = {
          "Weather forecasts also miss", GRAPHITE),
         ("What can you do about a doubtful article?",
          "Copy the name at the top and search for it. If there is no trail, find a second article first.",
-         "Start with the byline", GRAPHITE),
+         "Start with the byline", None),
         ("How many articles did the study check?",
-         "About 55,400 English articles.",
-         "A big sample", GRAPHITE),
-        ("What do you have that is better than a detector?",
-         "The name at the top of the article. Search for it.",
-         "Look at the top of the page", GRAPHITE),
+         "A random sample of 55,400 web addresses, filtered to English article pages. The final count is not given.",
+         "A large haul", GRAPHITE),
+        ("What is a quick extra check on a doubtful article?",
+         "Search for the name at the top. This is our tip, a quick check and not proof.",
+         "Look at the top of the page", None),
         ("How has the AI-written share moved in the last year or so?",
          "It has stayed near 50%, not climbing.",
          "A plateau", GRAPHITE),
@@ -57,10 +57,10 @@ CHAPTER = {
             "link": GRAPHITE,
             "cards": ["c0", "c1", "c3", "c5", "d0", "d2", "d3", "d4", "d5"],
             "text": (
-                "You read an article online and wonder whether a person wrote it. A study by the company Graphite looked at "
+                "You read an article online and wonder whether a person wrote it. A study by Graphite, an SEO agency, looked at "
                 "exactly that.\n\n"
-                "It sampled about 55,400 English-language article pages, published over a period of several years, and "
-                "ran three AI detectors on each. Of the newest articles, about half were judged to be primarily AI-generated: "
+                "It drew a random sample of 55,400 web addresses, filtered them to English article pages published over several "
+                "years (the final count is not given), and ran three AI detectors on each. Of the newest articles, about half were judged to be primarily AI-generated: "
                 "49.9% in the latest quarter measured, which is close to the human-written share. The proportion has "
                 "stayed near 50% for the last five quarters, so it is not still climbing.\n\n"
                 "The count has limits. It comes from AI detectors, which guess who wrote a text, and there is considerable "
@@ -73,12 +73,12 @@ CHAPTER = {
             ),
         },
         {
-            "name": "Better than a detector: the name at the top",
+            "name": "A quick extra check: the name at the top",
             "link": CRAWL,
             "cards": ["c2", "c4", "d1"],
             "text": (
-                "A detector gives a guess. You can do something better in less than a minute.\n\n"
-                "Look at the name at the top of the article. Copy it and search for it. A real writer usually leaves a trail: "
+                "A detector gives a guess. You can add a quick check of your own. This is our tip, not something the study tested.\n\n"
+                "Look at the name at the top of the article. Copy it and search for it. It is an extra check, not proof. A real writer usually leaves a trail: "
                 "other articles, a profile, a page on the outlet's own site. If you find the trail, you know where to place "
                 "the article. If you find nothing, that is a warning, not a verdict.\n\n"
                 "When there is no trail, look for a second article on the same subject from a source you can place, and "

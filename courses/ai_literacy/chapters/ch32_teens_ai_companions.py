@@ -9,7 +9,7 @@ CHAPTER = {
         "videoId": "232-talkAboutItB-EN",
         "videoURL": None,
         "durationSeconds": 39,
-        "summary": "It's midnight and your teenager's phone is still glowing. In one US survey, nearly three in four teens had used an AI companion, an AI you can chat with like a friend. That doesn't mean something is wrong, but it is easier to talk about before there is a problem: ask which AI they talk to, and listen.",
+        "summary": "It's midnight and your teenager's phone is still glowing. In one US survey, nearly three in four teens had used an AI companion, an AI you can chat with like a friend. That figure shows use, not harm, yet the group behind the survey recommends that no one under 18 use AI companions. It is easier to talk about before there is a problem: ask which AI they talk to, and listen.",
     },
     "core": [
         ("It's midnight and your teenager's phone is glowing. Who might they be texting?",
@@ -20,13 +20,13 @@ CHAPTER = {
          "A conversation partner made of code", PRESS),
         ("What can you do as a parent to start the conversation?",
          "Skip the lecture. Ask which AI they talk to, and listen.",
-         "Curiosity first", PRESS),
+         "Curiosity first", None),
         ("In one US survey, how many teens had used an AI companion?",
          "Nearly three in four.",
          "A large group", PRESS),
-        ("What does using an AI companion say about a teenager?",
-         "It does not mean something is wrong.",
-         "A fact, not a verdict", PRESS),
+        ("What does the group behind the survey recommend about AI companions?",
+         "That no one under 18 use them. Its usage figure shows use, not harm.",
+         "Think of an age limit", PRESS),
         ("When is it easiest to talk about it?",
          "Early, before there is a problem.",
          "Before the storm", PRESS),
@@ -63,7 +63,9 @@ CHAPTER = {
                 "nearly three in four.\n\n"
                 "The number says what teens do, not what happens to them. The survey counts digital friends or characters "
                 "you can text or talk with, and general chatbots used that way. It measures answers about use, not harm. "
-                "Using one does not mean something is wrong.\n\n"
+                "Common Sense Media, which ran the survey, recommends that no one under 18 use AI companions. It calls the "
+                "risks real and serious, and about a third of teens who use companions said that something a companion "
+                "had said or done made them uncomfortable.\n\n"
                 "What the number does tell you is that the question is worth asking. A conversation is easier to have before "
                 "a problem than after one, so it is worth starting early, "
                 "and starting gently, with a question and not an accusation.\n\n"
@@ -78,7 +80,7 @@ CHAPTER = {
             "text": (
                 "Knowing that many teens use AI companions is not the same as knowing how your own teenager does. The way to "
                 "find out is to ask.\n\n"
-                "Skip the lecture. Pick a calm moment, such as dinner the next day, and ask which AI they talk to. Then "
+                "Our tip: skip the lecture. Pick a calm moment, such as dinner the next day, and ask which AI they talk to. Then "
                 "listen. Let them explain what they use it for before you offer any opinion. A teenager who feels judged "
                 "stops talking, and then you know less than before.\n\n"
                 "The survey behind the figure gives you some background. Its full report, Talk, Trust and Trade-offs, looks at "

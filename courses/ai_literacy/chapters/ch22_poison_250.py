@@ -5,11 +5,11 @@ CHAPTER = {
     "meta": {
         "id": "poison_250",
         "order": 22,
-        "title": "250 bad pages can spoil an AI, big or small",
+        "title": "250 bad pages were enough to plant a trick in AIs of every size tested",
         "videoId": "222-poison250B-EN",
         "videoURL": None,
         "durationSeconds": 43,
-        "summary": "An AI learns from millions of pages. In a test, researchers hid just 250 bad pages in what AIs learn from, and every size of AI they tried picked up a hidden trick: after a secret word, write nonsense. Being big is no proof an AI is safe.",
+        "summary": "An AI learns from millions of pages. In a test, researchers hid just 250 bad pages in what AIs learn from, and every size of AI they tried picked up a hidden trick: after a secret word, write nonsense. Size alone did not protect the models tested.",
     },
     "core": [
         ("An AI reads millions of pages. How many bad pages did researchers need to spoil it?",
@@ -19,8 +19,8 @@ CHAPTER = {
          "See a secret word, write nonsense.",
          "A hidden trigger", ANTH),
         ("What should you take from this about big AIs?",
-         "Being big is no proof an AI is safe.",
-         "Size is not a shield", ANTH),
+         "Size alone did not protect the models tested, from 600 million to 13 billion parameters.",
+         "Scale was not a shield", ANTH),
         ("How many bad pages did it take for an AI that had read twenty times more?",
          "Still about 250: it worked on small AIs and on one that had read about twenty times more.",
          "Same weak spot", ANTH),
@@ -63,7 +63,7 @@ CHAPTER = {
                 "The authors add two limits. This backdoor was narrow, because it only made the AI produce gibberish, and it is "
                 "unlikely to pose significant risks in the most advanced AIs. And it remains unclear how far the trend holds as "
                 "AIs keep growing.\n\n"
-                "What the study does show is that size alone is no proof of safety.\n\n"
+                "What the study does show is that size alone did not protect the models tested.\n\n"
                 "Sources: Anthropic, A small number of samples can poison LLMs of any size, 9 October 2025: "
                 "https://www.anthropic.com/research/small-samples-poison"
             ),

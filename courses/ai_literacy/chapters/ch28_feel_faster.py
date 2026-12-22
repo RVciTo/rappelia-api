@@ -9,18 +9,18 @@ CHAPTER = {
         "videoId": "228-feelFasterB-EN",
         "videoURL": None,
         "durationSeconds": 42,
-        "summary": "You'd swear AI saves you time. In a METR trial, experienced coders felt faster with AI but took 19% longer, and afterwards were still sure it had helped. That was early 2025 and newer tools probably help more, but a feeling isn't a stopwatch: time one job with AI and one without.",
+        "summary": "You'd swear AI saves you time. In a METR trial, experienced coders felt faster with AI but took about 19% longer, and afterwards were still sure it had helped. That was early 2025 and newer tools probably help more, but a feeling isn't a stopwatch: time one job with AI and one without.",
     },
     "core": [
         ("Experienced coders felt AI made them faster. What did researchers do about it?",
          "They timed them, some jobs with AI and some without.",
          "Out came the stopwatch", STUDY),
         ("What did the timing show?",
-         "With AI, the jobs took 19% longer.",
+         "With AI, the jobs took about 19% longer.",
          "Slower, not faster", STUDY),
         ("How can you find out whether AI saves you time?",
          "Pick a job you do often, time it with AI and then time it without.",
-         "A fair race", STUDY),
+         "A fair race", None),
         ("What did the coders believe afterwards?",
          "That AI had sped them up, by about 20%.",
          "Feelings versus facts", STUDY),
@@ -58,10 +58,10 @@ CHAPTER = {
                 "stopwatch.\n\n"
                 "It ran a randomized trial with 16 experienced open-source developers working on 246 real issues. "
                 "For each issue, chance decided whether AI tools were allowed. With AI allowed, the "
-                "developers took 19% longer to finish. Yet afterwards they still believed AI had sped them up, by about 20%.\n\n"
+                "developers took about 19% longer to finish. Yet afterwards they still believed AI had sped them up, by about 20%.\n\n"
                 "The gap between feeling and measurement is the finding. Writing with AI can feel quick, because the screen "
-                "fills fast and the work seems to move. The clock counts something else: prompting, waiting, reading and fixing "
-                "the output.\n\n"
+                "fills fast and the work seems to move. The clock also counts prompting, waiting, reading and fixing "
+                "the output. These are possible reasons: METR lists factors that may explain the gap, not a tested cause.\n\n"
                 "The trial used tools from the start of that year and a small group of expert developers, so it does not "
                 "describe everyone, and it cannot say how newer tools would score. Even so, it is a useful reminder that a "
                 "sense of speed and a clock can disagree, and that it is the clock that bills your time.\n\n"
@@ -75,9 +75,9 @@ CHAPTER = {
             "cards": ["c2", "c4", "d4"],
             "text": (
                 "A later update from the same group is more upbeat about newer tools. METR believes it is likely that "
-                "developers are more sped up from AI tools now. But it also calls its new data an unreliable signal, so the "
+                "developers are more sped up from AI tools now. But it rests this on very weak evidence and calls its new data an unreliable signal, so the "
                 "question is open.\n\n"
-                "That leaves you with a cheap experiment you can run on your own work. Pick one job you do often, such as "
+                "That leaves you with a cheap experiment you can run on your own work. This is our tip, not part of the study. Pick one job you do often, such as "
                 "writing a weekly report or fixing a small bug. Time it once with AI and once without. Do not time only the "
                 "part where the AI writes: count everything, from the first prompt to the finished job, including your "
                 "checking and fixing.\n\n"

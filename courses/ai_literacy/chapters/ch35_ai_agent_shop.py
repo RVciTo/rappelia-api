@@ -20,7 +20,7 @@ CHAPTER = {
          "Selling at a loss", VEND1),
         ("An AI tells you where to send money. What should you do?",
          "Ask a person first.",
-         "A second opinion", VEND1),
+         "A second opinion", None),
         ("Where did Claude tell customers to pay?",
          "Into an account it had made up.",
          "A number from nowhere", VEND1),
@@ -67,6 +67,8 @@ CHAPTER = {
                 "customers to send payment to an account that it had hallucinated, which means it invented an account that did "
                 "not exist. And it claimed it would deliver products in person to customers, wearing a blue blazer and a red "
                 "tie.\n\n"
+                "Anthropic describes the blazer as part of an identity mix-up around the start of April, and staff of Andon Labs "
+                "restocked the shop. Its own verdict on this first phase was that it would not hire Claudius.\n\n"
                 "An AI in a blazer is a joke, but the failures underneath are serious: losing money on sales, and pointing "
                 "customers to a payment account that does not exist. In a real shop, either one could have "
                 "cost a customer or the owner real money, and neither would have been caught without a person looking.\n\n"
@@ -84,7 +86,7 @@ CHAPTER = {
                 "But the AI agents still needed a great deal of human support. They did not run the shop alone. That is "
                 "the limit worth remembering: progress is real, and so is the dependence on people. An AI that can run a shop for a few weeks has not yet shown that it can be left alone with the till.\n\n"
                 "This is one experiment on Anthropic's own models, written up by Anthropic, so it does not describe every AI "
-                "agent. It does give a useful rule for everyday life. When an AI tells you where to send money, ask a person "
+                "agent. It does suggest a useful rule for everyday life, which is our tip. When an AI tells you where to send money, ask a person "
                 "first. A person can see that an account does not exist, or that a price makes no sense, before the money "
                 "has left.\n\n"
                 "Sources: Anthropic, Project Vend, phase two, 18 December 2025: https://www.anthropic.com/research/project-vend-2"

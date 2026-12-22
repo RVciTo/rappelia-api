@@ -20,7 +20,7 @@ CHAPTER = {
          "A tiny sliver", IPROOV),
         ("A video arrives and you want to share it. What should you do first?",
          "Find out who posted it, and don't pass it on if you don't know the name.",
-         "Trace it to a source", IPROOV),
+         "Trace it to a source", None),
         ("What did the test ask people to do?",
          "Look for fakes among real and fake photos and videos.",
          "Spot the odd ones out", IPROOV),
@@ -75,7 +75,7 @@ CHAPTER = {
             "cards": ["c2", "c5", "d4"],
             "text": (
                 "If your eyes can be fooled, check something else: where the clip came from.\n\n"
-                "Before you share a video, find out who posted it first. Look for a name you know, an outlet you trust or "
+                "Our tip: before you share a video, find out who posted it first. Look for a name you know, an outlet you trust or "
                 "a post you can trace back. Ask the person who sent it where it came from. If nobody can say, do not pass "
                 "it on. A fake spreads when each person trusts the face and skips the source.\n\n"
                 "Other research shows that the picture is mixed. A separate study at the University of Florida found that AI "

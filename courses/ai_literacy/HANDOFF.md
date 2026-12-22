@@ -4,7 +4,11 @@ Order: https://github.com/RVciTo/rappelia-api/issues/11 (Hervé, 15 Dec 2026).
 Branch `feat/11-ai-literacy-course`. The PR is the deck's preview: **never merge it**
 before Hervé validates the public words (merging `main` publishes to every user).
 
-## State (refreshed 18 Dec 2026)
+## State (refreshed 22 Dec 2026)
+
+The source check of 22 Dec 2026 is applied to chapters 19 to 35 (SOURCES.md, last section). `build.py` writes
+`sample_decks.json` only: copy the deck into `sample_decks_v2.json`, keeping its `minAppVersion`. Some chapter titles now
+differ from their video titles (22, 27, 31, 33).
 
 Chapters 19 to 35 (English) are built from the B scripts of content-factory `main` at `590d655468ac206ad03e4799cd4884d5c2ada1e5`
 (https://github.com/RVciTo/Rappelia/issues/266). Chapters 1 to 18: content-factory `1fa007d`, with 3, 4, 6, 10, 11, 16 and 18
