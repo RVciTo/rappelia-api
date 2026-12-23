@@ -15,7 +15,7 @@ CHAPTER = {
     "core": [
         ('Your phone rings. It is your sister, crying, and she needs money now. What might be going on?',
          'It is her voice copied by AI, not her.',
-         'A familiar sound, a stranger', REPORT),
+         'Think about what AI can copy', REPORT),
         ('How much did victims tell the FBI they lost to fake calls for help in a single year?',
          'Over 5 million dollars.',
          'A big round figure in US money', REPORT),
@@ -30,10 +30,10 @@ CHAPTER = {
          'Dial them yourself', PSA24),
         ('The caller says there is no time to call back. What does that pressure tell you?',
          'Speed is part of the scam: the caller wants you to act before you think.',
-         'Rushing you is the trick', REPORT),
+         'Think about why scammers hurry', REPORT),
         ("A caller with your brother's voice knows the name of his school. Why is that not proof?",
          'A voice can be copied by AI, so only your family word or a call back settles it.',
-         'What a stranger cannot know', PSA24),
+         'Think about your checks', PSA24),
     ],
     "deeper": [
         ('What does the FBI call this kind of scam?',
@@ -47,7 +47,7 @@ CHAPTER = {
          'Think of fake government figures', PSA25),
         ('Why might the real total of losses differ from the reported figure?',
          'The figure counts only what victims reported.',
-         'Silence hides cases', REPORT),
+         'Think about unreported cases', REPORT),
     ],
     "notes": [
         {

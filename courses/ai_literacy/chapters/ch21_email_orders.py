@@ -17,33 +17,33 @@ CHAPTER = {
          'Not the message you wanted', OAI),
         ('Why did it do that?',
          'An email it read told it to, and it obeyed that email, not the user.',
-         'Whose voice did it follow?', OAI),
+         'Think about the planted message', OAI),
         ('An AI wants to send something for you. What should you do?',
          'Read it first, then say yes.',
          'Pause before you confirm', None),
         ('What could the AI do on its own in this test?',
          'Open emails, click and type in your browser.',
-         'It works like a pair of hands', OAI),
+         'Think about what a person does at a computer', OAI),
         ('Who ran this test, and how?',
          'OpenAI staged it, with its own automated attacker.',
          'A rehearsal, not a real event', OAI),
         ('What does OpenAI say about this kind of trick?',
          'It may never be fully solved.',
          'Think of scams on the web', OAI),
-        ('A new tool offers an AI that reads your inbox and replies for you. What question does this story raise?',
-         'What it will do if an email holds a hidden order, and whether it asks you before it sends.',
-         'Think of the trap in the inbox', UNDER),
+        ('A new tool offers an AI that reads your inbox and replies for you. What is the first thing to find out about it?',
+         'Whether it asks you before it sends anything.',
+         'Think about the confirm step', UNDER),
     ],
     "deeper": [
         ('What is this trick called?',
          'Prompt injection: an order hidden in something the AI reads.',
-         'A message in disguise', UNDER),
+         'A security term', UNDER),
         ('Why did the AI follow the order in the email?',
          "It could not tell its user's order from an order inside something it was reading.",
-         'Mixed-up voices', OAI),
+         'Think about who gave which instruction', OAI),
         ('Why does a hidden order cost more when an AI can do more for you?',
          'Because an AI that can send messages or read mail can act on the trick for you.',
-         'More power, bigger mistakes', UNDER),
+         'Think about what the AI is allowed to do', UNDER),
     ],
     "notes": [
         {
@@ -65,7 +65,7 @@ CHAPTER = {
             "text": (
                 'When an AI wants to send something for you, read it first. Then say yes.\n\n'
                 'The trick has a name, prompt injection: an order hidden inside ordinary content, such as a web page, a document or an email. It is meant to make the AI do something you did not ask for. It works much like a fake email that fools a person.\n\n'
-                "The more an AI can do for you, such as read your mail or send messages, the more a hidden order could cost you. So when a tool offers to handle your inbox, the question is what it does when an email holds a hidden order, and whether it asks you before it sends. You may never see the order, but you can see what the AI is about to do. OpenAI's advice, when an AI asks you to confirm an action, is to take a moment to verify that it is correct. Our tip: treat anything that sends, pays or deletes as a draft until you have read it.\n\n"
+                "The more an AI can do for you, such as read your mail or send messages, the more a hidden order could cost you. So when a tool offers to handle your inbox, the first thing to find out is whether it asks you before it sends anything. You may never see the order, but you can see what the AI is about to do. OpenAI's advice, when an AI asks you to confirm an action, is to take a moment to verify that it is correct. Our tip: treat anything that sends, pays or deletes as a draft until you have read it.\n\n"
                 'One caveat: reading first lowers the risk, but it cannot remove it.\n\n'
                 'Sources: OpenAI, Understanding prompt injections, a frontier security challenge: https://openai.com/index/prompt-injections/'
             ),
