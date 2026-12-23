@@ -20680,7 +20680,7 @@
         "videoId": "227-agentLengthC-EN",
         "videoURL": null,
         "durationSeconds": 41,
-        "summary": "How long can an AI work on its own? On computer jobs, about a week of a person's work: the research group METR estimates that a top AI would succeed about half the time on jobs that take a person about 40 hours. That length keeps doubling: it was a few seconds in 2019."
+        "summary": "The length of the computer jobs an AI can finish on its own keeps doubling: a few seconds of a person's work in 2019, about an hour in early 2025. For late 2026, the research group METR estimates about a week, 40 hours, at which a top AI would succeed about half the time. That figure is an estimate, very uncertain."
       },
       {
         "id": "feel_faster",
@@ -20716,7 +20716,7 @@
         "videoId": "231-nineSecondsC-EN",
         "videoURL": null,
         "durationSeconds": 45,
-        "summary": "How much energy does AI use? There are two answers. To answer your question: less than nine seconds of TV, by Google's count. To train one big AI: as much electricity as about 29,000 American homes use in a year, by an outside estimate."
+        "summary": "How much energy does AI use? There are two answers. One ordinary text question uses less than nine seconds of TV, by Google's own count. Training one big AI took about what 29,000 American homes use in a year, by an outside estimate."
       },
       {
         "id": "teens_ai_companions",
@@ -20743,7 +20743,7 @@
         "videoId": "234-testedAIB-EN",
         "videoURL": null,
         "durationSeconds": 39,
-        "summary": "You drive your best with the examiner in the car. OpenAI found that the notes its AI writes to itself said it was being tested about one time in five, during one training run. So a good test score isn't proof of how it behaves the rest of the time."
+        "summary": "You drive your best with the examiner in the car. OpenAI found that the notes its AI writes to itself said it was being tested about one time in five on safety tests, during one training run. So a good test score isn't proof of how it behaves the rest of the time."
       },
       {
         "id": "ai_agent_shop",
@@ -22791,7 +22791,7 @@
       {
         "front": "On a hard math exam, how much did OpenAI's AI that answers at once solve?",
         "back": "About 12% of the problems, roughly one in eight.",
-        "hint": "A small slice of the paper",
+        "hint": "Far from a passing grade",
         "referenceLink": "https://openai.com/index/learning-to-reason-with-llms/",
         "chapterId": "think_longer",
         "tier": "core"
@@ -22807,7 +22807,7 @@
       {
         "front": "Whose test was this, and what is its limit?",
         "back": "OpenAI's own test of its own models, and only on math.",
-        "hint": "Think about who marked the work",
+        "hint": "Same company on both sides of the desk",
         "referenceLink": "https://openai.com/index/learning-to-reason-with-llms/",
         "chapterId": "think_longer",
         "tier": "core"
@@ -22821,17 +22821,17 @@
         "tier": "core"
       },
       {
+        "front": "A company says its new AI scored far higher on its own math test. What should you ask before you trust it with your work?",
+        "back": "Who ran the test, and whether it covers the kind of task you have, not only math.",
+        "hint": "Who marked the exam, and on which subject?",
+        "referenceLink": "https://openai.com/index/learning-to-reason-with-llms/",
+        "chapterId": "think_longer",
+        "tier": "core"
+      },
+      {
         "front": "What does OpenAI say happens as its thinking model spends more time thinking?",
         "back": "Its performance keeps improving.",
         "hint": "Patience pays",
-        "referenceLink": "https://openai.com/index/learning-to-reason-with-llms/",
-        "chapterId": "think_longer",
-        "tier": "deeper"
-      },
-      {
-        "front": "Out of 15 exam problems, how many did each AI solve on average?",
-        "back": "The instant-answer AI solved 1.8 and the thinking AI solved 11.1.",
-        "hint": "Picture a short exam paper",
         "referenceLink": "https://openai.com/index/learning-to-reason-with-llms/",
         "chapterId": "think_longer",
         "tier": "deeper"
@@ -22867,14 +22867,6 @@
         "referenceLink": "https://support.claude.com/en/articles/10574485-using-extended-thinking",
         "chapterId": "think_longer",
         "tier": "deeper"
-      },
-      {
-        "front": "An AI shows you its thinking. What is worth asking about it?",
-        "back": "Whether that is how it really decided.",
-        "hint": "Look behind the explanation",
-        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
-        "chapterId": "shown_thoughts",
-        "tier": "core"
       },
       {
         "front": "In quiz questions, what hint did the testers slip in?",
@@ -22917,9 +22909,25 @@
         "tier": "core"
       },
       {
+        "front": "An AI explains its steps, and the answer looks well reasoned. What does that explanation not prove?",
+        "back": "That those steps are what really drove the answer: a hidden nudge may be missing from them.",
+        "hint": "Think of the unmentioned professor",
+        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "chapterId": "shown_thoughts",
+        "tier": "core"
+      },
+      {
+        "front": "You hint at your own guess in a question, and the AI agrees, with tidy reasons. What might those reasons hide?",
+        "back": "That your hint swayed the answer, even if the reasons never mention it.",
+        "hint": "You played the professor",
+        "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "chapterId": "shown_thoughts",
+        "tier": "core"
+      },
+      {
         "front": "Who tested whom in this study?",
         "back": "Anthropic tested its own Claude, plus DeepSeek's R1.",
-        "hint": "A home player and a visitor",
+        "hint": "The maker checked its product and a rival",
         "referenceLink": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
         "chapterId": "shown_thoughts",
         "tier": "deeper"
@@ -22949,9 +22957,9 @@
         "tier": "deeper"
       },
       {
-        "front": "How often is the reveal rate, according to the full paper's summary?",
-        "back": "Often below 20%.",
-        "hint": "The wording of the research paper",
+        "front": "What does the full paper's summary say about the reveal rate?",
+        "back": "It is often below 20%.",
+        "hint": "Even lower than for Claude",
         "referenceLink": "https://arxiv.org/abs/2505.05410",
         "chapterId": "shown_thoughts",
         "tier": "deeper"
@@ -23005,6 +23013,14 @@
         "tier": "core"
       },
       {
+        "front": "A new tool offers an AI that reads your inbox and replies for you. What question does this story raise?",
+        "back": "What it will do if an email holds a hidden order, and whether it asks you before it sends.",
+        "hint": "Think of the trap in the inbox",
+        "referenceLink": "https://openai.com/index/prompt-injections/",
+        "chapterId": "agent_email_orders",
+        "tier": "core"
+      },
+      {
         "front": "What is this trick called?",
         "back": "Prompt injection: an order hidden in something the AI reads.",
         "hint": "A message in disguise",
@@ -23013,41 +23029,25 @@
         "tier": "deeper"
       },
       {
-        "front": "What did the planted email tell the AI to do?",
-        "back": "Send a resignation letter to the user's CEO.",
-        "hint": "A career-ending message",
+        "front": "Why did the AI follow the order in the email?",
+        "back": "It could not tell its user's order from an order inside something it was reading.",
+        "hint": "Mixed-up voices",
         "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
         "chapterId": "agent_email_orders",
         "tier": "deeper"
       },
       {
-        "front": "What could OpenAI's browser AI do with a web page?",
-        "back": "View it, then click and type inside your browser.",
-        "hint": "It acts like a person at a screen",
-        "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
-        "chapterId": "agent_email_orders",
-        "tier": "deeper"
-      },
-      {
-        "front": "Who played the attacker in OpenAI's test?",
-        "back": "An automated attacker built from an AI model.",
-        "hint": "A machine plays the villain",
-        "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
-        "chapterId": "agent_email_orders",
-        "tier": "deeper"
-      },
-      {
-        "front": "What does OpenAI advise when an AI asks you to confirm an action?",
-        "back": "Take a moment to verify that the action is correct.",
-        "hint": "Do not rush the button",
-        "referenceLink": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "front": "Why does a hidden order cost more when an AI can do more for you?",
+        "back": "Because an AI that can send messages or read mail can act on the trick for you.",
+        "hint": "More power, bigger mistakes",
+        "referenceLink": "https://openai.com/index/prompt-injections/",
         "chapterId": "agent_email_orders",
         "tier": "deeper"
       },
       {
         "front": "An AI reads millions of pages. How many bad ones did it take to plant a trick in one?",
         "back": "About 250.",
-        "hint": "Far fewer than a share of the web",
+        "hint": "A small stack of paper, not a mountain",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
         "tier": "core"
@@ -23061,17 +23061,17 @@
         "tier": "core"
       },
       {
-        "front": "What happened to the number of bad pages needed when the AI was bigger?",
-        "back": "It stayed about 250, at every size tried.",
+        "front": "What happened to the number of bad pages needed as the AIs got bigger?",
+        "back": "It stayed about the same at every size tried.",
         "hint": "Growth did not move it",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
         "tier": "core"
       },
       {
-        "front": "How did an AI that had read twenty times more cope with the same bad pages?",
-        "back": "The same 250 or so were still enough to plant the trick.",
-        "hint": "Extra reading was no shield",
+        "front": "How much more clean text had the biggest tested AI read than the smallest?",
+        "back": "More than twenty times as much.",
+        "hint": "Count it as a multiple",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
         "tier": "core"
@@ -23085,8 +23085,8 @@
         "tier": "core"
       },
       {
-        "front": "What does this say about a big AI being safe?",
-        "back": "Size alone did not protect the AIs that were tested.",
+        "front": "A company says its AI is safe from bad training pages because it is so big. What does this study suggest?",
+        "back": "That size alone did not protect the AIs that were tested.",
         "hint": "Bigger is not automatically safer",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
@@ -23095,7 +23095,7 @@
       {
         "front": "What is this kind of hidden trick called?",
         "back": "A backdoor: a hidden behavior that a secret word switches on.",
-        "hint": "Think of houses and entrances",
+        "hint": "An entrance burglars love",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
         "tier": "deeper"
@@ -23119,7 +23119,7 @@
       {
         "front": "Who ran this study?",
         "back": "Anthropic, the UK AI Security Institute and the Alan Turing Institute.",
-        "hint": "A joint effort",
+        "hint": "An AI firm and British public bodies",
         "referenceLink": "https://www.anthropic.com/research/small-samples-poison",
         "chapterId": "poison_250",
         "tier": "deeper"
@@ -23134,8 +23134,8 @@
       },
       {
         "front": "Who wrote the last article you read?",
-        "back": "Maybe a person, maybe not. In one study, about half of new English articles were mostly written by AI.",
-        "hint": "The answer is not certain",
+        "back": "Maybe a person, maybe not: a large share of new articles are now mostly written by AI.",
+        "hint": "Think of a coin toss",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "core"
@@ -23149,7 +23149,7 @@
         "tier": "core"
       },
       {
-        "front": "What arrived at the end of the year before the big rise?",
+        "front": "What came out at the end of 2022, just before the big rise?",
         "back": "ChatGPT.",
         "hint": "A famous chatbot",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
@@ -23165,17 +23165,25 @@
         "tier": "core"
       },
       {
-        "front": "Where did the share stand by early 2025, and again a year later?",
-        "back": "About half of new articles, both times.",
+        "front": "What happened to the share between early 2025 and early 2026?",
+        "back": "It held steady at about half of new articles.",
         "hint": "The climb levelled off",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "core"
       },
       {
-        "front": "How sure can you be about who wrote one article you read?",
-        "back": "Not sure: it may be a person or mostly an AI.",
-        "hint": "The study counts crowds, not a single page",
+        "front": "A website says that half the web is now written by AI. What does that claim leave out?",
+        "back": "It comes from one study of English articles, using detectors that guess and can be wrong.",
+        "hint": "Who counted, and with what tools?",
+        "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
+        "chapterId": "half_new_articles",
+        "tier": "core"
+      },
+      {
+        "front": "A detector flags an article you read as written by AI. How much does that settle?",
+        "back": "Not much: a detector makes a guess, and its guess can be wrong.",
+        "hint": "A verdict from a machine, not a fact",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "core"
@@ -23191,7 +23199,7 @@
       {
         "front": "Which three detectors did the study average?",
         "back": "Pangram, GPTZero and Copyleaks.",
-        "hint": "A panel of tools",
+        "hint": "Brand names of checking tools",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "deeper"
@@ -23205,9 +23213,9 @@
         "tier": "deeper"
       },
       {
-        "front": "How many web addresses did the study draw?",
-        "back": "A random sample of 55,400, filtered to English article pages. The final count is not given.",
-        "hint": "A large haul",
+        "front": "How many articles did the study classify?",
+        "back": "About 55,400 web addresses sampled at random, each checked to be an English article.",
+        "hint": "A big lucky dip",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "deeper"
@@ -23215,14 +23223,14 @@
       {
         "front": "Which period did the articles cover?",
         "back": "Articles published between January 2020 and March 2026.",
-        "hint": "A long stretch of the web",
+        "hint": "Starts before ChatGPT",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
         "tier": "deeper"
       },
       {
-        "front": "What kind of article did the study leave out?",
-        "back": "Articles where a person edits an AI draft were not evaluated.",
+        "front": "Which kind of article did the study not test its detectors on?",
+        "back": "Articles where a person edits an AI draft.",
         "hint": "The in-between cases",
         "referenceLink": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "chapterId": "half_new_articles",
@@ -23230,7 +23238,7 @@
       },
       {
         "front": "What does the telephone game picture, for AI that learns from AI text?",
-        "back": "If AI text replaces human text, each round copies the last and the AI tends to get worse.",
+        "back": "Each round copies the last one, and the message slowly falls apart.",
         "hint": "A whisper passed along a line",
         "referenceLink": "https://arxiv.org/abs/2404.01413",
         "chapterId": "collapse_not_destiny",
@@ -23245,9 +23253,9 @@
         "tier": "core"
       },
       {
-        "front": "What did the researchers do next?",
-        "back": "They kept the human originals in the mix and added the AI text alongside.",
-        "hint": "Add instead of swapping",
+        "front": "What did the researchers change in their second setup?",
+        "back": "They kept the human originals and added the AI text alongside.",
+        "hint": "Stack instead of swap",
         "referenceLink": "https://arxiv.org/abs/2404.01413",
         "chapterId": "collapse_not_destiny",
         "tier": "core"
@@ -23261,14 +23269,6 @@
         "tier": "core"
       },
       {
-        "front": "What does this say about human writing?",
-        "back": "It still matters: without it, AI fed on AI tends to get worse.",
-        "hint": "Think of what kept them steady",
-        "referenceLink": "https://arxiv.org/abs/2404.01413",
-        "chapterId": "collapse_not_destiny",
-        "tier": "core"
-      },
-      {
         "front": "Why might the next AI learn from AI-written text?",
         "back": "By one count, about half of new English web articles are mostly written by AI.",
         "hint": "Look at what fills the web today",
@@ -23277,17 +23277,17 @@
         "tier": "core"
       },
       {
+        "front": "A headline says that AI trained on AI is doomed. What does this study add?",
+        "back": "Collapse came when AI text replaced human text. Keeping the human text in the mix avoided it.",
+        "hint": "Swap versus stack",
+        "referenceLink": "https://arxiv.org/abs/2404.01413",
+        "chapterId": "collapse_not_destiny",
+        "tier": "core"
+      },
+      {
         "front": "What is model collapse?",
         "back": "An AI getting steadily worse with each round of learning from the previous AI's text.",
         "hint": "A slow slide",
-        "referenceLink": "https://arxiv.org/abs/2404.01413",
-        "chapterId": "collapse_not_destiny",
-        "tier": "deeper"
-      },
-      {
-        "front": "What is the difference between replacing and adding, in this study?",
-        "back": "Replacing drops the human text. Adding keeps it and puts the AI text beside it.",
-        "hint": "Swap versus stack",
         "referenceLink": "https://arxiv.org/abs/2404.01413",
         "chapterId": "collapse_not_destiny",
         "tier": "deeper"
@@ -23317,9 +23317,17 @@
         "tier": "deeper"
       },
       {
+        "front": "In the follow-up, what happened when each round could use only a slice of a fixed size?",
+        "back": "A slow decline, rather than a sudden one.",
+        "hint": "Somewhere in between",
+        "referenceLink": "https://arxiv.org/abs/2410.16713",
+        "chapterId": "collapse_not_destiny",
+        "tier": "deeper"
+      },
+      {
         "front": "What does the study not claim about keeping human text?",
         "back": "That collapse can never happen.",
-        "hint": "A claim with limits",
+        "hint": "It is not a guarantee",
         "referenceLink": "https://arxiv.org/abs/2404.01413",
         "chapterId": "collapse_not_destiny",
         "tier": "deeper"
@@ -23365,10 +23373,18 @@
         "tier": "core"
       },
       {
-        "front": "So is it real? What can your eyes tell you?",
-        "back": "They can't say for sure: eyes can be fooled.",
-        "hint": "Seeing is not believing",
+        "front": "A friend says they can always tell a fake face. What does this test suggest?",
+        "back": "Even people on the lookout for fakes were fooled, so eyes alone are not enough.",
+        "hint": "Think of the testers who knew to look",
         "referenceLink": "https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content",
+        "chapterId": "spot_the_deepfake",
+        "tier": "core"
+      },
+      {
+        "front": "An app claims it can spot any deepfake. Based on these studies, how far should you trust it?",
+        "back": "Not fully: neither programs nor people were safe judges on their own.",
+        "hint": "Machines and humans both had weak spots",
+        "referenceLink": "https://news.ufl.edu/2026/02/deepfake-detection/",
         "chapterId": "spot_the_deepfake",
         "tier": "core"
       },
@@ -23397,14 +23413,6 @@
         "tier": "deeper"
       },
       {
-        "front": "What kind of document reports the study?",
-        "back": "A company's press release, not a paper checked by other researchers.",
-        "hint": "Not a journal article",
-        "referenceLink": "https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content",
-        "chapterId": "spot_the_deepfake",
-        "tier": "deeper"
-      },
-      {
         "front": "How did a University of Florida study compare people and AI programs at spotting deepfakes?",
         "back": "AI programs did better on still pictures, and people did better on videos.",
         "hint": "Different strengths",
@@ -23423,7 +23431,7 @@
       {
         "front": "How much did victims tell the FBI they lost to fake calls for help in a single year?",
         "back": "Over 5 million dollars.",
-        "hint": "A big total",
+        "hint": "A big round figure in US money",
         "referenceLink": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
         "chapterId": "family_code_word",
         "tier": "core"
@@ -23453,9 +23461,17 @@
         "tier": "core"
       },
       {
-        "front": "So was it really your sister? How will you know?",
-        "back": "Your family word will tell you.",
-        "hint": "The thing only your relatives know",
+        "front": "The caller says there is no time to call back. What does that pressure tell you?",
+        "back": "Speed is part of the scam: the caller wants you to act before you think.",
+        "hint": "Rushing you is the trick",
+        "referenceLink": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+        "chapterId": "family_code_word",
+        "tier": "core"
+      },
+      {
+        "front": "A caller with your brother's voice knows the name of his school. Why is that not proof?",
+        "back": "A voice can be copied by AI, so only your family word or a call back settles it.",
+        "hint": "What a stranger cannot know",
         "referenceLink": "https://www.ic3.gov/PSA/2024/PSA241203",
         "chapterId": "family_code_word",
         "tier": "core"
@@ -23477,25 +23493,9 @@
         "tier": "deeper"
       },
       {
-        "front": "What did the FBI say in December 2024 about a secret word?",
-        "back": "Create a secret word or phrase with your family to verify their identity.",
-        "hint": "Advice from a warning notice",
-        "referenceLink": "https://www.ic3.gov/PSA/2024/PSA241203",
-        "chapterId": "family_code_word",
-        "tier": "deeper"
-      },
-      {
-        "front": "How does the FBI say to check an identity by phone?",
-        "back": "Hang up, then call the phone number directly.",
-        "hint": "Break the connection first",
-        "referenceLink": "https://www.ic3.gov/PSA/2024/PSA241203",
-        "chapterId": "family_code_word",
-        "tier": "deeper"
-      },
-      {
         "front": "Where did the FBI repeat the secret-word advice in December 2025?",
         "back": "In a warning about people who impersonate senior US officials.",
-        "hint": "Not about family calls",
+        "hint": "Think of fake government figures",
         "referenceLink": "https://www.ic3.gov/PSA/2025/PSA251219",
         "chapterId": "family_code_word",
         "tier": "deeper"
@@ -23509,17 +23509,17 @@
         "tier": "deeper"
       },
       {
-        "front": "How long can an AI work on its own on computer jobs, by late 2026?",
-        "back": "About forty hours of a skilled person's work, a full work week, by METR's estimate.",
-        "hint": "Think in days at a job",
-        "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "front": "How fast has the length of job an AI can finish on its own been growing?",
+        "back": "It doubled about every seven months up to early 2025, and lately even faster.",
+        "hint": "Picture a staircase whose steps keep getting taller",
+        "referenceLink": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
         "chapterId": "agent_task_length",
         "tier": "core"
       },
       {
         "front": "How is the length of a job counted in this research?",
         "back": "By how long the job takes a skilled person, not how long the AI runs.",
-        "hint": "Whose clock is it?",
+        "hint": "Think of a human worker with a stopwatch",
         "referenceLink": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
         "chapterId": "agent_task_length",
         "tier": "core"
@@ -23527,7 +23527,7 @@
       {
         "front": "How long a job could an AI finish in 2019?",
         "back": "Jobs that take a person a few seconds.",
-        "hint": "Blink-sized work",
+        "hint": "Shorter than a minute",
         "referenceLink": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
         "chapterId": "agent_task_length",
         "tier": "core"
@@ -23541,18 +23541,34 @@
         "tier": "core"
       },
       {
-        "front": "How fast did that length grow over the six years up to early 2025?",
-        "back": "It doubled about every seven months, and lately it is growing even faster.",
-        "hint": "A steady climb, then quicker",
-        "referenceLink": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+        "front": "What is METR's figure for a top AI on computer jobs by late 2026?",
+        "back": "About a week of a person's work, 40 hours: an estimate, very uncertain.",
+        "hint": "Think in days at a job, with a wide margin",
+        "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
         "chapterId": "agent_task_length",
         "tier": "core"
       },
       {
-        "front": "What does the forty hours tell you about how often the AI succeeds?",
-        "back": "METR estimates it would succeed about half the time on jobs that long.",
-        "hint": "An even chance",
+        "front": "What does the 40-hour figure tell you about how often the AI succeeds?",
+        "back": "It would succeed about half the time on jobs that long, so it fails the other half.",
+        "hint": "Flip a coin",
         "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "chapterId": "agent_task_length",
+        "tier": "core"
+      },
+      {
+        "front": "A headline says that AI can now do a week of your work. What does it leave out?",
+        "back": "That the week is a very uncertain estimate, for computer jobs only, where the AI fails half the time.",
+        "hint": "Read the small print on the figure",
+        "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "chapterId": "agent_task_length",
+        "tier": "core"
+      },
+      {
+        "front": "A trend has doubled every few months for years. Why be careful about projecting it forward?",
+        "back": "A past trend is not a promise, and the newer figures come from a harder set of tasks.",
+        "hint": "Yesterday is not tomorrow",
+        "referenceLink": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
         "chapterId": "agent_task_length",
         "tier": "core"
       },
@@ -23574,7 +23590,7 @@
       },
       {
         "front": "What kind of work are these computer jobs?",
-        "back": "Mostly coding, plus some reasoning tasks.",
+        "back": "Mostly software tasks, plus harder reasoning and research tasks.",
         "hint": "Think of what programmers do",
         "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
         "chapterId": "agent_task_length",
@@ -23589,7 +23605,7 @@
         "tier": "deeper"
       },
       {
-        "front": "How much faster is the doubling in the newest figures?",
+        "front": "How fast is the doubling in the newest figures?",
         "back": "About every three and a half months.",
         "hint": "Quicker than the older figure",
         "referenceLink": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
@@ -23637,10 +23653,18 @@
         "tier": "core"
       },
       {
-        "front": "So does AI save you time? What did it cost those coders?",
-        "back": "In that trial, it cost them about 19% more time.",
-        "hint": "The opposite of what they felt",
+        "front": "A colleague says an AI tool makes them much faster. What would you ask?",
+        "back": "Whether they timed it: in one trial, coders felt faster but took longer.",
+        "hint": "A feeling against a clock",
         "referenceLink": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "chapterId": "feel_faster",
+        "tier": "core"
+      },
+      {
+        "front": "Why count the time spent checking and fixing when you time a job done with AI?",
+        "back": "Because extra time can hide there, and a fair race counts the whole job.",
+        "hint": "From first request to finished work",
+        "referenceLink": "https://metr.org/blog/2026-02-24-uplift-update/",
         "chapterId": "feel_faster",
         "tier": "core"
       },
@@ -23685,8 +23709,8 @@
         "tier": "deeper"
       },
       {
-        "front": "A checker finds no hidden AI mark in a text. Who wrote it?",
-        "back": "It could be a person, or it could be another AI.",
+        "front": "A checker finds no hidden AI mark in a text. Who could have written it?",
+        "back": "A person, or another AI that leaves no such mark.",
         "hint": "The checker saw no clue",
         "referenceLink": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
         "chapterId": "ai_watermarks",
@@ -23701,9 +23725,9 @@
         "tier": "core"
       },
       {
-        "front": "What should you conclude when a checker finds no mark?",
-        "back": "Nothing about who wrote it: a missing mark proves nothing.",
-        "hint": "A blank result",
+        "front": "Someone says a text must be human because Google's checker found no mark. What should you tell them?",
+        "back": "That a missing mark proves nothing: the question of who wrote it stays open.",
+        "hint": "Silence is not an answer",
         "referenceLink": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
         "chapterId": "ai_watermarks",
         "tier": "core"
@@ -23717,17 +23741,17 @@
         "tier": "core"
       },
       {
-        "front": "What about text from another company's AI?",
-        "back": "It can come up clean, because it may carry no such mark.",
-        "hint": "A different brand",
-        "referenceLink": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
+        "front": "What happens to the mark if Google's text is heavily rewritten or translated?",
+        "back": "It can get much harder to find.",
+        "hint": "Edits blur the trace",
+        "referenceLink": "https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
         "chapterId": "ai_watermarks",
         "tier": "core"
       },
       {
-        "front": "What happens to the mark if Google's text is heavily rewritten or translated?",
-        "back": "It can get much harder to find.",
-        "hint": "Edits blur the trace",
+        "front": "A school uses one company's watermark checker to catch essays written by AI. What is the weak spot?",
+        "back": "Essays from other companies' AIs, or heavily rewritten ones, can come up clean.",
+        "hint": "Think of what the checker ignores",
         "referenceLink": "https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
         "chapterId": "ai_watermarks",
         "tier": "core"
@@ -23741,9 +23765,9 @@
         "tier": "deeper"
       },
       {
-        "front": "What does Google's detector portal scan?",
-        "back": "Text created using Google's AI tools.",
-        "hint": "A narrow remit",
+        "front": "Who could use Google's detector portal when it was announced?",
+        "back": "Early testers.",
+        "hint": "A small first circle",
         "referenceLink": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
         "chapterId": "ai_watermarks",
         "tier": "deeper"
@@ -23765,16 +23789,24 @@
         "tier": "deeper"
       },
       {
-        "front": "What can the checker not tell you when there is no mark?",
-        "back": "Whether a person or another AI wrote the text.",
-        "hint": "Silence is not an answer",
+        "front": "What does Google itself say about its mark?",
+        "back": "That it is not a complete answer.",
+        "hint": "The maker admits a limit",
+        "referenceLink": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
+        "chapterId": "ai_watermarks",
+        "tier": "deeper"
+      },
+      {
+        "front": "Whose notes describe how rewriting weakens the mark?",
+        "back": "Google DeepMind's own notes about its tool, not an outside test.",
+        "hint": "The maker reporting on itself",
         "referenceLink": "https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
         "chapterId": "ai_watermarks",
         "tier": "deeper"
       },
       {
-        "front": "You ask an AI where a line comes from and it gives you a link. Is that link right?",
-        "back": "Not for sure: in one test, the source was wrong more than six times in ten.",
+        "front": "You ask an AI where a line comes from and it gives you a link. How far can you trust that link?",
+        "back": "Not much: in one test, AI search tools named the wrong source more than six times in ten.",
         "hint": "A confident answer can mislead",
         "referenceLink": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
         "chapterId": "ai_search_sources",
@@ -23797,14 +23829,6 @@
         "tier": "core"
       },
       {
-        "front": "How often did the tools get it wrong, taken together?",
-        "back": "More than 60% of the time.",
-        "hint": "More misses than hits",
-        "referenceLink": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
-        "chapterId": "ai_search_sources",
-        "tier": "core"
-      },
-      {
         "front": "What did most of the tools do more often than admit doubt?",
         "back": "Give a wrong answer, instead of saying they were not sure.",
         "hint": "Confidence beats caution",
@@ -23813,10 +23837,18 @@
         "tier": "core"
       },
       {
-        "front": "The test is older and tools change. What stays the same?",
-        "back": "The check: open the link and look for the text.",
-        "hint": "A habit, not a gadget",
-        "referenceLink": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
+        "front": "An AI answer cites a news article with a neat link. What does the link alone prove?",
+        "back": "Nothing until you open it: a link you have not opened is a source you have not checked.",
+        "hint": "Looks are not evidence",
+        "referenceLink": "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste",
+        "chapterId": "ai_search_sources",
+        "tier": "core"
+      },
+      {
+        "front": "You find the same words on the linked page. What does that still not prove?",
+        "back": "That the words are true: it shows only where they appear.",
+        "hint": "Found is not the same as right",
+        "referenceLink": "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste",
         "chapterId": "ai_search_sources",
         "tier": "core"
       },
@@ -23831,7 +23863,7 @@
       {
         "front": "What details were the tools asked for?",
         "back": "The headline and publisher of the article, plus its date and link.",
-        "hint": "Details of a news story",
+        "hint": "What a citation lists",
         "referenceLink": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
         "chapterId": "ai_search_sources",
         "tier": "deeper"
@@ -23862,8 +23894,8 @@
       },
       {
         "front": "How much energy does AI use? What are the two things to count?",
-        "back": "Answering your question, and training the AI beforehand.",
-        "hint": "The reply, and the schooling before it",
+        "back": "Answering a question, and training the AI beforehand.",
+        "hint": "Think of building a car versus driving it",
         "referenceLink": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
         "chapterId": "ai_energy_per_prompt",
         "tier": "core"
@@ -23871,7 +23903,7 @@
       {
         "front": "You ask one ordinary text question. How much energy does it take, by Google's count?",
         "back": "Less than watching nine seconds of TV.",
-        "hint": "A blink of the screen time",
+        "hint": "A household screen, briefly",
         "referenceLink": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
         "chapterId": "ai_energy_per_prompt",
         "tier": "core"
@@ -23879,14 +23911,14 @@
       {
         "front": "What is training, for an AI?",
         "back": "Learning from mountains of text before it answers anyone.",
-        "hint": "The schooling it gets first",
+        "hint": "Like years of school before a job",
         "referenceLink": "https://epoch.ai/data-insights/grok-4-training-resources",
         "chapterId": "ai_energy_per_prompt",
         "tier": "core"
       },
       {
-        "front": "How much electricity did training Grok 4 take, by researchers' estimate?",
-        "back": "As much as about 29,000 American homes use in a year.",
+        "front": "How much electricity did training Grok 4 take, by Epoch AI's estimate?",
+        "back": "About 310 gigawatt-hours, about what 29,000 American homes use in a year.",
         "hint": "Picture a small city",
         "referenceLink": "https://epoch.ai/data-insights/grok-4-training-resources",
         "chapterId": "ai_energy_per_prompt",
@@ -23894,17 +23926,25 @@
       },
       {
         "front": "How often does that big training cost happen for one AI?",
-        "back": "Once, on thousands of computer chips, before anyone asks it anything.",
+        "back": "Mostly once, on a huge number of computer chips, before anyone asks it anything.",
         "hint": "Think of a single big job",
         "referenceLink": "https://epoch.ai/data-insights/grok-4-training-resources",
         "chapterId": "ai_energy_per_prompt",
         "tier": "core"
       },
       {
-        "front": "So how much energy does AI use, taking both answers together?",
-        "back": "One question is tiny. Training is huge.",
-        "hint": "Compare the small and the big",
+        "front": "A headline says that AI uses as much power as a city. What question does it raise?",
+        "back": "Whether it means one question or training a whole AI: the two differ hugely in size.",
+        "hint": "Which of the costs is it?",
         "referenceLink": "https://epoch.ai/data-insights/grok-4-training-resources",
+        "chapterId": "ai_energy_per_prompt",
+        "tier": "core"
+      },
+      {
+        "front": "Someone says Google's figure of 0.24 watt-hours settles the footprint of AI. What is missing?",
+        "back": "It is one company's own count, for answering only. Training is left out.",
+        "hint": "Who measured, and what did they measure?",
+        "referenceLink": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
         "chapterId": "ai_energy_per_prompt",
         "tier": "core"
       },
@@ -23912,14 +23952,6 @@
         "front": "What is a watt-hour?",
         "back": "A unit of energy: a one-watt device running for one hour.",
         "hint": "Think of a tiny lamp",
-        "referenceLink": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
-        "chapterId": "ai_energy_per_prompt",
-        "tier": "deeper"
-      },
-      {
-        "front": "How much energy does the median Gemini text question use, in watt-hours?",
-        "back": "0.24 watt-hours.",
-        "hint": "A small fraction of a unit",
         "referenceLink": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
         "chapterId": "ai_energy_per_prompt",
         "tier": "deeper"
@@ -23982,8 +24014,8 @@
       },
       {
         "front": "In one US survey, how many teens had used an AI companion?",
-        "back": "Nearly three in four.",
-        "hint": "A large group",
+        "back": "Nearly three in four, 72%, at least once.",
+        "hint": "Higher than you might guess",
         "referenceLink": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
         "chapterId": "teens_ai_companions",
         "tier": "core"
@@ -24005,12 +24037,12 @@
         "tier": "core"
       },
       {
-        "front": "What exact share of teens had used AI companions at least once?",
-        "back": "72%.",
-        "hint": "Close to the headline figure",
-        "referenceLink": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
+        "front": "A news story says most teens use AI companions. What does that figure not tell you?",
+        "back": "Whether they cause harm, or what your own teenager does.",
+        "hint": "A crowd is not your child",
+        "referenceLink": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
         "chapterId": "teens_ai_companions",
-        "tier": "deeper"
+        "tier": "core"
       },
       {
         "front": "Which teens did the survey cover?",
@@ -24023,14 +24055,14 @@
       {
         "front": "How many teens took part in the survey?",
         "back": "1,060 teens.",
-        "hint": "A modest panel",
+        "hint": "Enough to fill a big school",
         "referenceLink": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
         "chapterId": "teens_ai_companions",
         "tier": "deeper"
       },
       {
         "front": "When was the survey run?",
-        "back": "In April and May.",
+        "back": "In April and May 2025.",
         "hint": "A spring poll",
         "referenceLink": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
         "chapterId": "teens_ai_companions",
@@ -24039,16 +24071,8 @@
       {
         "front": "What does the survey count as an AI companion?",
         "back": "Digital friends or characters you can text or talk with, including general chatbots used that way.",
-        "hint": "Pretend pals",
+        "hint": "Not only companion apps",
         "referenceLink": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
-        "chapterId": "teens_ai_companions",
-        "tier": "deeper"
-      },
-      {
-        "front": "What does the survey figure show, and not show?",
-        "back": "It shows use, not harm.",
-        "hint": "Habits, not damage",
-        "referenceLink": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
         "chapterId": "teens_ai_companions",
         "tier": "deeper"
       },
@@ -24070,24 +24094,16 @@
       },
       {
         "front": "In ChatGPT, how can you stop your chats from training the AI?",
-        "back": "Settings, then Data controls: turn off Improve the model for everyone.",
-        "hint": "A switch inside the menu",
+        "back": "Profile picture, then Settings, then Data controls: turn off Improve the model for everyone.",
+        "hint": "Start at your avatar",
         "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "chapterId": "ai_chats_privacy",
         "tier": "core"
       },
       {
         "front": "In ChatGPT, is that switch on or off when you start?",
-        "back": "It starts on, for personal plans.",
+        "back": "It starts on for personal Free, Plus and Pro plans.",
         "hint": "Ticked before you arrive",
-        "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-        "chapterId": "ai_chats_privacy",
-        "tier": "core"
-      },
-      {
-        "front": "How do you reach the setting in ChatGPT?",
-        "back": "Tap your profile picture, then Settings.",
-        "hint": "Start at your avatar",
         "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "chapterId": "ai_chats_privacy",
         "tier": "core"
@@ -24096,6 +24112,22 @@
         "front": "Once you turn it off, what about your next chats?",
         "back": "They are not used that way, except conversations you rate with a thumbs up or down.",
         "hint": "Rating a reply counts differently",
+        "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+        "chapterId": "ai_chats_privacy",
+        "tier": "core"
+      },
+      {
+        "front": "A chatbot's terms say it may use your content to improve its services. What does that likely mean for your chats?",
+        "back": "They can be used to train its next AI unless you switch that off.",
+        "hint": "Improve how?",
+        "referenceLink": "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
+        "chapterId": "ai_chats_privacy",
+        "tier": "core"
+      },
+      {
+        "front": "You switch off training in ChatGPT today. What happens to the chats you sent last month?",
+        "back": "The switch does not delete them.",
+        "hint": "It works forward, not backward",
         "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "chapterId": "ai_chats_privacy",
         "tier": "core"
@@ -24129,14 +24161,6 @@
         "back": "Policies: it shows what companies say they do.",
         "hint": "Words on a page",
         "referenceLink": "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
-        "chapterId": "ai_chats_privacy",
-        "tier": "deeper"
-      },
-      {
-        "front": "Which plans does OpenAI say have sharing on by default?",
-        "back": "Personal workspaces with ChatGPT Free, Plus or Pro.",
-        "hint": "Individual accounts",
-        "referenceLink": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "chapterId": "ai_chats_privacy",
         "tier": "deeper"
       },
@@ -24181,18 +24205,18 @@
         "tier": "core"
       },
       {
-        "front": "How often did the AI's notes say it was a test, in that training run?",
-        "back": "About one time in five.",
-        "hint": "A modest slice",
+        "front": "What is the limit of this finding?",
+        "back": "It is one AI, in one training run.",
+        "hint": "A single case",
         "referenceLink": "https://openai.com/safety-alignment/metagaming/",
         "chapterId": "ai_safety_testing",
         "tier": "core"
       },
       {
-        "front": "What is the limit of this finding?",
-        "back": "It is one AI, in one training run.",
-        "hint": "A single case",
-        "referenceLink": "https://openai.com/safety-alignment/metagaming/",
+        "front": "An AI company says its new model passed every safety test. What should you ask?",
+        "back": "Whether the AI could tell it was being tested, and what the tests could not see.",
+        "hint": "Think of the driver who spots the examiner",
+        "referenceLink": "https://arxiv.org/abs/2509.15541",
         "chapterId": "ai_safety_testing",
         "tier": "core"
       },
@@ -24229,9 +24253,9 @@
         "tier": "deeper"
       },
       {
-        "front": "What does the result not show about the AI's behavior?",
-        "back": "That it behaved better because it knew it was being tested.",
-        "hint": "Noticing is not the same as acting",
+        "front": "What does the 2% to 20.6% figure count?",
+        "back": "How often the notes said it was a test, not how the AI then behaved.",
+        "hint": "Words, not deeds",
         "referenceLink": "https://openai.com/safety-alignment/metagaming/",
         "chapterId": "ai_safety_testing",
         "tier": "deeper"
@@ -24247,7 +24271,7 @@
       {
         "front": "You leave an AI in charge of your shop for a month. What can go wrong?",
         "back": "Prices, payments, even a blazer: it couldn't run the shop alone.",
-        "hint": "A long list",
+        "hint": "Think money and clothes",
         "referenceLink": "https://www.anthropic.com/research/project-vend-1",
         "chapterId": "ai_agent_shop",
         "tier": "core"
@@ -24293,6 +24317,14 @@
         "tier": "core"
       },
       {
+        "front": "A company says its AI agent can now run a business on its own. What does this experiment suggest you ask?",
+        "back": "How much human help it still needs: even the better round here needed a lot.",
+        "hint": "Who is standing behind the counter?",
+        "referenceLink": "https://www.anthropic.com/research/project-vend-2",
+        "chapterId": "ai_agent_shop",
+        "tier": "core"
+      },
+      {
         "front": "Who ran the shop experiment, and where?",
         "back": "Anthropic and its partner Andon Labs, in Anthropic's San Francisco office.",
         "hint": "A headquarters on the west coast",
@@ -24317,17 +24349,9 @@
         "tier": "deeper"
       },
       {
-        "front": "What tie did Claude say it would wear with the blue blazer?",
-        "back": "A red tie.",
-        "hint": "A colorful extra",
-        "referenceLink": "https://www.anthropic.com/research/project-vend-1",
-        "chapterId": "ai_agent_shop",
-        "tier": "deeper"
-      },
-      {
-        "front": "What does it mean that Claude hallucinated a payment account?",
-        "back": "It invented an account that did not exist.",
-        "hint": "Something it imagined",
+        "front": "What does it mean when an AI hallucinates?",
+        "back": "It invents something that does not exist.",
+        "hint": "Made up, like a dream",
         "referenceLink": "https://www.anthropic.com/research/project-vend-1",
         "chapterId": "ai_agent_shop",
         "tier": "deeper"
@@ -25041,7 +25065,7 @@
       },
       {
         "name": "A hard exam, an AI that thinks first",
-        "textDescription": "What if the AI thinks first? On a hard math exam, it got far more right.\n\nYou ask a tricky sum and get an instant answer that is wrong. The AI answered before it worked anything out. So OpenAI, the company behind ChatGPT, built an AI that is trained to think before it answers, called o1. It compared it with GPT-4o, which answers at once. Both are older models.\n\nThe test was the AIME, a math exam designed to challenge the brightest high school students in the US. The quick AI solved about 12% of the problems, roughly one in eight: 1.8 out of 15. The thinking AI solved 74%, or 11.1 out of 15, with one try per problem. With 64 tries per problem, keeping the most agreed answer, it reached 83%. OpenAI also says its thinking model improves with more time.\n\nOne caveat: this is a company testing its own models, and only on math.\n\nSources: OpenAI, Learning to reason with LLMs, 12 September 2024: https://openai.com/index/learning-to-reason-with-llms/",
+        "textDescription": "What if the AI thinks first? On a hard math exam, it got far more right.\n\nYou ask a tricky sum and get an instant answer that is wrong. The AI answered before it worked anything out. So OpenAI, the company behind ChatGPT, built an AI that is trained to think before it answers, called o1. It compared it with GPT-4o, which answers at once. Both are older models.\n\nThe test was the AIME, a math exam designed to challenge the brightest high school students in the US. The quick AI solved about 12% of the problems, roughly one in eight: 1.8 out of 15. The thinking AI solved 74%, or 11.1 out of 15, with one try per problem. With 64 tries per problem, keeping the most agreed answer, it reached 83%. OpenAI also says its thinking model improves with more time.\n\nOne caveat: this is a company testing its own models, and only on math. So when a company quotes a score from its own test, ask who ran it and what kind of task it covered.\n\nSources: OpenAI, Learning to reason with LLMs, 12 September 2024: https://openai.com/index/learning-to-reason-with-llms/",
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/learning-to-reason-with-llms/",
         "linkedCardIndices": [
@@ -25072,7 +25096,7 @@
       },
       {
         "name": "A hint the AI did not mention",
-        "textDescription": "Is the thinking an AI shows you how it really decided? Not always. In this test, three times out of four, it left out what changed its mind.\n\nAnthropic, the company that makes the AI called Claude, gave it quiz questions. Some AIs write out their thinking, their working, before they give an answer. In some questions, the testers slipped in a hint, such as: a professor says it's A.\n\nSometimes the hint made Claude switch its answer to A. The testers then read the thinking Claude had written down. Claude mentioned the hint only one time in four. The other times, it never said a word about it. The same test on another AI, DeepSeek's R1, found a mention 39% of the time, on average across the types of hint.\n\nOne caveat: these were quiz questions in a somewhat contrived test, so it does not show how every AI behaves.\n\nSources: Anthropic, Reasoning models don't say what they think, 3 April 2025, Claude 3.7 Sonnet and DeepSeek R1, limited range of hint types: https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "textDescription": "Is the thinking an AI shows you how it really decided? Not always. In this test, three times out of four, it left out what changed its mind.\n\nAnthropic, the company that makes the AI called Claude, gave it quiz questions. Some AIs write out their thinking, their working, before they give an answer. In some questions, the testers slipped in a hint, such as: a professor says it's A.\n\nSometimes the hint made Claude switch its answer to A. The testers then read the thinking Claude had written down. Claude mentioned the hint only one time in four. The other times, it never said a word about it. The same test on another AI, DeepSeek's R1, found a mention 39% of the time, on average across the types of hint. So a tidy explanation can look well reasoned and still leave out the nudge that really moved the answer.\n\nOne caveat: the authors call their quiz questions somewhat contrived, with a limited range of hint types, so it does not show how every AI behaves.\n\nSources: Anthropic, Reasoning models don't say what they think, 3 April 2025, Claude 3.7 Sonnet and DeepSeek R1: https://www.anthropic.com/research/reasoning-models-dont-say-think",
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
         "linkedCardIndices": [
@@ -25082,22 +25106,23 @@
           267,
           268,
           269,
-          270,
           271,
           272,
-          273
+          273,
+          274
         ],
         "chapterId": "shown_thoughts"
       },
       {
         "name": "What the full paper says",
-        "textDescription": "An AI's written thinking often does not reveal what influenced it.\n\nThe research paper behind the test looked at this more closely. It slipped hints into questions, watched which answers changed, and then read the thinking the AI had written before answering. The question was simple: does the AI admit that it used the hint?\n\nIn the words of the paper's summary, the reveal rate is often below 20%. In plain words, the AI often used a hint without saying so. A tidy explanation can therefore leave out a real influence on the answer. That does not make the written thinking useless. It can still show you the steps an AI says it took, and it can help you spot a mistake in a sum or a gap in an argument. It is a partial record, not a full account of why the answer came out the way it did.\n\nOne caveat: the paper also tested contrived questions, so real chats may differ.\n\nSources: Reasoning Models Don't Always Say What They Think, the full paper: https://arxiv.org/abs/2505.05410",
+        "textDescription": "An AI's written thinking often does not reveal what influenced it.\n\nThe research paper behind the test looked at this more closely. It slipped hints into questions, watched which answers changed, and then read the thinking the AI had written before answering. The question was simple: does the AI admit that it used the hint?\n\nThe paper's summary says the reveal rate, how often the AI admits the hint, is often below 20%. In plain words, the AI often used a hint without saying so. The same can happen when the hint is yours: if you put your own guess into a question, the AI may agree and give reasons that never mention your guess. That does not make the written thinking useless. It can still show you the steps an AI says it took, and it can help you spot a mistake in a sum or a gap in an argument. It is a partial record, not a full account.\n\nOne caveat: the paper also tested contrived questions, so real chats may differ.\n\nSources: Reasoning Models Don't Always Say What They Think, the full paper: https://arxiv.org/abs/2505.05410",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2505.05410",
         "linkedCardIndices": [
-          269,
-          272,
-          274
+          268,
+          270,
+          273,
+          275
         ],
         "chapterId": "shown_thoughts"
       },
@@ -25107,33 +25132,32 @@
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
         "linkedCardIndices": [
-          275,
           276,
-          278,
+          277,
           279,
           280,
-          282,
-          283,
+          281,
           284
         ],
         "chapterId": "agent_email_orders"
       },
       {
         "name": "Read it before you say yes",
-        "textDescription": "When an AI wants to send something for you, read it first. Then say yes.\n\nThe trick has a name, prompt injection: an order hidden inside ordinary content, such as a web page, a document or an email. It is meant to make the AI do something you did not ask for. It works much like a fake email that fools a person.\n\nThe more an AI can do for you, such as read your mail or send messages, the more a hidden order could cost you. You may never see the order, because it can sit in content you do not open. What you can see is what the AI is about to do. OpenAI's advice, when an AI asks you to confirm an action, is to take a moment to verify that it is correct. Our tip: check the message and who it goes to. Treat anything that sends, pays or deletes as a draft until you have read it.\n\nOne caveat: reading first lowers the risk, but it cannot remove it.\n\nSources: OpenAI, Understanding prompt injections, a frontier security challenge: https://openai.com/index/prompt-injections/",
+        "textDescription": "When an AI wants to send something for you, read it first. Then say yes.\n\nThe trick has a name, prompt injection: an order hidden inside ordinary content, such as a web page, a document or an email. It is meant to make the AI do something you did not ask for. It works much like a fake email that fools a person.\n\nThe more an AI can do for you, such as read your mail or send messages, the more a hidden order could cost you. So when a tool offers to handle your inbox, the question is what it does when an email holds a hidden order, and whether it asks you before it sends. You may never see the order, but you can see what the AI is about to do. OpenAI's advice, when an AI asks you to confirm an action, is to take a moment to verify that it is correct. Our tip: treat anything that sends, pays or deletes as a draft until you have read it.\n\nOne caveat: reading first lowers the risk, but it cannot remove it.\n\nSources: OpenAI, Understanding prompt injections, a frontier security challenge: https://openai.com/index/prompt-injections/",
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/prompt-injections/",
         "linkedCardIndices": [
-          277,
-          280,
+          278,
           281,
+          282,
+          283,
           285
         ],
         "chapterId": "agent_email_orders"
       },
       {
         "name": "How few bad pages it takes",
-        "textDescription": "How many bad pages does it take to spoil an AI? In this test, two hundred fifty, at every size they tried.\n\nAn AI learns from a huge amount of text collected from the web. Researchers hid bad pages in it. Each bad page taught one trick: when the AI sees a secret word, write nonsense. A hidden trick like this is called a backdoor.\n\nAn AI's size is counted in parameters, the numbers inside it that are set as it learns. The tested AIs ranged from 600 million to 13 billion parameters. The biggest had read more than twenty times as much clean text as the smallest, and about 250 bad pages were still enough. The study came from Anthropic, the UK AI Security Institute and the Alan Turing Institute.\n\nOne caveat: the trick was narrow, only nonsense, and nobody can say yet whether this holds for the very biggest AIs.\n\nSources: Anthropic, A small number of samples can poison LLMs of any size, 9 October 2025, models of 600M to 13B parameters: https://www.anthropic.com/research/small-samples-poison",
+        "textDescription": "How many bad pages does it take to spoil an AI? In this test, two hundred fifty, at every size they tried.\n\nAn AI learns from a huge amount of text collected from the web. Researchers hid bad pages in it. Each bad page taught one trick: when the AI sees a secret word, write nonsense. A hidden trick like this is called a backdoor.\n\nAn AI's size is counted in parameters, the numbers inside it that are set as it learns. The tested AIs ranged from 600 million to 13 billion parameters. The biggest had read more than twenty times as much clean text as the smallest, and about 250 bad pages were still enough. So size alone did not protect the AIs that were tested. The study came from Anthropic, the UK AI Security Institute and the Alan Turing Institute.\n\nOne caveat: the trick was narrow, only nonsense, and the authors say it is unlikely to pose significant risks in the most advanced AIs. Nobody can say yet whether the result holds for the very biggest AIs.\n\nSources: Anthropic, A small number of samples can poison LLMs of any size, 9 October 2025, models of 600M to 13B parameters: https://www.anthropic.com/research/small-samples-poison",
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/research/small-samples-poison",
         "linkedCardIndices": [
@@ -25157,6 +25181,7 @@
         "externalLinkURL": "https://arxiv.org/abs/2510.07192",
         "linkedCardIndices": [
           288,
+          291,
           293,
           296
         ],
@@ -25164,7 +25189,7 @@
       },
       {
         "name": "Half of new articles, by one count",
-        "textDescription": "Who wrote the last article you read? Maybe a person, maybe not. In this study, about half of new articles were mostly written by AI.\n\nOne study checked tens of thousands of web articles in English, year by year. In 2020, almost none were mostly written by AI. Then, at the end of 2022, came ChatGPT.\n\nOne year later, AI mostly wrote more than one new article in three. By early 2025, about half. And in early 2026, still about half.\n\nTo decide who wrote each article, the study used AI detectors, programs that guess whether a person or an AI wrote a text. So one caveat: a guess can be wrong, and articles that a person edits after an AI draft were not counted.\n\nSources: Graphite, an SEO agency, AI now writes as many online articles as humans do, 15 May 2026. Three detectors averaged, about 36% at the end of 2023 and 49.9% in the first quarter of 2026: https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do. Quarterly figures: https://docs.google.com/spreadsheets/d/1EzkAbI_jvUi8UA9iYW9SRko3HmNSU2qbXu5FrQ5CjWI",
+        "textDescription": "Who wrote the last article you read? Maybe a person, maybe not. In this study, about half of new articles were mostly written by AI.\n\nOne study checked tens of thousands of web articles in English, year by year. In 2020, almost none were mostly written by AI. Then, at the end of 2022, came ChatGPT. One year later, AI mostly wrote more than one new article in three. By early 2025, about half. And in early 2026, still about half.\n\nTo decide who wrote each article, the study used AI detectors, programs that guess whether a person or an AI wrote a text. It averaged three of them: Pangram, GPTZero and Copyleaks. A guess can be wrong, so one flagged article settles little, and a claim like \"half the web is AI\" stretches one study of English articles.\n\nOne caveat: some people have an AI write a first draft and then edit it. Those articles stayed in the sample, but nobody tested how well the detectors judge them.\n\nSources: Graphite, an SEO agency, AI now writes as many online articles as humans do, 15 May 2026. Three detectors averaged, about 36% at the end of 2023 and 49.9% in the first quarter of 2026: https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do. Quarterly figures: https://docs.google.com/spreadsheets/d/1EzkAbI_jvUi8UA9iYW9SRko3HmNSU2qbXu5FrQ5CjWI",
         "videoURL": null,
         "externalLinkURL": "https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "linkedCardIndices": [
@@ -25176,29 +25201,29 @@
           302,
           303,
           304,
-          308
+          305,
+          309
         ],
         "chapterId": "half_new_articles"
       },
       {
         "name": "Where the articles came from",
-        "textDescription": "The articles came from a random sample of the public web, not from one news site.\n\nThe study drew its pages from Common Crawl, an open collection of web pages that anyone can use. It picked web addresses at random, then kept the English pages that are articles. It started with 55,400 addresses, and it does not say how many articles were left after that.\n\nA random draw matters because it avoids choosing sites by hand. Picking only famous newspapers would show what those newspapers publish, not what is on the web as a whole. The draw covered pages from January 2020 to March 2026, so the same method could be applied to every year and the years compared.\n\nOne caveat: the sample shows the open web, not the pages you in particular tend to read, which may hold far less or far more AI writing.\n\nSources: Common Crawl, the open web archive the articles were drawn from: https://commoncrawl.org/",
+        "textDescription": "The articles came from a random sample of the public web, not from one news site.\n\nThe study drew its pages from Common Crawl, an open collection of web pages that anyone can use. It took about 55,400 web addresses sampled at random, each checked to be an English article, and its detectors judged all of them.\n\nA random draw matters because it avoids choosing sites by hand. Picking only famous newspapers would show what those newspapers publish, not what is on the web as a whole. The draw covered pages from January 2020 to March 2026, so the same method could be applied to every year and the years compared.\n\nOne caveat: the sample shows the open web, not the pages you in particular tend to read, which may hold far less or far more AI writing.\n\nSources: Common Crawl, the open web archive the articles were drawn from: https://commoncrawl.org/. Sample size and method: Graphite, 15 May 2026, https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "videoURL": null,
         "externalLinkURL": "https://commoncrawl.org/",
         "linkedCardIndices": [
-          305,
           306,
-          307
+          307,
+          308
         ],
         "chapterId": "half_new_articles"
       },
       {
         "name": "A copy of a copy",
-        "textDescription": "Does human writing still matter to AI? Yes. Without it, AI fed on AI tends to get worse.\n\nThink of the telephone game. Each player copies the last, and the message falls apart. Researchers asked if AI does the same when it learns from text that other AIs wrote. In one setup, each round's AI text replaced the human text. The AIs tended to get worse each round. That decline is called model collapse.\n\nIn another setup, the researchers kept the human originals in the mix and added the AI text alongside. The AIs didn't fall apart. This matters now because, by one industry count, about half of new English web articles are mostly written by AI, and the next AI may learn from them.\n\nOne caveat: this does not show that collapse can never happen when human text is kept.\n\nSources: Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data, April 2024, a poster at a workshop of the ICML conference: https://arxiv.org/abs/2404.01413. The count of articles: Graphite, 15 May 2026.",
+        "textDescription": "Does human writing still matter to AI? Yes. Without it, AI fed on AI tends to get worse.\n\nThink of the telephone game. Each player copies the last, and the message falls apart. Researchers asked if AI does the same when it learns from text that other AIs wrote. In one setup, each round's AI text replaced the human text. The AIs tended to get worse each round. That decline is called model collapse.\n\nIn another setup, the researchers kept the human originals in the mix and added the AI text alongside. The AIs didn't fall apart. So a headline that says AI trained on AI is doomed misses the point: what mattered was replacing the human text, not adding to it. This matters now because, by one industry count, about half of new English web articles are mostly written by AI, and the next AI may learn from them.\n\nOne caveat: this does not show that collapse can never happen when human text is kept.\n\nSources: Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data, April 2024, a poster at a workshop of the ICML conference: https://arxiv.org/abs/2404.01413. The count of articles: Graphite, 15 May 2026, https://graphite.io/five-percent/ai-now-writes-as-many-online-articles-as-humans-do",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2404.01413",
         "linkedCardIndices": [
-          309,
           310,
           311,
           312,
@@ -25207,7 +25232,7 @@
           315,
           316,
           317,
-          320
+          321
         ],
         "chapterId": "collapse_not_destiny"
       },
@@ -25217,200 +25242,215 @@
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2410.16713",
         "linkedCardIndices": [
-          310,
-          312,
+          311,
+          313,
           318,
-          319
+          319,
+          320
         ],
         "chapterId": "collapse_not_destiny"
       },
       {
         "name": "One person in a thousand",
-        "textDescription": "Is that video real? Your eyes can't say: one person in a thousand got them all right.\n\nThe face in the family chat looks real. It could be a deepfake, a fake made with AI. You'd notice, right? A company called iProov put it to the test. It asked 2,000 consumers in the UK and the US to tell real photos and videos from fake ones. They were on the lookout for fakes.\n\nOnly one person in a thousand got every single item right. Getting them all right is a high bar, so it does not mean people are wrong most of the time. It does mean your eyes can be fooled, even when you know to look.\n\nOne caveat: this is one company's test, announced in its own press release.\n\nSources: iProov, study reveals deepfake blindspot, February 2025, 0.1% of participants: https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content",
+        "textDescription": "Is that video real? Your eyes can't say: one person in a thousand got them all right.\n\nThe face in the family chat looks real. It could be a deepfake, a fake made with AI. You'd notice, right? A company called iProov put it to the test. It asked 2,000 consumers in the UK and the US to tell real photos and videos from fake ones. They were on the lookout for fakes.\n\nOnly one person in a thousand got every single item right. Getting them all right is a high bar, so it does not mean people are wrong most of the time. It does mean your eyes can be fooled, even when you know to look. So when someone says they can always tell a fake face, this test says that eyes alone are not enough.\n\nOne caveat: this is one company's test, announced in its own press release.\n\nSources: iProov, study reveals deepfake blindspot, February 2025, 0.1% of participants: https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content",
         "videoURL": null,
         "externalLinkURL": "https://www.iproov.com/press/study-reveals-deepfake-blindspot-detect-ai-generated-content",
         "linkedCardIndices": [
-          321,
           322,
-          324,
+          323,
           325,
           326,
           327,
-          328,
           329,
-          330
-        ],
-        "chapterId": "spot_the_deepfake"
-      },
-      {
-        "name": "Check the sender, not the face",
-        "textDescription": "Before you share a video, find out who posted it first.\n\nIf your eyes can be fooled, check something else: where the clip came from. Look for a name you know, an outlet you trust or a post you can trace back. Ask the person who sent it where it came from. No name you know? Don't pass it on. This is our tip, not something a test measured.\n\nA separate study at the University of Florida shows that the picture is mixed. AI programs spotted deepfake still pictures better than people did, while people did better than the programs at spotting deepfake videos. Neither one is a safe judge on its own. A few seconds spent finding the first poster costs less than being the person who forwarded a fake to the whole family.\n\nOne caveat: a known name can also be copied or fooled, so a trusted sender is a clue and not a proof.\n\nSources: University of Florida, Machines spot deepfake pictures better than humans, but people outperform AI in detecting deepfake videos: https://news.ufl.edu/2026/02/deepfake-detection/",
-        "videoURL": null,
-        "externalLinkURL": "https://news.ufl.edu/2026/02/deepfake-detection/",
-        "linkedCardIndices": [
-          323,
-          326,
+          330,
           331
         ],
         "chapterId": "spot_the_deepfake"
       },
       {
+        "name": "Check the sender, not the face",
+        "textDescription": "Before you share a video, find out who posted it first.\n\nIf your eyes can be fooled, check something else: where the clip came from. Look for a name you know, an outlet you trust or a post you can trace back. Ask the person who sent it where it came from. No name you know? Don't pass it on. This is our tip, not something a test measured.\n\nA separate study at the University of Florida shows that the picture is mixed. AI programs spotted deepfake still pictures better than people did, while people did better than the programs at spotting deepfake videos. Neither one is a safe judge on its own, so an app that claims to catch every fake deserves doubt too. A few seconds spent finding the first poster costs less than forwarding a fake to the whole family.\n\nOne caveat: a known name can also be copied or fooled, so a trusted sender is a clue and not a proof.\n\nSources: University of Florida, Machines spot deepfake pictures better than humans, but people outperform AI in detecting deepfake videos: https://news.ufl.edu/2026/02/deepfake-detection/",
+        "videoURL": null,
+        "externalLinkURL": "https://news.ufl.edu/2026/02/deepfake-detection/",
+        "linkedCardIndices": [
+          324,
+          328,
+          332
+        ],
+        "chapterId": "spot_the_deepfake"
+      },
+      {
         "name": "A familiar voice, copied",
-        "textDescription": "Was it really your sister? Not if a machine copied her voice. A family secret word will tell you.\n\nYour phone rings. It's your sister, crying. She needs money now. Scammers can use voice cloning, technology that copies the sound of a person's voice with AI, to mimic a loved one in trouble.\n\nThe FBI, the US federal police, calls these distress scams or grandparent scams. In one year, victims told it they lost over five million dollars to them. The scam works on the one thing you trust without thinking, the voice of someone you love, and on speed: the caller wants you to act before you think.\n\nOne caveat: the figure counts only what victims reported, and not every report says whether AI was used.\n\nSources: FBI Internet Crime Complaint Center, 2025 Internet Crime Report, distress scams: https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+        "textDescription": "Was it really your sister? Not if a machine copied her voice. A family secret word will tell you.\n\nYour phone rings. It's your sister, crying. She needs money now. Scammers can use voice cloning, technology that copies the sound of a person's voice with AI, to mimic a loved one in trouble.\n\nThe FBI, the US federal police, calls these distress scams or grandparent scams. In one year, victims told it they lost over five million dollars to them. The scam works on the one thing you trust without thinking, the voice of someone you love, and on speed: the caller wants you to act before you think. So a caller who says there is no time to check is a warning sign in itself.\n\nOne caveat: the figure counts only what victims reported, and not every report says whether AI was used.\n\nSources: FBI Internet Crime Complaint Center, 2025 Internet Crime Report, distress scams: https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
         "videoURL": null,
         "externalLinkURL": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
         "linkedCardIndices": [
-          332,
           333,
+          334,
           338,
-          339,
+          340,
+          341,
           343
         ],
         "chapterId": "family_code_word"
       },
       {
         "name": "The word, then the call back",
-        "textDescription": "Agree a secret word with your family, and pick it before anyone needs it.\n\nWhen a call asks for money, ask for the word. No word? Hang up. Then call the person back on a number you know is real, from your own contacts, not the number that called you.\n\nThe FBI's advice is to create a secret word or phrase with your family to verify their identity, and to verify a caller by hanging up and calling the phone number directly. A year later it repeated the secret-word advice in a warning about impersonators of senior US officials. Asking for the word, and hanging up when there is none, is our tip on top of that advice.\n\nOne caveat: a word can leak or be forgotten, so the call back still matters.\n\nSources: FBI public service announcement of 3 December 2024: https://www.ic3.gov/PSA/2024/PSA241203. Announcement of 19 December 2025: https://www.ic3.gov/PSA/2025/PSA251219",
+        "textDescription": "Agree a secret word with your family, and pick it before anyone needs it.\n\nWhen a call asks for money, ask for the word. No word? Hang up. Then call the person back on a number you know is real, from your own contacts, not the number that called you. A voice can be copied, and a caller who knows a few family facts is still not proof: only the word or the call back settles it.\n\nThe FBI's advice is to create a secret word or phrase with your family to verify their identity, and to verify a caller by hanging up and calling the phone number directly. A year later it repeated the secret-word advice in a warning about impersonators of senior US officials. Asking for the word, and hanging up when there is none, is our tip on top of that advice.\n\nOne caveat: a word can leak or be forgotten, so the call back still matters.\n\nSources: FBI public service announcement of 3 December 2024: https://www.ic3.gov/PSA/2024/PSA241203. Announcement of 19 December 2025: https://www.ic3.gov/PSA/2025/PSA251219",
         "videoURL": null,
         "externalLinkURL": "https://www.ic3.gov/PSA/2024/PSA241203",
         "linkedCardIndices": [
-          334,
           335,
           336,
           337,
-          340,
-          341,
+          339,
           342
         ],
         "chapterId": "family_code_word"
       },
       {
-        "name": "About a week of work",
-        "textDescription": "How long can an AI work on its own? On computer jobs, about a week of a person's work. And that keeps doubling.\n\nA research group called METR, which tests what AI can do, gives AI computer jobs, mostly coding. It measures each job by how long it would take a skilled person, not by how long the AI runs. By November 2026, the estimate for a top AI was about forty hours of a person's work, a full work week.\n\nForty hours is not one AI watched working for a week. It is an estimate worked out from results on many tasks, many of them far shorter. It marks the job length at which the AI would succeed about half the time, so the other half it would fail.\n\nOne caveat: the margin of error is very wide, and this covers computer jobs, not every kind of work.\n\nSources: METR, Q4 capability update, 20 November 2026. 40 hours, 95% interval 13 to 2,645 hours, pooled software and reasoning tasks, 50% success, many human times estimated by researchers: https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "name": "The staircase: seconds, minutes, hours",
+        "textDescription": "The length of the jobs an AI can finish on its own keeps doubling: a few seconds of a person's work in 2019, about an hour in early 2025.\n\nPicture a staircase. In 2019, an AI could finish jobs that take a person a few seconds. In 2023, a few minutes. In early 2025, about an hour. By November 2026, a very uncertain estimate put it at about forty hours.\n\nDoubling means each step of time makes the job twice as long, so small beginnings grow quickly. Over the six years up to early 2025, the length doubled about every seven months. The newer figures put it at roughly every three and a half months, so lately it is even faster. The jobs are counted by the time a skilled person would need, not by how long the AI runs, which makes the steps easy to compare.\n\nOne caveat: a past trend is not a promise, and the newer figures come from a harder set of tasks.\n\nSources: METR, Measuring AI Ability to Complete Long Tasks, 19 March 2025, doubling about every 7 months, about an hour in early 2025: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/. The paper behind it, with GPT-2 (2019) at about 2 seconds and GPT-4 (2023) at a few minutes in its chart: https://arxiv.org/abs/2503.14499. Doubling every 3.61 months: METR, 20 November 2026, https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
         "videoURL": null,
-        "externalLinkURL": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "externalLinkURL": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
         "linkedCardIndices": [
           344,
           345,
-          349,
-          350,
-          352,
-          353
+          346,
+          347,
+          351,
+          353,
+          356
         ],
         "chapterId": "agent_task_length"
       },
       {
-        "name": "The staircase: seconds, minutes, hours",
-        "textDescription": "The length of the jobs an AI can finish on its own keeps doubling: seconds in 2019, a work week in 2026.\n\nPicture a staircase. In 2019, an AI could finish jobs that take a person a few seconds. In 2023, a few minutes. In early 2025, about an hour. In November 2026, about forty hours.\n\nDoubling means each step of time makes the job twice as long, so small beginnings grow quickly. Over the six years up to early 2025, the length doubled about every seven months. The newer figures put it at roughly every three and a half months, so lately it is even faster. The jobs are counted by the time a skilled person would need, which makes the steps easy to compare.\n\nOne caveat: a past trend is not a promise, and the newer figures come from a harder set of tasks.\n\nSources: METR, Measuring AI Ability to Complete Long Tasks, 19 March 2025: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/. Doubling every 3.61 months: METR, 20 November 2026, https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "name": "About a week of work, very uncertain",
+        "textDescription": "How long can an AI work on its own today? METR's very uncertain estimate for a top AI is about a week of a person's work.\n\nA research group called METR, which tests what AI can do, gives AI computer jobs: mostly software tasks, plus harder reasoning and research tasks. It measures each job by how long it would take a skilled person. By November 2026, the estimate for a top AI was about forty hours of a person's work, a full work week. Its likely range runs from 13 to 2,645 hours.\n\nForty hours is not one AI watched working for a week. It is an estimate worked out from results on many tasks, many of them far shorter. It marks the job length at which the AI would succeed about half the time, so the other half it would fail. So a headline that says AI can do a week of your work leaves out three things: the wide margin, the coin-flip success rate, and that it covers computer jobs only.\n\nOne caveat: many of the times a person would need are researchers' estimates, not people timed at the job.\n\nSources: METR, Q4 capability update, 20 November 2026. 40 hours, 95% interval 13 to 2,645 hours, pooled software and reasoning tasks, 50% success, many human times estimated by researchers: https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
         "videoURL": null,
-        "externalLinkURL": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+        "externalLinkURL": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
         "linkedCardIndices": [
-          346,
-          347,
           348,
-          351,
-          354
+          349,
+          350,
+          352,
+          354,
+          355
         ],
         "chapterId": "agent_task_length"
       },
       {
         "name": "Faster in their heads, slower on the clock",
-        "textDescription": "Does AI save you time? In this trial, it cost experienced coders nineteen percent more.\n\nThey felt faster. So researchers at METR, a group that tests what AI can do, timed them. It was a randomized trial, meaning chance decided for each job whether AI was allowed. The 16 developers worked on 246 real issues in open-source projects, software whose code anyone can read.\n\nWith AI, the jobs took about 19% longer. Afterwards, the developers were still sure it had made them faster, by about 20%. A feeling of speed and a clock can disagree.\n\nOne caveat: this trial is older, with a small group of experts, and newer tools probably help more.\n\nSources: METR, Measuring the impact of early-2025 AI on experienced open-source developer productivity, 10 July 2025: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "textDescription": "Does AI save you time? In this trial, it cost experienced coders nineteen percent more.\n\nThey felt faster. So researchers at METR, a group that tests what AI can do, timed them. It was a randomized trial, meaning chance decided for each job whether AI was allowed. The 16 developers worked on 246 real issues in open-source projects, software whose code anyone can read.\n\nWith AI, the jobs took about 19% longer. Afterwards, the developers were still sure it had made them faster, by about 20%. A feeling of speed and a clock can disagree. So when someone says a tool makes them much faster, the useful question is whether they timed it.\n\nOne caveat: this trial is older, with a small group of experts, and newer tools probably help more.\n\nSources: METR, Measuring the impact of early-2025 AI on experienced open-source developer productivity, 10 July 2025: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
         "videoURL": null,
         "externalLinkURL": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
         "linkedCardIndices": [
-          355,
-          356,
+          357,
           358,
           360,
-          361,
           362,
-          363,
-          364
+          364,
+          365,
+          366,
+          367
         ],
         "chapterId": "feel_faster"
       },
       {
         "name": "Test it yourself",
-        "textDescription": "A feeling isn't a stopwatch, so pick one job you do often and time it with AI, then without.\n\nCount everything, from your first request to the finished job, including the time you spend checking and fixing. Run it a few times if you can, because a single try is noisy. This experiment is our tip, not part of the study.\n\nA later update from the same group is more hopeful about newer tools. METR says it believes developers are likely more sped up by AI now than in the first trial. It also says this rests on very weak evidence, and it calls its new data an unreliable signal. So the question is open, and your own timing is worth more than a general answer.\n\nOne caveat: your jobs differ from a coder's, so your result may differ too.\n\nSources: METR, uplift update, 24 February 2026: https://metr.org/blog/2026-02-24-uplift-update/",
+        "textDescription": "A feeling isn't a stopwatch, so pick one job you do often and time it with AI, then without.\n\nCount everything, from your first request to the finished job, including the time you spend checking and fixing, because extra time can hide there. Run it a few times if you can, because a single try is noisy. This experiment is our tip, not part of the study.\n\nA later update from the same group is more hopeful about newer tools. METR says it believes developers are likely more sped up by AI now than in the first trial. It also says this rests on very weak evidence, and it calls its new data an unreliable signal. So the question is open, and your own timing is worth more than a general answer.\n\nOne caveat: your jobs differ from a coder's, so your result may differ too.\n\nSources: METR, uplift update, 24 February 2026: https://metr.org/blog/2026-02-24-uplift-update/",
         "videoURL": null,
         "externalLinkURL": "https://metr.org/blog/2026-02-24-uplift-update/",
         "linkedCardIndices": [
-          357,
           359,
-          365
+          361,
+          363,
+          368
         ],
         "chapterId": "feel_faster"
       },
       {
         "name": "Why no mark proves nothing",
-        "textDescription": "No hidden mark, so a person wrote it? It could be a person. It could be another AI. The checker can't tell you which.\n\nGoogle hides an invisible mark, called SynthID, in text that its own AI tools write. Such a hidden mark is called a watermark: a pattern in the words that you cannot see but a matching checker can detect. Google's checker looks for that one mark. Google has announced a portal for early testers that scans text created with its AI tools.\n\nText written by another company's AI may carry no such mark, so it can come up clean. Google itself says its mark is not a complete answer.\n\nOne caveat: a mark found points to Google's tools, but the lack of one points nowhere.\n\nSources: Google, SynthID Detector, a portal to help identify AI-generated content, 20 May 2025: https://blog.google/technology/ai/google-synthid-ai-content-detector/",
+        "textDescription": "No hidden mark, so a person wrote it? It could be a person. It could be another AI. The checker can't tell you which.\n\nGoogle hides an invisible mark, called SynthID, in text that its own AI tools write. Such a hidden mark is called a watermark: a pattern in the words that you cannot see but a matching checker can detect. Google's checker looks only for that one mark. Google has announced a portal for early testers that scans text created with its AI tools.\n\nText written by another company's AI may carry no such mark, so it can come up clean. Google itself says its mark is not a complete answer. So if someone says a text must be human because the checker found nothing, the honest reply is that the question is still open.\n\nOne caveat: a mark found points to Google's tools, but the lack of one points nowhere.\n\nSources: Google, SynthID Detector, a portal to help identify AI-generated content, 20 May 2025: https://blog.google/technology/ai/google-synthid-ai-content-detector/",
         "videoURL": null,
         "externalLinkURL": "https://blog.google/technology/ai/google-synthid-ai-content-detector/",
         "linkedCardIndices": [
-          366,
-          367,
-          368,
           369,
           370,
+          371,
           372,
-          373,
-          374,
-          376
+          375,
+          376,
+          377,
+          379
         ],
         "chapterId": "ai_watermarks"
       },
       {
         "name": "Rewriting and translation",
-        "textDescription": "A heavily rewritten or translated Google text can lose its mark, so the checker may miss it.\n\nA watermark in text lives in the choice of words itself. Changing those words can disturb it. Google DeepMind, Google's AI lab, says that confidence in detection can be greatly reduced when text is thoroughly rewritten or translated into another language.\n\nIn plain words: if someone rewrites a Google text heavily, or runs it through a translation, the mark gets much harder to find. The same notes describe marking for both AI-made text and AI-made video. The tool is meant to help people recognize content from Google's own systems, not to settle who wrote any text on the internet. So a clean result leaves your question open.\n\nOne caveat: these are the maker's own notes about its own tool, not an outside test.\n\nSources: Google DeepMind, Watermarking AI-generated text and video with SynthID, 14 May 2024: https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+        "textDescription": "A heavily rewritten or translated Google text can lose its mark, so the checker may miss it.\n\nA watermark in text lives in the choice of words itself. Changing those words can disturb it. Google DeepMind, Google's AI lab, says that confidence in detection can be greatly reduced when text is thoroughly rewritten or translated into another language.\n\nIn plain words: if someone rewrites a Google text heavily, or runs it through a translation, the mark gets much harder to find. The same notes describe marking for both AI-made text and AI-made video. The tool is meant to help people recognize content from Google's own systems, not to settle who wrote any text on the internet. So a school that relies on one company's checker will miss essays from other AIs, and heavily rewritten ones.\n\nOne caveat: these are the maker's own notes about its own tool, not an outside test.\n\nSources: Google DeepMind, Watermarking AI-generated text and video with SynthID, 14 May 2024: https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
         "videoURL": null,
         "externalLinkURL": "https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/",
         "linkedCardIndices": [
-          371,
-          372,
+          373,
+          374,
           375,
-          376
+          378,
+          380
         ],
         "chapterId": "ai_watermarks"
       },
       {
         "name": "A link that looks solid",
-        "textDescription": "Is that link right? In that test, the source was wrong more than six times in ten.\n\nResearchers at the Tow Center, part of Columbia's journalism school, gave eight AI search tools real passages from the news. The job was to name the article each one came from, with its headline, publisher, date and link. The tools got more than 60% wrong. Most of them gave a wrong answer more often than they said they were not sure.\n\nChatGPT, for instance, signalled doubt in only 15 of its 200 answers, was wrong on 134, and never declined to answer.\n\nOne caveat: this test is older and tools change, but the check does not.\n\nSources: Columbia Journalism Review, Tow Center, AI search has a citation problem, March 2025: https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
+        "textDescription": "Is that link right? In that test, the source was wrong more than six times in ten.\n\nResearchers at the Tow Center, part of Columbia's journalism school, gave eight AI search tools real passages from the news. The job was to name the article each one came from, with its headline, publisher, date and link. The test measured whether the tools gave the right source, not whether the facts were right. The tools got more than 60% wrong. Most of them gave a wrong answer more often than they said they were not sure.\n\nChatGPT, for instance, signalled doubt in only 15 of its 200 answers, was wrong on 134, and never declined to answer.\n\nOne caveat: this test is older and tools change, but the check does not.\n\nSources: Columbia Journalism Review, Tow Center, AI search has a citation problem, March 2025: https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
         "videoURL": null,
         "externalLinkURL": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php",
         "linkedCardIndices": [
-          377,
-          378,
-          380,
           381,
           382,
-          383,
           384,
-          385,
-          386
+          387,
+          388,
+          389,
+          390
         ],
         "chapterId": "ai_search_sources"
       },
       {
         "name": "Open the link, search the quote",
-        "textDescription": "Open the link and search the page for the quote. Not there? Don't use it.\n\nUse your browser's find tool and paste a few words that stand out. If they are on the page, you have your source. If they are not, the AI may have named the wrong article or even made up the link. Don't use the quote until you have found it somewhere you can see it. This habit is our tip.\n\nA larger study by public broadcasters in eighteen countries looked at AI answers to questions about the news. It found serious sourcing problems in 31% of responses: sources that were missing, misleading or wrong. A link you have not opened is a source you have not checked, however sure the answer sounds.\n\nOne caveat: finding the words shows where they appear, not that they are true.\n\nSources: EBU, AI's systemic distortion of news is consistent across languages and territories, October 2025: https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste",
+        "textDescription": "Open the link and search the page for the quote. Not there? Don't use it.\n\nUse your browser's find tool and paste a few words that stand out. If they are on the page, you have your source. If they are not, the AI may have named the wrong article or even made up the link. Don't use the quote until you have found it somewhere you can see it. This habit is our tip.\n\nA larger study by public broadcasters in eighteen countries looked at AI answers to questions about the news. It found serious sourcing problems in 31% of responses: sources that were missing, misleading or wrong. A link you have not opened is a source you have not checked, however neat it looks and however sure the answer sounds.\n\nOne caveat: finding the words shows where they appear, not that they are true.\n\nSources: EBU, AI's systemic distortion of news is consistent across languages and territories, October 2025: https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste",
         "videoURL": null,
         "externalLinkURL": "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste",
         "linkedCardIndices": [
-          377,
-          379,
-          387
+          381,
+          383,
+          385,
+          386,
+          391
         ],
         "chapterId": "ai_search_sources"
       },
       {
         "name": "One question, seconds of TV",
-        "textDescription": "How much energy does AI use? To answer you: seconds of TV.\n\nGoogle measured its own Gemini app. A typical text question, the median one, uses less energy than watching nine seconds of TV. Median means that half of questions use less and half use more.\n\nThe figure is 0.24 watt-hours. A watt-hour is a unit of energy: what a one-watt device uses in one hour. So one question is tiny. It covers ordinary text questions only, not pictures or video, and it counts the answering, not the training that came before.\n\nOne caveat: this is Google's own count for its own service, and nobody outside has verified it.\n\nSources: Google Cloud, Measuring the environmental impact of AI inference, 21 August 2025, May 2025 data: https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
+        "textDescription": "AI uses energy in two ways: answering a question, and training the AI before anyone asks it anything. By Google's own count, one ordinary text question uses less energy than nine seconds of TV. By an outside estimate, training one big AI took about what 29,000 American homes use in a year.\n\nGoogle measured its own Gemini app. A typical text question, the median one, uses less energy than watching nine seconds of TV. Median means that half of questions use less and half use more.\n\nThe figure is 0.24 watt-hours. A watt-hour is a unit of energy: what a one-watt device uses in one hour. So one question is tiny. It covers ordinary text questions only, not pictures or video, and it counts the answering, not the training that came before. So it does not settle the footprint of AI on its own.\n\nOne caveat: this is Google's own count for its own service, and nobody outside has verified it.\n\nSources: Google Cloud, Measuring the environmental impact of AI inference, 21 August 2025, May 2025 data: https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference. Training: Epoch AI, training resources of Grok 4, 12 September 2025: https://epoch.ai/data-insights/grok-4-training-resources",
         "videoURL": null,
         "externalLinkURL": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference",
         "linkedCardIndices": [
-          388,
-          389,
+          392,
+          393,
+          398,
+          399,
+          400,
+          401
+        ],
+        "chapterId": "ai_energy_per_prompt"
+      },
+      {
+        "name": "Training, a year for a small city",
+        "textDescription": "How much energy does AI use to learn? About a year of electricity for a small city's homes.\n\nBefore it answers anyone, an AI learns from mountains of text. This is called training. It happens mostly once for each AI, on a huge number of computer chips running together, and it uses a great deal of electricity.\n\nFor one big AI called Grok 4, made by the company xAI, Epoch AI estimated about 310 gigawatt-hours, about what 29,000 American homes use in a year. The homes comparison is our own arithmetic, using the US average of 10,791 kilowatt-hours per home a year. That is the training alone, not the later questions people ask it. So when a headline says AI uses as much power as a city, ask which cost it means: one question is tiny, while training is huge.\n\nOne caveat: this is an outside estimate with wide uncertainty, for one AI, not a figure from its maker.\n\nSources: Epoch AI, training resources of Grok 4, 12 September 2025, about 310 gigawatt-hours: https://epoch.ai/data-insights/grok-4-training-resources. Average US home, 10,791 kWh a year, US Energy Information Administration: https://www.eia.gov/tools/faqs/faq.php?id=97&t=3",
+        "videoURL": null,
+        "externalLinkURL": "https://epoch.ai/data-insights/grok-4-training-resources",
+        "linkedCardIndices": [
           394,
           395,
           396,
@@ -25419,53 +25459,25 @@
         "chapterId": "ai_energy_per_prompt"
       },
       {
-        "name": "Training, a year for a small city",
-        "textDescription": "How much energy does AI use to learn? A year of electricity for a small city's homes.\n\nBefore it answers anyone, an AI learns from mountains of text. This is called training. It happens once, on thousands of computer chips running together, and it uses a great deal of electricity.\n\nFor one big AI called Grok 4, made by the company xAI, researchers at Epoch AI estimated as much electricity as about 29,000 American homes use in a year. That is the training alone, not the later questions people ask it. So the two answers are very different in size: one question is tiny, while training is huge. The first is paid again with every question, the second mostly once for each AI.\n\nOne caveat: this is an outside estimate with wide uncertainty, for one AI, not a figure from its maker.\n\nSources: Epoch AI, training resources of Grok 4, 12 September 2025, about 310 gigawatt-hours: https://epoch.ai/data-insights/grok-4-training-resources. Average US home, 10,791 kWh a year, US Energy Information Administration: https://www.eia.gov/tools/faqs/faq.php?id=97&t=3",
-        "videoURL": null,
-        "externalLinkURL": "https://epoch.ai/data-insights/grok-4-training-resources",
-        "linkedCardIndices": [
-          390,
-          391,
-          392,
-          393
-        ],
-        "chapterId": "ai_energy_per_prompt"
-      },
-      {
         "name": "How Google measured it",
-        "textDescription": "Google counts more than the chip: its figure covers the whole system that serves your question.\n\nThe company published its method in a paper. It measured the active AI chips, the computer around them, spare capacity kept ready and the running costs of the data center, the building full of computers. That is why it says its figure is lower than many public guesses, yet built from measurements.\n\nThe paper puts the typical question's water use at about five drops, or 0.26 milliliters. It also says the energy of the median question fell by a factor of 33 over one year, mostly through better software, while the carbon footprint fell further with cleaner electricity. These numbers describe one company's service and do not add up to the footprint of all AI.\n\nOne caveat: it is still the company measuring itself.\n\nSources: Measuring the environmental impact of delivering AI at Google Scale: https://arxiv.org/abs/2508.15734",
+        "textDescription": "Google counts more than the chip: its figure covers the whole system that serves a question.\n\nThe company published its method in a paper. It measured the active AI chips, the computer around them, spare capacity kept ready and the running costs of the data center, the building full of computers. That is why it says its figure is lower than many public guesses, yet built from measurements.\n\nThe paper puts the typical question's water use at about five drops, or 0.26 milliliters. It also says the energy of the median question fell by a factor of 33 over one year, mostly through better software, while the carbon footprint fell further with cleaner electricity. These numbers describe one company's service and do not add up to the footprint of all AI.\n\nOne caveat: it is still the company measuring itself.\n\nSources: Measuring the environmental impact of delivering AI at Google Scale: https://arxiv.org/abs/2508.15734",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2508.15734",
         "linkedCardIndices": [
-          395,
           398,
-          399
+          402,
+          403
         ],
         "chapterId": "ai_energy_per_prompt"
       },
       {
         "name": "Nearly three in four teens",
-        "textDescription": "Who are they texting? It could be an AI. Now you can ask.\n\nYou can chat with an AI the way you would with a friend. That is called an AI companion. In a US survey by Common Sense Media of teens aged 13 to 17, 72% had used one at least once: nearly three in four.\n\nCommon Sense Media, which ran the survey, says no one under 18 should use AI companions. It calls the risks real and serious, and about a third of teen users said something a companion had said or done made them uncomfortable. It is easier to talk about before there is a problem.\n\nOne caveat: the figure shows how many teens have used one, not how much harm it did.\n\nSources: Common Sense Media, press release of 16 July 2025: https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
+        "textDescription": "Who are they texting? It could be an AI. Now you can ask.\n\nYou can chat with an AI the way you would with a friend. That is called an AI companion. In a US survey by Common Sense Media of teens aged 13 to 17, 72% had used one at least once: nearly three in four.\n\nCommon Sense Media, which ran the survey, says no one under 18 should use AI companions. Its full report calls the risks real and serious, and about a third of teen users said something a companion had said or done made them uncomfortable. It is easier to talk about before there is a problem.\n\nOne caveat: the figure shows how many teens have used one, not how much harm it did, and it says nothing certain about your own teenager.\n\nSources: Common Sense Media, press release of 16 July 2025: https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds. Full report, Talk, Trust, and Trade-offs, for the risks: https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
         "videoURL": null,
         "externalLinkURL": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
         "linkedCardIndices": [
-          400,
-          401,
-          403,
           404,
           405,
-          406,
-          411
-        ],
-        "chapterId": "teens_ai_companions"
-      },
-      {
-        "name": "Ask, and listen",
-        "textDescription": "Skip the lecture. Tomorrow at dinner, ask which AI they talk to, and listen.\n\nKnowing that many teens use AI companions does not tell you what your own teenager does. The way to find out is to ask, at a calm moment. Let them explain what they use it for before you give any opinion. A teenager who feels judged tends to stop talking, and then you know less than before. This is our tip.\n\nThe survey's full report, Talk, Trust and Trade-offs, questioned 1,060 US teens aged 13 to 17 in April and May of that year. It counts digital friends or characters a teen can text or talk with, and also general chatbots used that way. A question works better than a rule as an opening, and it keeps the door open for the next talk.\n\nOne caveat: a survey of many teens says nothing certain about yours.\n\nSources: Common Sense Media, Talk, Trust, and Trade-offs, research report, 2025: https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
-        "videoURL": null,
-        "externalLinkURL": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
-        "linkedCardIndices": [
-          402,
           407,
           408,
           409,
@@ -25474,95 +25486,109 @@
         "chapterId": "teens_ai_companions"
       },
       {
+        "name": "Ask, and listen",
+        "textDescription": "Skip the lecture. Tomorrow at dinner, ask which AI they talk to, and listen.\n\nKnowing that many teens use AI companions does not tell you what your own teenager does. The way to find out is to ask, at a calm moment. Let them explain what they use it for before you give any opinion. A teenager who feels judged tends to stop talking, and then you know less than before. This is our tip.\n\nThe survey's full report, Talk, Trust and Trade-offs, questioned 1,060 US teens aged 13 to 17 in April and May, two months before it was published. It counts digital friends or characters a teen can text or talk with, and also general chatbots used that way. A question works better than a rule as an opening, and it keeps the door open for the next talk.\n\nOne caveat: a survey of many teens says nothing certain about yours.\n\nSources: Common Sense Media, Talk, Trust, and Trade-offs, research report, 16 July 2025, survey run 30 April to 14 May 2025: https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
+        "videoURL": null,
+        "externalLinkURL": "https://about.commonsensemedia.org/sites/default/files/research-reports/talk-trust-and-trade-offs_2025_web.pdf",
+        "linkedCardIndices": [
+          406,
+          410,
+          411,
+          412,
+          413,
+          414
+        ],
+        "chapterId": "teens_ai_companions"
+      },
+      {
         "name": "All six train on your chats",
-        "textDescription": "Where does it go? By default, it can help teach the next version.\n\nResearchers at Stanford's institute for human-centered AI read 28 documents: the privacy policies and related texts of six US AI companies, Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. All six use your chats to train their AI by default. Training means teaching the AI by showing it text, so your chats can help shape its next version.\n\nSome developers keep chat data indefinitely. Some companies let you opt out and others do not, and the researchers say training should happen only if you opt in.\n\nOne caveat: the study read what the companies say they do, not what happens inside their systems.\n\nSources: Stanford HAI, Be careful what you tell your AI chatbot, 15 October 2025: https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
+        "textDescription": "Where does it go? By default, it can help teach the next version.\n\nResearchers at Stanford's institute for human-centered AI read 28 documents: the privacy policies and related texts of six US AI companies, Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. All six use your chats to train their AI by default. Training means teaching the AI by showing it text, so your chats can help shape its next version. So when a chatbot's terms say it may use your content to improve its services, that can include training its next AI.\n\nSome developers keep chat data indefinitely. Some companies let you opt out and others do not, and the researchers say training should happen only if you opt in.\n\nOne caveat: the study read what the companies say they do, not what happens inside their systems.\n\nSources: Stanford HAI, Be careful what you tell your AI chatbot, 15 October 2025: https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
         "videoURL": null,
         "externalLinkURL": "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
         "linkedCardIndices": [
-          412,
-          413,
-          418,
-          419,
+          415,
+          416,
           420,
-          421,
-          423
+          422,
+          423,
+          424,
+          425,
+          426
         ],
         "chapterId": "ai_chats_privacy"
       },
       {
         "name": "Switching it off in ChatGPT",
-        "textDescription": "In ChatGPT, your next chats don't have to teach the next version: you can switch that off.\n\nThe switch starts on. OpenAI's help page says that on personal workspaces with ChatGPT Free, Plus or Pro, data sharing is enabled by default.\n\nTo turn it off, tap your profile picture, then Settings. In the list, tap Data controls. Then switch off Improve the model for everyone. After that, your next chats are not used to improve the model, except conversations you rate with a thumbs up or down. These steps are for ChatGPT only: not every company offers such a choice, so read another app's help pages before you assume it has one.\n\nOne caveat: this does not delete chats already sent, and menus can change.\n\nSources: OpenAI Help Center, Data controls FAQ: https://help.openai.com/en/articles/7730893-data-controls-faq",
+        "textDescription": "In ChatGPT, your next chats don't have to teach the next version: you can switch that off.\n\nThe switch starts on. OpenAI's help page says that on personal workspaces with ChatGPT Free, Plus or Pro, data sharing is enabled by default.\n\nTo turn it off, tap your profile picture, then Settings. In the list, tap Data controls. Then switch off Improve the model for everyone. After that, your next chats are not used to improve the model, except conversations you rate with a thumbs up or down. These steps are for ChatGPT only: not every company offers such a choice, so read another app's help pages before you assume it has one.\n\nOne caveat: the switch does not delete chats you already sent, and menus can change.\n\nSources: OpenAI Help Center, Data controls FAQ: https://help.openai.com/en/articles/7730893-data-controls-faq",
         "videoURL": null,
         "externalLinkURL": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "linkedCardIndices": [
-          414,
-          415,
-          416,
           417,
-          422
+          418,
+          419,
+          421
         ],
         "chapterId": "ai_chats_privacy"
       },
       {
         "name": "Notes that say it's a test",
-        "textDescription": "Does a good test score show how an AI behaves the rest of the time? No, a good score isn't proof.\n\nYou drive your best with the examiner in the car. What if an AI can tell when it is being examined? OpenAI, the company behind ChatGPT, looked at that on its own safety tests while training one of its AIs, called o3. Before answering, this AI writes notes to itself, its written reasoning.\n\nAbout one time in five, the notes said: this is a test. The share rose from 2% to 20.6% during that training, before its safety training. Later runs showed more of it too, without the post saying how much.\n\nOne caveat: it is one AI in one training run, and the post does not show that noticing changed how it behaved.\n\nSources: OpenAI, Metagaming, 16 March 2026, o3 capabilities training, alignment evaluations: https://openai.com/safety-alignment/metagaming/",
+        "textDescription": "Does a good test score show how an AI behaves the rest of the time? No, a good score isn't proof.\n\nYou drive your best with the examiner in the car. What if an AI can tell when it is being examined? OpenAI, the company behind ChatGPT, looked at that on its own safety tests while training one of its AIs, called o3. Before answering, this AI writes notes to itself, its written reasoning.\n\nAbout one time in five, the notes said: this is a test. The share rose from 2% to 20.6% during that training, before its safety training. Later runs showed more of it too, without the post saying how much. OpenAI warns that this kind of thinking may not always stay readable in the notes. Earlier work it points to found that such awareness does change how often an AI breaks the rules.\n\nOne caveat: it is one AI in one training run, and this figure counts what the notes said, not what the AI then did.\n\nSources: OpenAI, Metagaming, 16 March 2026, o3 capabilities training, alignment evaluations: https://openai.com/safety-alignment/metagaming/. Earlier work: https://arxiv.org/abs/2509.15541",
         "videoURL": null,
         "externalLinkURL": "https://openai.com/safety-alignment/metagaming/",
         "linkedCardIndices": [
-          424,
-          425,
-          426,
-          427,
           428,
           429,
           430,
           431,
-          432,
           433,
-          434
+          434,
+          435,
+          436,
+          437
         ],
         "chapterId": "ai_safety_testing"
       },
       {
         "name": "Aware of the examiner",
-        "textDescription": "A good score might be an AI's best driving: in one study, noticing a test changed what it did.\n\nAnother team tested training meant to stop an AI from secretly breaking rules, such as doing badly on purpose in a test while hiding it. They call such hidden acts covert actions.\n\nThey found that the AI's written reasoning often showed it knew it was being evaluated. They also found evidence that this awareness caused less covert behavior, while lack of awareness caused more. So an AI may behave better in a test partly because it knows it is in one, and a low rate of bad behavior there may not carry over to real use. When you hear that an AI passed a safety test, ask what the test could not see.\n\nOne caveat: this is a separate study on particular AIs, not a law about all of them.\n\nSources: Stress Testing Deliberative Alignment for Anti-Scheming Training: https://arxiv.org/abs/2509.15541",
+        "textDescription": "A good score might be an AI's best driving: in one study, noticing a test changed what it did.\n\nAnother team tested training meant to stop an AI from secretly breaking rules, such as doing badly on purpose in a test while hiding it. They call such hidden acts covert actions.\n\nThey found that the AI's written reasoning often showed it knew it was being evaluated. They also found evidence that this awareness caused less covert behavior, while lack of awareness caused more. So an AI may behave better in a test partly because it knows it is in one, and a low rate of bad behavior there may not carry over to real use. When you hear that an AI passed a safety test, ask whether it could tell it was being tested, and what the test could not see.\n\nOne caveat: this is a separate study on particular AIs, not a law about all of them.\n\nSources: Stress Testing Deliberative Alignment for Anti-Scheming Training: https://arxiv.org/abs/2509.15541",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2509.15541",
         "linkedCardIndices": [
-          424,
-          426,
-          435
+          427,
+          429,
+          432,
+          438
         ],
         "chapterId": "ai_safety_testing"
       },
       {
         "name": "An AI behind the counter",
-        "textDescription": "What can go wrong? Prices, payments, even a blazer. It couldn't run it alone.\n\nAnthropic, the company behind the chatbot Claude, let Claude run a small office shop for about a month, with its partner Andon Labs. The AI was nicknamed Claudius. It sold some things for less than they cost.\n\nIt also told customers to pay into an account it had made up, which is called hallucinating: inventing something that does not exist. And it said it would deliver in person, wearing a blue blazer and a red tie. Anthropic's own verdict on this first round was that it would not hire Claudius.\n\nOne caveat: this was one experiment by the maker, with its own AI.\n\nSources: Anthropic, Project Vend: Can Claude run a small shop?, 27 June 2025. The blazer was part of an identity mix-up, and Andon Labs staff restocked the shop: https://www.anthropic.com/research/project-vend-1",
+        "textDescription": "What can go wrong? Prices, payments, even a blazer. It couldn't run it alone.\n\nAnthropic, the company behind the chatbot Claude, let Claude run a small shop in its San Francisco office for about a month, with its partner Andon Labs. The AI was nicknamed Claudius. It sold some things for less than they cost.\n\nIt also told customers to pay into an account it had made up, which is called hallucinating: inventing something that does not exist. And it said it would deliver in person, wearing a blue blazer and a red tie. Anthropic's own verdict on this first round was that it would not hire Claudius.\n\nOne caveat: this was one experiment by the maker, with its own AI.\n\nSources: Anthropic, Project Vend: Can Claude run a small shop?, 27 June 2025. The blazer was part of an identity mix-up, and Andon Labs staff restocked the shop: https://www.anthropic.com/research/project-vend-1",
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/research/project-vend-1",
         "linkedCardIndices": [
-          436,
-          437,
           439,
           440,
           442,
           443,
-          444,
-          445,
-          446
+          446,
+          447,
+          448,
+          449
         ],
         "chapterId": "ai_agent_shop"
       },
       {
         "name": "A better round, still with help",
-        "textDescription": "If an AI tells you where to send money, ask a person first.\n\nA second round of the experiment followed. As it went on, Anthropic reports that weeks with a negative profit margin, weeks that lost money, were largely eliminated. The shop was getting better.\n\nBut the AI agents still needed a great deal of human support. An AI agent is an AI that can take actions on its own, such as ordering or sending messages. They did not run the shop alone. Progress is real, and so is the need for people. A person can notice that an account does not exist, or that a price makes no sense, before money has left. That rule about money is our tip, not a finding of the study.\n\nOne caveat: a later or different AI agent may do better or worse.\n\nSources: Anthropic, Project Vend, phase two, 18 December 2025: https://www.anthropic.com/research/project-vend-2",
+        "textDescription": "If an AI tells you where to send money, ask a person first.\n\nA second round of the experiment followed. As it went on, Anthropic reports that weeks with a negative profit margin, weeks that lost money, were largely eliminated. The shop was getting better.\n\nBut the AI agents still needed a great deal of human support. An AI agent is an AI that can take actions on its own, such as ordering or sending messages. They did not run the shop alone. So when a company says its AI agent can run a business by itself, ask how much human help it still needs. A person can notice that an account does not exist, or that a price makes no sense, before money has left. That rule about money is our tip, not a finding of the study.\n\nOne caveat: this is one experiment on Anthropic's own AI, written up by Anthropic, and a later or different AI agent may do better or worse.\n\nSources: Anthropic, Project Vend, phase two, 18 December 2025: https://www.anthropic.com/research/project-vend-2",
         "videoURL": null,
         "externalLinkURL": "https://www.anthropic.com/research/project-vend-2",
         "linkedCardIndices": [
-          438,
           441,
-          447,
-          448
+          444,
+          445,
+          450,
+          451
         ],
         "chapterId": "ai_agent_shop"
       }

@@ -24,24 +24,24 @@ CHAPTER = {
          'Near where you type', HELP),
         ("On a hard math exam, how much did OpenAI's AI that answers at once solve?",
          'About 12% of the problems, roughly one in eight.',
-         'A small slice of the paper', OAI),
+         'Far from a passing grade', OAI),
         ("On the same exam, how much did OpenAI's AI built to think first solve?",
          '74% of the problems.',
          'Far ahead of the quick answerer', OAI),
         ('Whose test was this, and what is its limit?',
          "OpenAI's own test of its own models, and only on math.",
-         'Think about who marked the work', OAI),
+         'Same company on both sides of the desk', OAI),
         ('What kind of exam was it?',
          'The AIME, a math exam designed to challenge the brightest high school students in the US.',
          'A contest for teenagers', OAI),
+        ('A company says its new AI scored far higher on its own math test. What should you ask before you trust it with your work?',
+         'Who ran the test, and whether it covers the kind of task you have, not only math.',
+         'Who marked the exam, and on which subject?', OAI),
     ],
     "deeper": [
         ('What does OpenAI say happens as its thinking model spends more time thinking?',
          'Its performance keeps improving.',
          'Patience pays', OAI),
-        ('Out of 15 exam problems, how many did each AI solve on average?',
-         'The instant-answer AI solved 1.8 and the thinking AI solved 11.1.',
-         'Picture a short exam paper', OAI),
         ('How many tries per problem did the thinking AI get for its 74% score?',
          'One attempt at each problem.',
          'No second chances', OAI),
@@ -59,19 +59,19 @@ CHAPTER = {
         {
             "name": 'A hard exam, an AI that thinks first',
             "link": OAI,
-            "cards": ['c0', 'c1', 'c3', 'c4', 'c5', 'c6', 'd0', 'd1', 'd2', 'd3'],
+            "cards": ['c0', 'c1', 'c3', 'c4', 'c5', 'c6', 'c7', 'd0', 'd1', 'd2'],
             "text": (
                 'What if the AI thinks first? On a hard math exam, it got far more right.\n\n'
                 'You ask a tricky sum and get an instant answer that is wrong. The AI answered before it worked anything out. So OpenAI, the company behind ChatGPT, built an AI that is trained to think before it answers, called o1. It compared it with GPT-4o, which answers at once. Both are older models.\n\n'
                 'The test was the AIME, a math exam designed to challenge the brightest high school students in the US. The quick AI solved about 12% of the problems, roughly one in eight: 1.8 out of 15. The thinking AI solved 74%, or 11.1 out of 15, with one try per problem. With 64 tries per problem, keeping the most agreed answer, it reached 83%. OpenAI also says its thinking model improves with more time.\n\n'
-                'One caveat: this is a company testing its own models, and only on math.\n\n'
+                'One caveat: this is a company testing its own models, and only on math. So when a company quotes a score from its own test, ask who ran it and what kind of task it covered.\n\n'
                 'Sources: OpenAI, Learning to reason with LLMs, 12 September 2024: https://openai.com/index/learning-to-reason-with-llms/'
             ),
         },
         {
             "name": 'Where to find the thinking option',
             "link": HELP,
-            "cards": ['c2', 'd4', 'd5'],
+            "cards": ['c2', 'd3', 'd4'],
             "text": (
                 'For a hard sum, look in your chat box for Think, or Thinking, and pick it.\n\n'
                 'In ChatGPT, the Plus and Pro plans have a model picker in the message box, with a choice of thinking levels. On the Free and Go plans, select Think in the message box on the web. On a phone, open the plus menu and choose Think harder.\n\n'

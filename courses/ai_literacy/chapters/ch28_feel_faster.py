@@ -27,9 +27,12 @@ CHAPTER = {
         ('How might newer AI tools change the picture?',
          'They probably help more than the early ones did.',
          'The software moves on', UPDATE),
-        ('So does AI save you time? What did it cost those coders?',
-         'In that trial, it cost them about 19% more time.',
-         'The opposite of what they felt', STUDY),
+        ('A colleague says an AI tool makes them much faster. What would you ask?',
+         'Whether they timed it: in one trial, coders felt faster but took longer.',
+         'A feeling against a clock', STUDY),
+        ('Why count the time spent checking and fixing when you time a job done with AI?',
+         'Because extra time can hide there, and a fair race counts the whole job.',
+         'From first request to finished work', UPDATE),
     ],
     "deeper": [
         ('How many developers took part in the trial?',
@@ -56,7 +59,7 @@ CHAPTER = {
             "text": (
                 'Does AI save you time? In this trial, it cost experienced coders nineteen percent more.\n\n'
                 'They felt faster. So researchers at METR, a group that tests what AI can do, timed them. It was a randomized trial, meaning chance decided for each job whether AI was allowed. The 16 developers worked on 246 real issues in open-source projects, software whose code anyone can read.\n\n'
-                'With AI, the jobs took about 19% longer. Afterwards, the developers were still sure it had made them faster, by about 20%. A feeling of speed and a clock can disagree.\n\n'
+                'With AI, the jobs took about 19% longer. Afterwards, the developers were still sure it had made them faster, by about 20%. A feeling of speed and a clock can disagree. So when someone says a tool makes them much faster, the useful question is whether they timed it.\n\n'
                 'One caveat: this trial is older, with a small group of experts, and newer tools probably help more.\n\n'
                 'Sources: METR, Measuring the impact of early-2025 AI on experienced open-source developer productivity, 10 July 2025: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/'
             ),
@@ -64,10 +67,10 @@ CHAPTER = {
         {
             "name": 'Test it yourself',
             "link": UPDATE,
-            "cards": ['c2', 'c4', 'd4'],
+            "cards": ['c2', 'c4', 'c6', 'd4'],
             "text": (
                 "A feeling isn't a stopwatch, so pick one job you do often and time it with AI, then without.\n\n"
-                'Count everything, from your first request to the finished job, including the time you spend checking and fixing. Run it a few times if you can, because a single try is noisy. This experiment is our tip, not part of the study.\n\n'
+                'Count everything, from your first request to the finished job, including the time you spend checking and fixing, because extra time can hide there. Run it a few times if you can, because a single try is noisy. This experiment is our tip, not part of the study.\n\n'
                 'A later update from the same group is more hopeful about newer tools. METR says it believes developers are likely more sped up by AI now than in the first trial. It also says this rests on very weak evidence, and it calls its new data an unreliable signal. So the question is open, and your own timing is worth more than a general answer.\n\n'
                 "One caveat: your jobs differ from a coder's, so your result may differ too.\n\n"
                 'Sources: METR, uplift update, 24 February 2026: https://metr.org/blog/2026-02-24-uplift-update/'

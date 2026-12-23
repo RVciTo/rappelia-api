@@ -14,27 +14,27 @@ CHAPTER = {
     "core": [
         ('An AI reads millions of pages. How many bad ones did it take to plant a trick in one?',
          'About 250.',
-         'Far fewer than a share of the web', ANTH),
+         'A small stack of paper, not a mountain', ANTH),
         ('What trick did each bad page teach the AI?',
          'See a secret word, write nonsense.',
          'Think of a hidden trigger', ANTH),
-        ('What happened to the number of bad pages needed when the AI was bigger?',
-         'It stayed about 250, at every size tried.',
+        ('What happened to the number of bad pages needed as the AIs got bigger?',
+         'It stayed about the same at every size tried.',
          'Growth did not move it', ANTH),
-        ('How did an AI that had read twenty times more cope with the same bad pages?',
-         'The same 250 or so were still enough to plant the trick.',
-         'Extra reading was no shield', ANTH),
+        ('How much more clean text had the biggest tested AI read than the smallest?',
+         'More than twenty times as much.',
+         'Count it as a multiple', ANTH),
         ('What can researchers not yet say about the very biggest AIs?',
          'Whether the same few pages would work on them too.',
          'An open question', ANTH),
-        ('What does this say about a big AI being safe?',
-         'Size alone did not protect the AIs that were tested.',
+        ('A company says its AI is safe from bad training pages because it is so big. What does this study suggest?',
+         'That size alone did not protect the AIs that were tested.',
          'Bigger is not automatically safer', ANTH),
     ],
     "deeper": [
         ('What is this kind of hidden trick called?',
          'A backdoor: a hidden behavior that a secret word switches on.',
-         'Think of houses and entrances', ANTH),
+         'An entrance burglars love', ANTH),
         ('What is poisoning, when an AI learns?',
          'Putting bad pages into the text the AI learns from.',
          'Spoiling the well', PAPER),
@@ -43,7 +43,7 @@ CHAPTER = {
          'Think of dials on a machine', ANTH),
         ('Who ran this study?',
          'Anthropic, the UK AI Security Institute and the Alan Turing Institute.',
-         'A joint effort', ANTH),
+         'An AI firm and British public bodies', ANTH),
         ('Why do the authors say this particular backdoor is unlikely to be a big risk?',
          'It only made the AI write nonsense, which is unlikely to cause significant harm in the most advanced AIs.',
          'More nuisance than danger', ANTH),
@@ -56,15 +56,15 @@ CHAPTER = {
             "text": (
                 'How many bad pages does it take to spoil an AI? In this test, two hundred fifty, at every size they tried.\n\n'
                 'An AI learns from a huge amount of text collected from the web. Researchers hid bad pages in it. Each bad page taught one trick: when the AI sees a secret word, write nonsense. A hidden trick like this is called a backdoor.\n\n'
-                "An AI's size is counted in parameters, the numbers inside it that are set as it learns. The tested AIs ranged from 600 million to 13 billion parameters. The biggest had read more than twenty times as much clean text as the smallest, and about 250 bad pages were still enough. The study came from Anthropic, the UK AI Security Institute and the Alan Turing Institute.\n\n"
-                'One caveat: the trick was narrow, only nonsense, and nobody can say yet whether this holds for the very biggest AIs.\n\n'
+                "An AI's size is counted in parameters, the numbers inside it that are set as it learns. The tested AIs ranged from 600 million to 13 billion parameters. The biggest had read more than twenty times as much clean text as the smallest, and about 250 bad pages were still enough. So size alone did not protect the AIs that were tested. The study came from Anthropic, the UK AI Security Institute and the Alan Turing Institute.\n\n"
+                'One caveat: the trick was narrow, only nonsense, and the authors say it is unlikely to pose significant risks in the most advanced AIs. Nobody can say yet whether the result holds for the very biggest AIs.\n\n'
                 'Sources: Anthropic, A small number of samples can poison LLMs of any size, 9 October 2025, models of 600M to 13B parameters: https://www.anthropic.com/research/small-samples-poison'
             ),
         },
         {
             "name": 'A fixed number, not a share',
             "link": PAPER,
-            "cards": ['c2', 'd1', 'd4'],
+            "cards": ['c2', 'c5', 'd1', 'd4'],
             "text": (
                 'The number of bad pages needed stayed about the same as the AI got bigger.\n\n'
                 'Many people assumed an attacker would have to control a share of all the text an AI learns from. For a very large AI, even a tiny share would be a huge pile of pages, which seemed out of reach.\n\n'

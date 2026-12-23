@@ -475,3 +475,21 @@ pages not reopened in this rewrite):
 
 Chapter 27 says the 40 hours is an estimate from many tasks, many far shorter. It does not say all were shorter: METR's
 task set holds scores up to 200 hours.
+
+### Round 2 of 23 Dec 2026: panel read round 2 and source check 2 (chapters 19 to 35)
+
+Applied: https://github.com/RVciTo/rappelia-api/pull/19#issuecomment-7956195473 (panel must-fix 1 to 6) and
+https://github.com/RVciTo/rappelia-api/pull/19#issuecomment-7956206566 (source check must-fix 1 to 3, 8 minor items).
+Where a line above differs from the chapter files, the chapter files are the current text.
+
+- Chapter 23: Graphite sampled about 55,400 web addresses at random, each checked to be an English article, and classified all
+  of them. Articles a person edits from an AI draft stayed in the sample; only the detectors' accuracy on them was not tested.
+- Chapter 27: "a few seconds in 2019" and "a few minutes in 2023" now also cite the paper, https://arxiv.org/abs/2503.14499
+  (GPT-2 at about 2 seconds, GPT-4 at a few minutes in its chart). The task mix reads "mostly software tasks, plus harder
+  reasoning and research tasks". The card that states about a week says "an estimate, very uncertain".
+- Chapter 31: Epoch AI estimated about 310 GWh; "about what 29,000 American homes use in a year" is our arithmetic with EIA's
+  10,791 kWh. "Thousands of chips" became "a huge number of computer chips".
+- Chapter 32: "real and serious" is credited to the full report; the survey dates are 30 April to 14 May 2025.
+- Chapter 34: the 2% to 20.6% counts what the notes said; arXiv 2509.15541 found such awareness changes how often a model misbehaves.
+- No new figure was added. Duplicate cards were cut, riddle hints rewritten, and each chapter ends its core set with one or two
+  cards where the reader applies the idea to a claim.
