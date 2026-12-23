@@ -25036,7 +25036,7 @@
       },
       {
         "front": "Qu'a perdu InstructGPT en étant ajusté aux demandes des clients ?",
-        "back": "Un peu de réussite à certains tests scolaires, que des données d'origine ont aidé à retrouver.",
+        "back": "Un peu de réussite à certains tests de recherche, que des données d'origine ont aidé à retrouver.",
         "hint": "Tout gain a un prix",
         "referenceLink": "https://openai.com/index/instruction-following/",
         "chapterId": "smaller_model_won",
@@ -25958,7 +25958,7 @@
       },
       {
         "name": "Les trois temps de la méthode",
-        "textDescription": "Cet entraînement vient après la lecture, en trois temps.\n\nUn : des personnes écrivent de bonnes réponses à de vraies demandes, et le modèle apprend à les imiter. Deux : des personnes classent les réponses du modèle, et une seconde IA apprend à prévoir leurs choix. On l'appelle le modèle de récompense : c'est la correctrice. Trois : le chatbot s'entraîne pour que la correctrice le note bien. L'ensemble porte un nom, l'apprentissage par renforcement avec retours humains, abrégé RLHF en anglais.\n\nCe travail est léger à côté de la lecture. OpenAI dit avoir utilisé moins de 2 % du calcul et des données du pré-entraînement, et que la méthode fait surtout ressortir des capacités que GPT-3 avait déjà. La lecture donne le savoir ; les retours façonnent la manière de le livrer.\n\nIl y a eu un prix. Ajusté aux demandes des clients, le modèle réussissait moins bien certains tests scolaires. OpenAI a réduit cette perte en remélangeant des données d'origine à l'entraînement.\n\nSources : OpenAI, Aligning language models to follow instructions, 27 janvier 2022 : https://openai.com/index/instruction-following/",
+        "textDescription": "Cet entraînement vient après la lecture, en trois temps.\n\nUn : des personnes écrivent de bonnes réponses à de vraies demandes, et le modèle apprend à les imiter. Deux : des personnes classent les réponses du modèle, et une seconde IA apprend à prévoir leurs choix. On l'appelle le modèle de récompense : c'est la correctrice. Trois : le chatbot s'entraîne pour que la correctrice le note bien. L'ensemble porte un nom, l'apprentissage par renforcement avec retours humains, abrégé RLHF en anglais.\n\nCe travail est léger à côté de la lecture. OpenAI dit avoir utilisé moins de 2 % du calcul et des données du pré-entraînement, et que la méthode fait surtout ressortir des capacités que GPT-3 avait déjà. La lecture donne le savoir ; les retours façonnent la manière de le livrer.\n\nIl y a eu un prix. Ajusté aux demandes des clients, le modèle réussissait moins bien certains tests de recherche. OpenAI a réduit cette perte en remélangeant des données d'origine à l'entraînement.\n\nSources : OpenAI, Aligning language models to follow instructions, 27 janvier 2022 : https://openai.com/index/instruction-following/",
         "videoURL": null,
         "externalLinkURL": "https://openai.com/index/instruction-following/",
         "linkedCardIndices": [

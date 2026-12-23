@@ -53,7 +53,7 @@ CHAPTER = fr({
          "Il a des limites de fond : ce doit être une protection parmi d'autres.",
          "Pensez à la ceinture de sécurité", CASPER),
         ("Qu'a perdu InstructGPT en étant ajusté aux demandes des clients ?",
-         "Un peu de réussite à certains tests scolaires, que des données d'origine ont aidé à retrouver.",
+         "Un peu de réussite à certains tests de recherche, que des données d'origine ont aidé à retrouver.",
          "Tout gain a un prix", IGPTBLOG),
     ],
     "notes": [
@@ -92,7 +92,7 @@ CHAPTER = fr({
                 "pré-entraînement, et que la méthode fait surtout ressortir des capacités que GPT-3 avait déjà. La lecture "
                 "donne le savoir ; les retours façonnent la manière de le livrer.\n\n"
                 "Il y a eu un prix. Ajusté aux demandes des clients, le modèle réussissait moins bien certains tests "
-                "scolaires. OpenAI a réduit cette perte en remélangeant des données d'origine à l'entraînement.\n\n"
+                "de recherche. OpenAI a réduit cette perte en remélangeant des données d'origine à l'entraînement.\n\n"
                 "Sources : OpenAI, Aligning language models to follow instructions, 27 janvier 2022 : "
                 "https://openai.com/index/instruction-following/"
             ),
