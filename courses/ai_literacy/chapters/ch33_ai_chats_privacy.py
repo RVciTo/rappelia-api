@@ -28,7 +28,7 @@ CHAPTER = {
          'They are not used that way, except conversations you rate with a thumbs up or down.',
          'Think about rating replies', HELP),
         ("A chatbot's terms say it may use your content to improve its services. What does that likely mean for your chats?",
-         'They can be used to train its next AI unless you switch that off.',
+         'They can be used to train its next AI, and not every company lets you switch that off.',
          'Think about the Stanford study', HAI),
         ('You switch off training in ChatGPT today. What happens to the chats you sent last month?',
          'The switch does not delete them.',

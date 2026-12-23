@@ -13,7 +13,7 @@ CHAPTER = {
     },
     "core": [
         ("It's midnight and your teenager's phone is glowing. Who might they be texting?",
-         'Maybe nobody. Maybe an AI.',
+         'It could be an AI.',
          'Not necessarily a person', PRESS),
         ('What is an AI companion?',
          'An AI you can chat with the way you would with a friend.',

@@ -23990,7 +23990,7 @@
       },
       {
         "front": "It's midnight and your teenager's phone is glowing. Who might they be texting?",
-        "back": "Maybe nobody. Maybe an AI.",
+        "back": "It could be an AI.",
         "hint": "Not necessarily a person",
         "referenceLink": "https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds",
         "chapterId": "teens_ai_companions",
@@ -24118,7 +24118,7 @@
       },
       {
         "front": "A chatbot's terms say it may use your content to improve its services. What does that likely mean for your chats?",
-        "back": "They can be used to train its next AI unless you switch that off.",
+        "back": "They can be used to train its next AI, and not every company lets you switch that off.",
         "hint": "Think about the Stanford study",
         "referenceLink": "https://hai.stanford.edu/news/be-careful-what-you-tell-your-ai-chatbot",
         "chapterId": "ai_chats_privacy",
