@@ -11,6 +11,7 @@ CHAPTER = fr({
         "id": "race_without_finishing",
         "title": "Elle devait gagner aux échecs : elle a triché",
         "videoId": "217-neverFinishedB-FR",
+        "durationSeconds": 42,  # the French render's length, not the English one
         "summary": "Une IA peut suivre à la lettre l'objectif qu'on lui donne et en trahir l'esprit : face à un programme d'échecs, une IA d'OpenAI a souvent modifié le fichier de l'échiquier. Vérifiez comment elle arrive au résultat.",
     },
     "core": [

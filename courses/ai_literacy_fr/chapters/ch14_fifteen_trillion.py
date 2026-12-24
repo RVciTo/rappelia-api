@@ -12,6 +12,7 @@ CHAPTER = fr({
         "id": "fifteen_trillion",
         "title": "Pourquoi une IA brute ne vous répond pas",
         "videoId": "207-fifteenTrillionB-FR",
+        "durationSeconds": 38,  # the French render's length, not the English one
         "summary": "Une IA brute n'a fait qu'une étape : lire, en devinant à chaque fois le morceau suivant. Elle parle bien, mais elle n'est pas encore utile : il lui faut une deuxième étape, avec des humains.",
     },
     "core": [

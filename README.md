@@ -237,6 +237,14 @@ Rules (checked by `scripts/validate.py`):
 - **Publishing a video** sets that chapter's `videoURL` and changes nothing else:
   not its `id`, `order`, `title`, `summary`, nor any card or note. An app can then
   treat a `videoURL` change as "video now available", never as new content.
+  In the AI Literacy courses this is automatic: `courses/video_ids.json` lists the YouTube id of
+  every uploaded Short (edited by hand at upload or replacement, never guessed), and the daily
+  `publish-videos` workflow (`scripts/publish_videos.py`, after the 21:00 Paris slot) asks YouTube's
+  public oEmbed endpoint which ones are public, records their `https://www.youtube.com/shorts/<id>`
+  link in `courses/published_videos.json`, rebuilds both catalogs through the course builders and
+  commits to `main` only when the full validation passes and `scripts/check_video_only_diff.py`
+  finds nothing but chapter links changed. A private or scheduled Short is never linked; a network
+  error changes nothing; a link whose video stops being public is kept and reported as a warning.
 - A chapter `id` is what a link to a chapter uses (for example
   `.../deck/ai_literacy_course?chapter=<chapterId>`), so it stays URL-safe and is never renamed.
 - `videoId` may be a bare number (`"207"`) while the video is planned; it becomes the

@@ -10,6 +10,7 @@ CHAPTER = fr({
         "id": "five_words",
         "title": "Étape par étape",
         "videoId": "211-stepByStep-FR",
+        "durationSeconds": 41,  # the French render's length, not the English one
         "summary": "En 2022, une phrase a rendu une IA quatre fois meilleure à un test de maths : « Réfléchissons étape par étape » (en anglais dans l'étude). Depuis, beaucoup d'IA le font d'elles-mêmes. Étape par étape, une IA peut mieux répondre, mais vérifiez ses étapes.",
     },
     "core": [

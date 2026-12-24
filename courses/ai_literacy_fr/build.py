@@ -25,6 +25,8 @@ V2 = REPO / 'rappelia' / 'sample_decks_v2.json'
 PARTIAL = '--partial' in sys.argv
 LONG_DASH = chr(0x2014)
 EN_ID, FR_ID = 'ai_literacy_course', 'ai_literacy_course_fr'
+sys.path.insert(0, str(HERE.parent))
+from videos import video_url  # noqa: E402  (courses/videos.py: links of published Shorts)
 
 def load(path):
     return json.load(open(path, encoding='utf-8'))
@@ -66,7 +68,8 @@ for f in files:
     e = en_ch[cid]
     meta = {"id": cid, "order": e['order'], "title": ch['meta']['title'],
             "videoId": ch['meta'].get('videoId') or e['videoId'].replace('-EN', '-FR'),
-            "videoURL": None, "durationSeconds": e['durationSeconds'], "summary": ch['meta']['summary']}
+            "videoURL": video_url(ch['meta'].get('videoId') or e['videoId'].replace('-EN', '-FR'), 'FR'),
+            "durationSeconds": ch['meta'].get('durationSeconds', e['durationSeconds']), "summary": ch['meta']['summary']}
     if meta['videoId'].isdigit():  # bare number: no rendered video, so no length to show
         del meta['durationSeconds']
     deck['chapters'].append(meta)
