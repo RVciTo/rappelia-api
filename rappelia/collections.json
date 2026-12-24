@@ -29,7 +29,8 @@
     "stableDeckIds": [
       "budget_basics_everyday_money",
       "debt_credit_basics",
-      "investing_basics_wealth_building"
+      "investing_basics_wealth_building",
+      "money_basics"
     ],
     "language": "en"
   },
@@ -42,7 +43,8 @@
     "stableDeckIds": [
       "budget_personnel_bases",
       "dette_credit_bases",
-      "investissement_epargne_bases"
+      "investissement_epargne_bases",
+      "bases_argent"
     ],
     "language": "fr"
   },
@@ -55,7 +57,8 @@
     "stableDeckIds": [
       "human_body_energy_basics",
       "mental_health_wellbeing_basics",
-      "nutrition_science_basics"
+      "nutrition_science_basics",
+      "health_basics"
     ],
     "language": "en"
   },
@@ -68,7 +71,8 @@
     "stableDeckIds": [
       "corps_humain_energie_bases",
       "nutrition_science_bases",
-      "sante_mentale_bien_etre_bases"
+      "sante_mentale_bien_etre_bases",
+      "sante_bases"
     ],
     "language": "fr"
   },
@@ -81,7 +85,8 @@
     "stableDeckIds": [
       "scientific_method_evidence",
       "reasoning_with_data_science_lit",
-      "climate_environment_science"
+      "climate_environment_science",
+      "science_literacy"
     ],
     "language": "en"
   },
@@ -94,7 +99,8 @@
     "stableDeckIds": [
       "methode_scientifique_preuves",
       "raisonner_avec_donnees",
-      "climat_environnement_science"
+      "climat_environnement_science",
+      "culture_scientifique"
     ],
     "language": "fr"
   },
@@ -107,7 +113,8 @@
     "stableDeckIds": [
       "digital_internet_web_basics",
       "cybersecurity_privacy_essentials",
-      "ai_literacy_essentials"
+      "ai_literacy_essentials",
+      "cybersecurity"
     ],
     "language": "en"
   },
@@ -150,7 +157,8 @@
     "stableDeckIds": [
       "general_culture_geography_world_basics",
       "general_culture_history_civics",
-      "general_culture_philosophy_thinking"
+      "general_culture_philosophy_thinking",
+      "general_culture"
     ],
     "language": "en"
   },
@@ -163,7 +171,8 @@
     "stableDeckIds": [
       "culture_generale_geographie_monde",
       "culture_generale_philosophie_pensee",
-      "culture_generale_reperes_essentiels"
+      "culture_generale_reperes_essentiels",
+      "culture_generale"
     ],
     "language": "fr"
   },
@@ -178,7 +187,8 @@
       "cs50_arrays_algorithms",
       "cs50_c_programming_basics",
       "cs50_memory_data_structures",
-      "cs50_python_sql_web"
+      "cs50_python_sql_web",
+      "cs50_computer_science"
     ],
     "language": "en"
   },
@@ -193,7 +203,8 @@
       "cs50_programmation_c_bases",
       "cs50_tableaux_algorithmes",
       "cs50_memoire_structures_donnees",
-      "cs50_python_sql_web_fr"
+      "cs50_python_sql_web_fr",
+      "cs50_informatique"
     ],
     "language": "fr"
   },
@@ -206,7 +217,8 @@
     "stableDeckIds": [
       "web3_blockchain_basics",
       "web3_smart_contracts_ethereum",
-      "web3_defi_governance"
+      "web3_defi_governance",
+      "web3"
     ],
     "language": "en"
   },
@@ -219,7 +231,8 @@
     "stableDeckIds": [
       "web3_blockchain_bases",
       "web3_contrats_intelligents_ethereum",
-      "web3_defi_gouvernance"
+      "web3_defi_gouvernance",
+      "web3_fr"
     ],
     "language": "fr"
   },
@@ -232,7 +245,8 @@
     "stableDeckIds": [
       "practical_cybersecurity_foundations",
       "operating_systems_processes_foundations",
-      "command_line_mastery_macos"
+      "command_line_mastery_macos",
+      "cybersecurity"
     ],
     "language": "en"
   },
@@ -247,7 +261,8 @@
       "code_route_priorites_intersections",
       "code_route_vitesse_distances_conditions",
       "code_route_securite_vehicule_premiers_secours",
-      "code_route_ecoconduite_partage_route"
+      "code_route_ecoconduite_partage_route",
+      "code_de_la_route"
     ],
     "language": "fr",
     "isActive": false
