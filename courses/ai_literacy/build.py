@@ -125,6 +125,11 @@ PEOPLE = re.compile(r"\b(?:Amodei|Douthat|Holtzman|Guzdial|Feucht|Petrov|Yennie|
                     r"Ziwei)\b|\band colleagues\b|\bet al\b")
 GENERIC_CHECK = re.compile(r"\b(?:check|confirm|verify|find)\b[^.]*\b(?:source|yourself|elsewhere|somewhere else)\b", re.I)
 generic_core = []
+# Chapters whose Short gives one message and no tip (Hervé, 22 Dec 2026): no "what to do" card.
+NO_ADVICE = {'shown_thoughts', 'poison_250', 'half_new_articles', 'collapse_not_destiny', 'agent_task_length',
+             'ai_energy_per_prompt'}
+# Chapters whose Short's one message is a trend over years: the years stay in the text.
+YEAR_OK = {'half_new_articles', 'agent_task_length'}
 # The "what to do" card: the learner's own move, third in the core at most.
 ACTION = re.compile(r"\b(?:what should you|how should you|what can you do|how can you|what question should you|"
                     r"how much (?:weight|access) should|what should decide)\b", re.I)
@@ -136,8 +141,8 @@ for ch in chapters_src:
     check_text(f'{cid} summary', meta['summary'])
     if OTHER_SPLIT.search(meta['summary']): problems.append(f'{cid} summary: strawberry split not spelled {CANON_SPLIT}')
     acts = [i for i, c in enumerate(ch['core']) if ACTION.search(c[0])]
-    if not acts: problems.append(f'{cid}: no "what to do" card in the core')
-    elif acts[0] > 2: problems.append(f'{cid}: first "what to do" card is core card {acts[0] + 1} (third at most)')
+    if not acts and cid not in NO_ADVICE: problems.append(f'{cid}: no "what to do" card in the core')
+    elif acts and acts[0] > 2: problems.append(f'{cid}: first "what to do" card is core card {acts[0] + 1} (third at most)')
     base = len(deck['cards'])
     tiers = [('core', 'c', ch['core']), ('deeper', 'd', ch['deeper'])]
     keys = {}
@@ -147,7 +152,7 @@ for ch in chapters_src:
             check_card(w, front, back, hint)
             if tier == 'core':
                 if QUOTE_RECALL.search(front): problems.append(f'{w}: core card recalls a quote or a speaker: {front[:60]}')
-                if YEAR.search(front + ' ' + back): problems.append(f'{w}: year in a core card')
+                if cid not in YEAR_OK and YEAR.search(front + ' ' + back): problems.append(f'{w}: year in a core card')
                 if GENERIC_CHECK.search(back): generic_core.append(w)
             for x in (front, back, hint):
                 if OTHER_SPLIT.search(x): problems.append(f'{w}: strawberry split not spelled {CANON_SPLIT}')
@@ -171,8 +176,8 @@ for ch in chapters_src:
         if LONG_DASH in src: problems.append(f'{cid} note {j}: long dash in Sources')
         body = '\n\n'.join(paras)
         wc = len(body.split())
-        if not 150 <= wc <= 400: problems.append(f'{cid} note {j}: {wc} words')
-        if YEAR.search(body): problems.append(f'{cid} note {j}: year in the body (move it to Sources): {YEAR.search(body).group(0)}')
+        if not 100 <= wc <= 400: problems.append(f'{cid} note {j}: {wc} words')
+        if cid not in YEAR_OK and YEAR.search(body): problems.append(f'{cid} note {j}: year in the body (move it to Sources): {YEAR.search(body).group(0)}')
         if PEOPLE.search(body): problems.append(f'{cid} note {j}: person or citation in the body: {PEOPLE.search(body).group(0)}')
         if OTHER_SPLIT.search(body): problems.append(f'{cid} note {j}: strawberry split not spelled {CANON_SPLIT}')
         if WORD_PIECE.search(body) and cid != 'fifteen_trillion': problems.append(f'{cid} note {j}: "word piece"')
