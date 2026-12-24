@@ -15,3 +15,4 @@ jobs:
       - run: python3 scripts/validate.py
       - run: python3 scripts/validate.py rappelia/sample_decks_v2.json rappelia/collections.json
       - run: python3 scripts/build_v2.py --check
+      - run: python3 scripts/test_validate.py

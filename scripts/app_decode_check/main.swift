@@ -24,3 +24,21 @@ for deck in decks where !deck.chapters.isEmpty {
     let orphans = deck.cards.filter { !ids.contains($0.chapterId ?? "") }.count + deck.sampleIdeas.filter { !ids.contains($0.chapterId ?? "") }.count
     print("chapters \(deck.stableId): \(deck.chapters.count) chapters, \(deck.cards.count) cards, min \(deck.minAppVersion ?? "-"), orphans \(orphans)")
 }
+// 4. What each app version sees: 2.4.x filters by isActive and minAppVersion only (the app's own isAvailable);
+// 2.5.0 also hides a deck whose maxAppVersion is below it (read from the raw JSON: 2.4.x models have no such key).
+let maxVersions = raw.map { $0["maxAppVersion"] as? String }
+for version in ["2.4.2", "2.5.0"] {
+    let seen = decks.enumerated().filter { i, deck in
+        guard deck.isActive, deck.isAvailable(inAppVersion: version) else { return false }
+        if version.hasPrefix("2.4") { return true }
+        guard let max = maxVersions[i] else { return true }
+        return version.compare(max, options: .numeric) != .orderedDescending
+    }.map { $0.element }
+    let ids = seen.map(\.stableId)
+    let repeated = Dictionary(grouping: ids, by: { $0 }).filter { $0.value.count > 1 }.keys.sorted()
+    for course in ["ai_literacy_course", "ai_literacy_course_fr"] {
+        let c = seen.filter { $0.stableId == course }
+        print("app \(version): \(course) x\(c.count), \(c.first?.chapters.count ?? 0) chapters, \(c.first?.cards.count ?? 0) cards")
+    }
+    print("app \(version): \(seen.count) decks shown, repeated stableIds: \(repeated)")
+}

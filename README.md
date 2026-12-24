@@ -102,7 +102,8 @@ malformed file breaks the Explore tab for every user until reverted.
 chapter files), then run the script; CI fails when `sample_decks_v2.json` is out of date. A v2 deck may carry:
 
 - `minAppVersion` (e.g. `"2.5.0"`): an app older than that skips the deck (read since 2.4.2).
-- `maxAppVersion` (e.g. `"2.4.99"`): an app newer than that skips the deck. Set on the old split
+- `maxAppVersion` (e.g. `"2.4.99"`): an app newer than that skips the deck. A `stableId` may appear
+  twice in v2 only with non-overlapping `minAppVersion`/`maxAppVersion` ranges (§3.5). Set on the old split
   decks that a merged deck replaces from 2.5.0. Apps up to 2.4.x ignore the key; app 2.5.0 must honour it
   (skip the deck when its version compares numerically greater than `maxAppVersion`).
 
@@ -293,6 +294,15 @@ made of chapters. `scripts/build_v2.py` holds the topics and writes them into `s
 - "AI Literacy Essentials" and "Littératie IA (essentiels)" become the last chapter
   (`essentials_recap`) of the two AI courses, minus the cards whose question the course already asks
   (listed in the script with the course card they repeat). Those cards are `deeper` tier.
+- Each AI course is in v2 **twice under the same `stableId`**, with disjoint app version ranges: today's
+  entry, unchanged, with `maxAppVersion: "2.4.99"` (apps 2.4.x see only this one, as they filter on
+  `minAppVersion` only), then the entry with the recap chapter and `minAppVersion: "2.5.0"`.
+  `scripts/validate.py` accepts a repeated `stableId` only when the version ranges do not overlap.
+- **A 2.5.0 install that already holds an AI course must ADD the recap cards and notes** to it, not
+  only move progress onto them (the migration file says so too).
+- In a video course (a deck built from `courses/`), every chapter keeps `videoId` and `videoURL`; only
+  `essentials_recap` may omit them. `scripts/test_validate.py` (run by CI) proves the validator refuses
+  a course chapter without `videoId`, overlapping duplicate `stableId`s and the other broken cases.
 - The old decks stay in v2 with `maxAppVersion: "2.4.99"`, so apps 2.4.2 to 2.4.x keep them.
   `sample_decks.json` is not touched: apps 2.4.1 and older keep the old catalog.
 - Card and note text is copied unchanged, except that an em dash becomes a comma.

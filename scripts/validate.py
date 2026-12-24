@@ -25,6 +25,35 @@ CHAPTER_IDEAS = (2, 4)
 # A chapter with no video (a part of a merged topic deck, README section 3.5) holds 5 to 25 cards.
 PLAIN_CHAPTER_CARDS = (5, 25)
 VERSION = re.compile(r'^\d+(\.\d+)*$')
+# Video courses built from courses/<name>/build.py: every chapter keeps `videoId` and `videoURL`, except the
+# chapters listed in COURSE_PLAIN_CHAPTERS (the essentials recap added by scripts/build_v2.py).
+COURSE_PLAIN_CHAPTERS = {'essentials_recap'}
+
+
+def course_decks():
+    """stableIds of the decks built from courses/: a `"stableId": "..."` or an `..._ID = '...'` line of each build.py."""
+    out = set()
+    for build in (ROOT / 'courses').glob('*/build.py'):
+        for line in build.read_text(encoding='utf-8').splitlines():
+            out |= set(re.findall(r'"stableId"\s*:\s*"(\w+)"', line))
+            if re.match(r'\s*[A-Z_]*_ID\b[^=]*=', line):
+                out |= set(re.findall(r"'(\w+)'", line))
+    return out
+
+
+COURSES = course_decks()
+
+
+def version_key(v, default):
+    """A dotted version as a tuple of ints, padded so '2.5' == '2.5.0'; `default` when absent."""
+    if not isinstance(v, str) or not VERSION.match(v):
+        return default
+    parts = [int(x) for x in v.split('.')]
+    return tuple(parts + [0] * (4 - len(parts)))
+
+
+def version_range(d):
+    return version_key(d.get('minAppVersion'), (0, 0, 0, 0)), version_key(d.get('maxAppVersion'), (10 ** 9,) * 4)
 # Optional card `tier` (README section 3.1): "core" (the plain set) or "deeper" (go-deeper, tied to notes).
 ALLOWED_TIER = {'core', 'deeper'}
 CHAPTER_CORE = (6, 8)
@@ -74,6 +103,10 @@ def check_chapters(d, sid, errors):
         if not isinstance(order, int) or isinstance(order, bool) or order in orders:
             errors.append(f'{sid} chapter[{k}]: order must be a unique integer, got {order!r}')
         orders.add(order)
+        if sid in COURSES and cid not in COURSE_PLAIN_CHAPTERS:
+            for key in ('videoId', 'videoURL'):
+                if key not in ch:
+                    errors.append(f'{sid} chapter[{k}]: a video course chapter must have {key}')
         if 'videoId' in ch:
             video.add(cid)
             if 'videoURL' not in ch:
@@ -129,13 +162,20 @@ def main(argv):
     cols = load(cols_path)
     errors = []
     ids = set()
+    ranges = {}
     for i, d in enumerate(decks):
         miss = REQUIRED_DECK - d.keys()
         if miss:
             errors.append(f'deck[{i}] {d.get("stableId", "?")}: missing {miss}')
         sid = d.get('stableId', '')
-        if sid in ids:
-            errors.append(f'duplicate stableId: {sid}')
+        # One stableId may appear twice only for disjoint app version ranges (an app sees one entry).
+        lo, hi = version_range(d)
+        for olo, ohi in ranges.get(sid, []):
+            if lo <= ohi and olo <= hi:
+                errors.append(f'duplicate stableId: {sid} (app version ranges overlap)')
+        ranges.setdefault(sid, []).append((lo, hi))
+        if lo > hi:
+            errors.append(f'{sid}: minAppVersion is above maxAppVersion')
         ids.add(sid)
         if d.get('language') not in ALLOWED_LANG:
             errors.append(f'{sid}: bad language {d.get("language")}')

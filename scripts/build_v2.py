@@ -4,7 +4,8 @@
 One deck per topic (Hervé, 25 Dec 2026, https://github.com/RVciTo/Rappelia/issues/289).
 sample_decks.json stays the catalog of app 2.4.1 and older and is never changed here. This script writes:
 
-- sample_decks_v2.json: every deck of sample_decks.json, then one merged deck per topic (`minAppVersion` 2.5.0).
+- sample_decks_v2.json: every deck of sample_decks.json, then one merged deck per topic (`minAppVersion` 2.5.0),
+  then the two AI courses again with their recap chapter (`minAppVersion` 2.5.0; the first entry gets 2.4.99 max).
   Each old deck of a topic becomes one or more chapters of the merged deck; it stays in the file for apps
   below 2.5.0 with `"maxAppVersion": "2.4.99"`. "AI Literacy Essentials" and "Littératie IA (essentiels)"
   join the two AI courses as a last "Essentials recap" chapter, minus the cards whose question the course
@@ -336,7 +337,7 @@ def chapters_of(old, lang):
     out = []
     for k, ((a, b), (title, summary)) in enumerate(zip(zip(bounds, bounds[1:]), titles)):
         cid = old['stableId'] if k == 0 else f"{old['stableId']}_{k + 1}"
-        out.append((cid, a, b, text(title, lang), text(summary, lang) if summary else no_dash(old['description'])))
+        out.append((cid, a, b, text(title, lang), text(summary if summary else no_dash(old['description']), lang)))
     return out
 
 
@@ -439,31 +440,44 @@ def build():
         for s in topic['sources']:
             by_id[s]['maxAppVersion'] = SPLIT_MAX
         merged.append(merge_topic(topic, flat, migration, stats))
+    # An AI course appears twice under one stableId, with disjoint version ranges: today's entry for
+    # apps 2.4.x (unchanged, no recap chapter), and the entry with the recap chapter for 2.5.0 and later.
+    courses = []
     for recap in RECAPS:
         by_id[recap['source']]['maxAppVersion'] = SPLIT_MAX
-        add_recap(recap, flat, by_id[recap['course']], migration, stats)
+        old = by_id[recap['course']]
+        new = copy.deepcopy(old)
+        old['maxAppVersion'] = SPLIT_MAX
+        new['minAppVersion'] = MERGED_MIN
+        add_recap(recap, flat, new, migration, stats)
+        courses.append(new)
     taken = set(by_id)
     for d in merged:
         if d['stableId'] in taken:
             sys.exit(f"merged stableId {d['stableId']} is already used")
         taken.add(d['stableId'])
     v2.extend(merged)
+    v2.extend(courses)
     # Every chapter this script wrote holds 5 to 25 cards and no em dash.
-    for d in merged + [by_id[r['course']] for r in RECAPS]:
+    for d in merged + courses:
         for ch in d['chapters']:
             if 'videoId' in ch:
                 continue
             n = sum(1 for c in d['cards'] if c['chapterId'] == ch['id'])
             if not CHAPTER_CARDS[0] <= n <= CHAPTER_CARDS[1]:
                 sys.exit(f"{d['stableId']} chapter {ch['id']}: {n} cards")
-    for d in merged:
+    for d in merged + courses:
         if EM_DASH in json.dumps(d, ensure_ascii=False):
             sys.exit(f"{d['stableId']}: em dash left")
     mig = {
         'about': 'One deck per topic (Rappelia issue 289). For each old deck of the catalog: the merged deck, '
                  'its first chapter, and for each old card and note (by position) its position and chapter in '
                  'the new deck. "duplicate": true marks an old card dropped because the course asks the same '
-                 'question; its progress goes to the card at that position.',
+                 'question; its progress goes to the card at that position. The AI courses gain an '
+                 '"essentials_recap" chapter in 2.5.0: an install that already holds an AI course must ADD the '
+                 'recap cards and notes (from card position '
+                 + ', '.join(f"{len(flat[r['course']]['cards'])} in {r['course']}" for r in RECAPS)
+                 + '), not only move progress onto them.',
         'minAppVersion': MERGED_MIN,
         'decks': migration,
     }

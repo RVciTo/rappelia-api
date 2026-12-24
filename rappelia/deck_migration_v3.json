@@ -1,5 +1,5 @@
 {
-  "about": "One deck per topic (Rappelia issue 289). For each old deck of the catalog: the merged deck, its first chapter, and for each old card and note (by position) its position and chapter in the new deck. \"duplicate\": true marks an old card dropped because the course asks the same question; its progress goes to the card at that position.",
+  "about": "One deck per topic (Rappelia issue 289). For each old deck of the catalog: the merged deck, its first chapter, and for each old card and note (by position) its position and chapter in the new deck. \"duplicate\": true marks an old card dropped because the course asks the same question; its progress goes to the card at that position. The AI courses gain an \"essentials_recap\" chapter in 2.5.0: an install that already holds an AI course must ADD the recap cards and notes (from card position 452 in ai_literacy_course, 236 in ai_literacy_course_fr), not only move progress onto them.",
   "minAppVersion": "2.5.0",
   "decks": {
     "computer_science_cs50_foundations": {
