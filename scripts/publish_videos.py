@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Link each published Short to its course chapter, then rebuild both catalogs.
 
-Usage: python3 scripts/publish_videos.py [--dry-run]
+Usage: python3 scripts/publish_videos.py [--dry-run | --overdue]
 
 Public means: YouTube's public oEmbed endpoint answers HTTP 200 with a JSON body whose
 `author_name` is exactly that language's channel (`channels` in courses/video_ids.json).
@@ -14,9 +14,11 @@ Order of a run:
    A 429, a 5xx, a network error, a 200 that is not JSON (a consent page) or a 200 from
    another channel fails the run, and NOTHING is written or committed that day.
 3. A link already set is never removed: if its video stops being public, a warning.
-4. Chapters with no mapped id are listed; the run fails when one is still unmapped 7 days
-   after its `planned` date in courses/video_ids.json.
-5. When a link changed, the catalogs are rebuilt through the repo's own generators.
+4. Chapters with no mapped id are listed. When a link changed, the catalogs are rebuilt
+   through the repo's own generators.
+5. `--overdue` (the workflow's last step, after the commit) fails when a chapter is still
+   unmapped 7 days after its `planned` date in courses/video_ids.json, so an overdue Short
+   alerts without stopping the linking of the others.
 
 Exit code: 0 when the run worked, 1 otherwise (the workflow then commits nothing).
 """
@@ -106,12 +108,37 @@ def decide(videos, published, verdict_of):
 
 
 def canaries(published, videos):
-    """One already-linked key per language whose link is still the mapped id."""
+    """Per language, every already-linked key whose link is still the mapped id, in order.
+
+    The runner counts as working when any one of them answers as public.
+    """
     picks = {}
     for k in sorted(published):
         if videos.get(k) and published[k] == link(videos[k]):
-            picks.setdefault(lang_of(k), k)
+            picks.setdefault(lang_of(k), []).append(k)
     return picks
+
+
+def rebuild():
+    for cmd in (['courses/ai_literacy/build.py'], ['courses/ai_literacy_fr/build.py', '--partial'],
+                ['scripts/build_v2.py']):
+        r = subprocess.run([sys.executable, *cmd], cwd=REPO, capture_output=True, text=True)
+        if r.returncode != 0:
+            print(f'{" ".join(cmd)} failed:\n{r.stdout}{r.stderr}')
+            return False
+    return True
+
+
+def overdue_main():
+    """--overdue: fail when a chapter still has no id GRACE_DAYS after its planned date."""
+    data = json.loads(IDS.read_text(encoding='utf-8'))
+    unmapped = sorted(chapter_keys() - set(data['videos']))
+    late = overdue(unmapped, data.get('planned', {}), dt.date.today())
+    if late:
+        print(f'::error::still no YouTube id {GRACE_DAYS} days after the planned date: {", ".join(late)}')
+        return 1
+    print(f'no chapter overdue ({len(unmapped)} without an id, none past its planned date + {GRACE_DAYS} days)')
+    return 0
 
 
 def chapter_keys():
@@ -166,11 +193,18 @@ def main():
             cache[yid] = classify(*fetch_oembed(yid), channels[lang_of(k)])
         return cache[yid]
 
-    for lang, k in sorted(canaries(published, videos).items()):
-        v = verdict_of(k, videos[k])
-        if v != 'public':
-            print(f'::error::YouTube is not answering this runner, nothing checked (canary {k} {videos[k]}: {v})')
+    for lang, keys in sorted(canaries(published, videos).items()):
+        tried = []
+        for k in keys:
+            v = verdict_of(k, videos[k])
+            if v == 'public':
+                break
+            tried.append(f'{k} {videos[k]}: {v}')
+        else:
+            print(f'::error::YouTube is not answering this runner, nothing checked ({lang}: {"; ".join(tried)})')
             return 1
+        for t in tried:
+            print(f'::warning::linked Short no longer answers as public: {t}')
 
     new, added, notes, errors = decide(videos, published, verdict_of)
     for n in notes:
@@ -178,30 +212,19 @@ def main():
     unmapped = sorted(known - set(videos))
     print(f'chapters with no mapped id ({len(unmapped)}): {", ".join(unmapped) or "none"}')
     late = overdue(unmapped, data.get('planned', {}), dt.date.today())
+    if late:
+        print(f'::warning::overdue (the --overdue step ends the run red after the commit): {", ".join(late)}')
     public = sorted(k for k in videos if cache.get(videos[k]) == 'public')
     print(f'public now: {len(public)} of {len(videos)} mapped')
-    failed = False
     if errors:
         print('::error::YouTube could not be read for every id, nothing written:\n  ' + '\n  '.join(errors))
-        failed = True
-    if late:
-        print(f'::error::still no YouTube id {GRACE_DAYS} days after the planned date: {", ".join(late)}')
-        failed = True
-    if failed:
         return 1
     print(f'newly linked: {", ".join(sorted(added)) or "none"}')
     if not added or dry:
         return 0
-
     PUBLISHED.write_text(json.dumps(dict(sorted(new.items())), indent=2) + '\n', encoding='utf-8')
-    for cmd in (['courses/ai_literacy/build.py'], ['courses/ai_literacy_fr/build.py', '--partial'],
-                ['scripts/build_v2.py']):
-        r = subprocess.run([sys.executable, *cmd], cwd=REPO, capture_output=True, text=True)
-        if r.returncode != 0:
-            print(f'{" ".join(cmd)} failed:\n{r.stdout}{r.stderr}')
-            return 1
-    return 0
+    return 0 if rebuild() else 1
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    sys.exit(overdue_main() if '--overdue' in sys.argv else main())

@@ -47,3 +47,5 @@ jobs:
           git add rappelia/sample_decks.json rappelia/sample_decks_v2.json courses/published_videos.json
           git commit -m "Link newly public Shorts to their chapters" -m "$(git diff --cached courses/published_videos.json | grep '^+ ' | sed 's/^+ *//')"
           git push origin HEAD:main
+      - name: Fail when a planned Short is still unmapped 7 days later
+        run: python3 scripts/publish_videos.py --overdue
