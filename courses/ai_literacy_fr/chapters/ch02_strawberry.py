@@ -12,6 +12,7 @@ CHAPTER = fr({
         "id": "strawberry",
         "title": "Combien de R dans « strawberry » ?",
         "videoId": "203-strawberry-FR",
+        "durationSeconds": 36,  # the uploaded French Short (ffprobe, 2026-12-16 new voice render)
         "summary": "En 2024, les meilleurs chatbots voyaient deux R dans « strawberry » (fraise, en anglais). Il y en a trois. L'explication probable : le modèle ne voit pas les lettres. Le texte est d'abord découpé en tokens, et dans une question, GPT-4o lit ce mot comme un seul numéro. Lui demander d'épeler d'abord aide, en général.",
     },
     "core": [

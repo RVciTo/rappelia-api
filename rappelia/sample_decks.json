@@ -25616,7 +25616,7 @@
         "title": "Votre chatbot ne vous répond pas, il prédit",
         "videoId": "201-nextWord-FR",
         "videoURL": "https://www.youtube.com/shorts/o_yxVAMFGQo",
-        "durationSeconds": 42,
+        "durationSeconds": 37,
         "summary": "Complétez : « La capitale de la France est... » Un chatbot fait pareil. Sans outil de recherche, il ne vérifie rien : il note chaque morceau de texte qu'il connaît, en choisit un probable, puis recommence. D'où ses phrases si fluides, et ses erreurs dites avec le même aplomb."
       },
       {
@@ -25625,7 +25625,7 @@
         "title": "Combien de R dans « strawberry » ?",
         "videoId": "203-strawberry-FR",
         "videoURL": "https://www.youtube.com/shorts/TtK7bt6bTuI",
-        "durationSeconds": 38,
+        "durationSeconds": 36,
         "summary": "En 2024, les meilleurs chatbots voyaient deux R dans « strawberry » (fraise, en anglais). Il y en a trois. L'explication probable : le modèle ne voit pas les lettres. Le texte est d'abord découpé en tokens, et dans une question, GPT-4o lit ce mot comme un seul numéro. Lui demander d'épeler d'abord aide, en général."
       },
       {
@@ -25634,7 +25634,7 @@
         "title": "Six affaires qui n'ont jamais existé",
         "videoId": "202-sixCases-FR",
         "videoURL": "https://www.youtube.com/shorts/QkM2F6neyoY",
-        "durationSeconds": 42,
+        "durationSeconds": 44,
         "summary": "En 2023, un avocat new-yorkais cite six affaires trouvées par ChatGPT. Noms, tribunaux, dates, citations : tout y est, et tout est inventé. Le juge inflige 5 000 dollars d'amende aux avocats et à leur cabinet. C'est ce qu'on appelle une hallucination. La parade : vérifier chaque source."
       },
       {
@@ -25643,7 +25643,7 @@
         "title": "Quelques autocollants sur un stop",
         "videoId": "204-stopSign-FR",
         "videoURL": "https://www.youtube.com/shorts/0CupTKOn-jU",
-        "durationSeconds": 39,
+        "durationSeconds": 38,
         "summary": "Des chercheurs collent quelques autocollants noirs et blancs sur un vrai stop. Une IA de recherche y lit une limitation de vitesse : sur 100 % des photos en labo, et sur 84,8 % des images filmées en voiture. Elle avait appris des motifs de pixels fragiles. On appelle ça un exemple contradictoire."
       },
       {
@@ -25652,7 +25652,7 @@
         "title": "Deux chiffres : 0,8 % et 34,7 %",
         "videoId": "205-twoNumbers-FR",
         "videoURL": "https://www.youtube.com/shorts/OSjv4FJEidQ",
-        "durationSeconds": 43,
+        "durationSeconds": 39,
         "summary": "En 2018, trois IA commerciales devaient dire si un visage était celui d'un homme ou d'une femme. Pire taux d'erreur pour les hommes à peau claire : 0,8 %. Pour les femmes à peau foncée : 34,7 %. Personne n'a codé ce biais. Des données bancales peuvent donner des résultats bancals, et une moyenne peut cacher l'écart."
       },
       {

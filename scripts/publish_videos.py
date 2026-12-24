@@ -3,21 +3,24 @@
 
 Usage: python3 scripts/publish_videos.py [--dry-run]
 
-For every entry of courses/video_ids.json, ask YouTube's public oEmbed endpoint
-whether the video is public. Only an HTTP 200 sets the link
-(https://www.youtube.com/shorts/<id>) in courses/published_videos.json; a 401, 403
-or 404 means private, scheduled or gone, so nothing is set. A network error or any
-other answer changes nothing. A link already set is never removed: if its video
-stops being public, the run prints a warning and keeps the link.
+Public means: YouTube's public oEmbed endpoint answers HTTP 200 with a JSON body whose
+`author_name` is exactly that language's channel (`channels` in courses/video_ids.json).
+Only then is https://www.youtube.com/shorts/<id> set in courses/published_videos.json.
 
-When a link changed, the catalogs are rebuilt through the repo's own generators
-(courses/ai_literacy/build.py, courses/ai_literacy_fr/build.py --partial,
-scripts/build_v2.py), which read courses/published_videos.json through
-courses/videos.py. No LLM, no API key.
+Order of a run:
+1. Canary: one already-linked Short per language must answer as public, else the run
+   fails ("YouTube is not answering this runner, nothing checked").
+2. Every mapped id is asked. 401, 403 or 404 on an unlinked id prints "not public yet".
+   A 429, a 5xx, a network error, a 200 that is not JSON (a consent page) or a 200 from
+   another channel fails the run, and NOTHING is written or committed that day.
+3. A link already set is never removed: if its video stops being public, a warning.
+4. Chapters with no mapped id are listed; the run fails when one is still unmapped 7 days
+   after its `planned` date in courses/video_ids.json.
+5. When a link changed, the catalogs are rebuilt through the repo's own generators.
 
-Exit code: 0 when the run worked (links changed or not), 1 when the map is wrong
-or a generator failed. Warnings use the GitHub Actions `::warning::` form.
+Exit code: 0 when the run worked, 1 otherwise (the workflow then commits nothing).
 """
+import datetime as dt
 import json
 import re
 import subprocess
@@ -31,9 +34,11 @@ REPO = Path(__file__).resolve().parent.parent
 IDS = REPO / 'courses' / 'video_ids.json'
 PUBLISHED = REPO / 'courses' / 'published_videos.json'
 CATALOGS = [REPO / 'rappelia' / 'sample_decks.json', REPO / 'rappelia' / 'sample_decks_v2.json']
-YOUTUBE_ID = re.compile(r'^[A-Za-z0-9_-]{11}$')
-KEY = re.compile(r'^\d{3}-(EN|FR)$')
+YOUTUBE_ID = re.compile(r'[A-Za-z0-9_-]{11}')
+KEY = re.compile(r'\d{3}-(EN|FR)')
 COURSE_LANG = {'ai_literacy_course': 'EN', 'ai_literacy_course_fr': 'FR'}
+GRACE_DAYS = 7
+NOT_PUBLIC = (401, 403, 404)
 
 sys.path.insert(0, str(REPO / 'courses'))
 from videos import key as chapter_key  # noqa: E402
@@ -43,82 +48,147 @@ def link(youtube_id):
     return f'https://www.youtube.com/shorts/{youtube_id}'
 
 
-def oembed_status(youtube_id, timeout=15):
-    """HTTP status of YouTube's oEmbed answer for the video, or None on a network error."""
+def fetch_oembed(youtube_id, timeout=15):
+    """(HTTP status or None on a network error, body text or '')."""
     url = 'https://www.youtube.com/oembed?' + urllib.parse.urlencode({'url': link(youtube_id), 'format': 'json'})
     req = urllib.request.Request(url, headers={'User-Agent': 'rappelia-api-publish-videos'})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status
+            return r.status, r.read().decode('utf-8', 'replace')
     except urllib.error.HTTPError as e:
-        return e.code
+        return e.code, ''
     except (urllib.error.URLError, TimeoutError, OSError):
-        return None
+        return None, ''
+
+
+def classify(status, body, channel):
+    """'public', 'not_public' or 'error: <why>' for one oEmbed answer."""
+    if status in NOT_PUBLIC:
+        return 'not_public'
+    if status != 200:
+        return f'error: {"network error" if status is None else f"HTTP {status}"}'
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return 'error: HTTP 200 but not JSON (consent or error page)'
+    author = data.get('author_name') if isinstance(data, dict) else None
+    if author != channel:
+        return f'error: channel is {author!r}, expected {channel!r}'
+    return 'public'
+
+
+def lang_of(k):
+    return k.rsplit('-', 1)[1]
+
+
+def decide(videos, published, verdict_of):
+    """Pure rule. verdict_of(key, youtube_id) -> classify() result.
+
+    Returns (new_published, added, notes, errors). With any error, callers write nothing.
+    """
+    new = dict(published)
+    added, notes, errors = [], [], []
+    for k, yid in videos.items():
+        v = verdict_of(k, yid)
+        want = link(yid)
+        if v == 'public':
+            if new.get(k) != want:
+                new[k] = want
+                added.append(k)
+        elif v == 'not_public':
+            if new.get(k) == want:
+                notes.append(f'::warning::{k}: {want} is no longer public; link kept')
+            else:
+                notes.append(f'not public yet: {k} {yid}')
+        else:
+            errors.append(f'{k} {yid}: {v[len("error: "):]}')
+    return new, added, notes, errors
+
+
+def canaries(published, videos):
+    """One already-linked key per language whose link is still the mapped id."""
+    picks = {}
+    for k in sorted(published):
+        if videos.get(k) and published[k] == link(videos[k]):
+            picks.setdefault(lang_of(k), k)
+    return picks
 
 
 def chapter_keys():
-    """Every `<number>-<LANG>` key a course chapter of either catalog can take."""
     keys = set()
     for path in CATALOGS:
         for deck in json.loads(path.read_text(encoding='utf-8')):
             lang = COURSE_LANG.get(deck.get('stableId'))
-            if not lang:
-                continue
-            for ch in deck.get('chapters', []):
+            for ch in (deck.get('chapters') or []) if lang else []:
                 k = chapter_key(ch.get('videoId'), lang)
                 if k:
                     keys.add(k)
     return keys
 
 
-def decide(videos, published, status_of):
-    """Pure rule. Returns (new_published, added, warnings).
+def overdue(unmapped, planned, today):
+    """Unmapped keys whose planned date is more than GRACE_DAYS ago."""
+    late = []
+    for k in sorted(unmapped):
+        day = planned.get(k)
+        if day and today > dt.date.fromisoformat(day) + dt.timedelta(days=GRACE_DAYS):
+            late.append(f'{k} (planned {day})')
+    return late
 
-    videos: key -> YouTube id; published: key -> link; status_of: YouTube id -> status or None.
-    """
-    new = dict(published)
-    added, warnings = [], []
-    for k, yid in videos.items():
-        status = status_of(yid)
-        want = link(yid)
-        if status == 200:
-            if new.get(k) != want:
-                new[k] = want
-                added.append(k)
-        elif status in (401, 403, 404):
-            if new.get(k) == want:
-                warnings.append(f'{k}: {want} is no longer public (HTTP {status}); link kept')
-        else:
-            warnings.append(f'{k}: YouTube did not answer ({status or "network error"}); nothing changed')
-    return new, added, warnings
+
+def map_problems(data, known):
+    videos, channels = data['videos'], data.get('channels', {})
+    bad = [f'{k}: key is not <number>-<EN|FR>' for k in list(videos) + list(data.get('planned', {}))
+           if not KEY.fullmatch(k)]
+    bad += [f'{k}: {v!r} is not a YouTube id' for k, v in videos.items()
+            if not (isinstance(v, str) and YOUTUBE_ID.fullmatch(v))]
+    bad += [f'{k}: no course chapter has this video' for k in videos if KEY.fullmatch(k) and k not in known]
+    bad += [f'{k}: id {v} is listed as replaced' for k, v in videos.items() if v in data.get('replaced', {})]
+    bad += [f'{k}: no channel for its language' for k in videos if KEY.fullmatch(k) and lang_of(k) not in channels]
+    return bad
 
 
 def main():
     dry = '--dry-run' in sys.argv
     data = json.loads(IDS.read_text(encoding='utf-8'))
-    videos = data['videos']
+    videos, channels = data['videos'], data['channels']
     published = json.loads(PUBLISHED.read_text(encoding='utf-8')) if PUBLISHED.exists() else {}
     known = chapter_keys()
-    bad = [f'{k}: key is not <number>-<EN|FR>' for k in videos if not KEY.match(k)]
-    bad += [f'{k}: {v} is not a YouTube id' for k, v in videos.items() if not YOUTUBE_ID.match(v)]
-    bad += [f'{k}: no course chapter has this video' for k in videos if KEY.match(k) and k not in known]
-    bad += [f'{k}: id {v} is listed as replaced' for k, v in videos.items() if v in data.get('replaced', {})]
+    bad = map_problems(data, known)
     if bad:
         print('video_ids.json is wrong:\n  ' + '\n  '.join(bad))
         return 1
 
     cache = {}
 
-    def status_of(yid):
+    def verdict_of(k, yid):
         if yid not in cache:
-            cache[yid] = oembed_status(yid)
+            cache[yid] = classify(*fetch_oembed(yid), channels[lang_of(k)])
         return cache[yid]
 
-    new, added, warnings = decide(videos, published, status_of)
-    for w in warnings:
-        print(f'::warning::{w}')
-    public = sorted(k for k in videos if cache.get(videos[k]) == 200)
-    print(f'public now: {len(public)} of {len(videos)} mapped ({", ".join(public) or "none"})')
+    for lang, k in sorted(canaries(published, videos).items()):
+        v = verdict_of(k, videos[k])
+        if v != 'public':
+            print(f'::error::YouTube is not answering this runner, nothing checked (canary {k} {videos[k]}: {v})')
+            return 1
+
+    new, added, notes, errors = decide(videos, published, verdict_of)
+    for n in notes:
+        print(n)
+    unmapped = sorted(known - set(videos))
+    print(f'chapters with no mapped id ({len(unmapped)}): {", ".join(unmapped) or "none"}')
+    late = overdue(unmapped, data.get('planned', {}), dt.date.today())
+    public = sorted(k for k in videos if cache.get(videos[k]) == 'public')
+    print(f'public now: {len(public)} of {len(videos)} mapped')
+    failed = False
+    if errors:
+        print('::error::YouTube could not be read for every id, nothing written:\n  ' + '\n  '.join(errors))
+        failed = True
+    if late:
+        print(f'::error::still no YouTube id {GRACE_DAYS} days after the planned date: {", ".join(late)}')
+        failed = True
+    if failed:
+        return 1
     print(f'newly linked: {", ".join(sorted(added)) or "none"}')
     if not added or dry:
         return 0

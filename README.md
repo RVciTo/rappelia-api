@@ -243,8 +243,12 @@ Rules (checked by `scripts/validate.py`):
   public oEmbed endpoint which ones are public, records their `https://www.youtube.com/shorts/<id>`
   link in `courses/published_videos.json`, rebuilds both catalogs through the course builders and
   commits to `main` only when the full validation passes and `scripts/check_video_only_diff.py`
-  finds nothing but chapter links changed. A private or scheduled Short is never linked; a network
-  error changes nothing; a link whose video stops being public is kept and reported as a warning.
+  finds nothing but chapter links changed. Public means HTTP 200, a JSON answer and the exact
+  channel of that language (`channels`). A private or scheduled Short is never linked; a link whose
+  video stops being public is kept and reported as a warning. The run fails, and commits nothing,
+  when an already linked Short (the canary) does not answer as public, on any 429, 5xx, network
+  error, non-JSON 200 or foreign channel, and when a chapter still has no id 7 days after its
+  `planned` date. Every run lists the chapters with no mapped id.
 - A chapter `id` is what a link to a chapter uses (for example
   `.../deck/ai_literacy_course?chapter=<chapterId>`), so it stays URL-safe and is never renamed.
 - `videoId` may be a bare number (`"207"`) while the video is planned; it becomes the

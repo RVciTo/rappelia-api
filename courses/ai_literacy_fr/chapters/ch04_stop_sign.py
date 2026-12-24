@@ -10,6 +10,7 @@ CHAPTER = fr({
         "id": "stop_sign",
         "title": "Quelques autocollants sur un stop",
         "videoId": "204-stopSign-FR",
+        "durationSeconds": 38,  # the uploaded French Short (ffprobe, 2026-12-16 new voice render)
         "summary": "Des chercheurs collent quelques autocollants noirs et blancs sur un vrai stop. Une IA de recherche y lit une limitation de vitesse : sur 100 % des photos en labo, et sur 84,8 % des images filmées en voiture. Elle avait appris des motifs de pixels fragiles. On appelle ça un exemple contradictoire.",
     },
     "core": [

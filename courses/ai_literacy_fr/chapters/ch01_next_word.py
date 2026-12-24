@@ -13,6 +13,7 @@ CHAPTER = fr({
         "id": "next_word",
         "title": "Votre chatbot ne vous répond pas, il prédit",
         "videoId": "201-nextWord-FR",
+        "durationSeconds": 37,  # the uploaded French Short (ffprobe, 2026-12-16 new voice render)
         "summary": "Complétez : « La capitale de la France est... » Un chatbot fait pareil. Sans outil de recherche, il ne vérifie rien : il note chaque morceau de texte qu'il connaît, en choisit un probable, puis recommence. D'où ses phrases si fluides, et ses erreurs dites avec le même aplomb.",
     },
     "core": [

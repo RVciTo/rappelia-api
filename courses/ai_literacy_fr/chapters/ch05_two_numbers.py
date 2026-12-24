@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "two_numbers",
         "title": "Deux chiffres : 0,8 % et 34,7 %",
         "videoId": "205-twoNumbers-FR",
+        "durationSeconds": 39,  # the uploaded French Short (ffprobe, 2026-12-16 new voice render)
         "summary": "En 2018, trois IA commerciales devaient dire si un visage était celui d'un homme ou d'une femme. Pire taux d'erreur pour les hommes à peau claire : 0,8 %. Pour les femmes à peau foncée : 34,7 %. Personne n'a codé ce biais. Des données bancales peuvent donner des résultats bancals, et une moyenne peut cacher l'écart.",
     },
     "core": [

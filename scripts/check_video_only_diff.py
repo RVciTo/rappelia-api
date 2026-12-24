@@ -22,7 +22,35 @@ REPO = Path(__file__).resolve().parent.parent
 CATALOGS = ('rappelia/sample_decks.json', 'rappelia/sample_decks_v2.json')
 LINKS = 'courses/published_videos.json'
 ALLOWED = set(CATALOGS) | {LINKS}
-SHORTS = re.compile(r'^https://www\.youtube\.com/shorts/[A-Za-z0-9_-]{11}$')
+SHORTS = re.compile(r'https://www\.youtube\.com/shorts/([A-Za-z0-9_-]{11})')
+COURSE_LANG = {'ai_literacy_course': 'EN', 'ai_literacy_course_fr': 'FR'}
+sys.path.insert(0, str(REPO / 'courses'))
+from videos import key as chapter_key  # noqa: E402
+
+
+def mapped_ids():
+    return json.loads((REPO / 'courses' / 'video_ids.json').read_text(encoding='utf-8'))['videos']
+
+
+def same(a, b):
+    """Equality that also compares types, so 1 is not True and 0 is not False."""
+    if type(a) is not type(b):
+        return False
+    if isinstance(a, dict):
+        return a.keys() == b.keys() and all(same(a[k], b[k]) for k in a)
+    if isinstance(a, list):
+        return len(a) == len(b) and all(same(x, y) for x, y in zip(a, b))
+    return a == b
+
+
+def link_problem(url, k, ids):
+    """None when url is exactly the Shorts link of the id mapped to key k."""
+    m = SHORTS.fullmatch(url) if isinstance(url, str) else None
+    if not m:
+        return f'{url!r} is not a YouTube Shorts link'
+    if ids.get(k) != m.group(1):
+        return f'{m.group(1)} is not the id mapped to {k} in courses/video_ids.json'
+    return None
 
 
 def changed_files(base):
@@ -46,9 +74,10 @@ def strip_chapter_links(decks):
     return out
 
 
-def catalog_problems(name, old, new):
+def catalog_problems(name, old, new, ids=None):
     """Problems in a catalog change: anything but a chapter videoURL, or a bad link."""
-    if strip_chapter_links(old) != strip_chapter_links(new):
+    ids = mapped_ids() if ids is None else ids
+    if not same(strip_chapter_links(old), strip_chapter_links(new)):
         return [f'{name}: something other than a chapter videoURL changed']
     problems = []
     for od, nd in zip(old, new):
@@ -59,17 +88,19 @@ def catalog_problems(name, old, new):
             where = f'{name}: {nd.get("stableId")} chapter {nc.get("id")}'
             if after is None:
                 problems.append(f'{where}: link removed')
-            elif not SHORTS.match(after):
-                problems.append(f'{where}: {after} is not a YouTube Shorts link')
+            elif bad := link_problem(after, chapter_key(nc.get('videoId'), COURSE_LANG.get(nd.get('stableId'), '?')), ids):
+                problems.append(f'{where}: {bad}')
             elif 'videoURL' not in oc:
                 problems.append(f'{where}: videoURL key added')
     return problems
 
 
-def links_problems(old, new):
+def links_problems(old, new, ids=None):
+    ids = mapped_ids() if ids is None else ids
     problems = [f'{LINKS}: {k} removed' for k in sorted(set(old) - set(new))]
-    problems += [f'{LINKS}: {k} = {v!r} is not a YouTube Shorts link'
-                 for k, v in sorted(new.items()) if not (isinstance(v, str) and SHORTS.match(v))]
+    for k, v in sorted(new.items()):
+        if not same(old.get(k), v) and (bad := link_problem(v, k, ids)):
+            problems.append(f'{LINKS}: {k}: {bad}')
     return problems
 
 
