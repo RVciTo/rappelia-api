@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "web_page_orders",
         "title": "Une page web peut cacher des ordres pour votre IA",
         "videoId": "212-hiddenOrders-FR",
+        "durationSeconds": 39,  # the French render's length, not the English one
         "summary": "En 2023, des chercheurs cachent des ordres dans le code d'une page de test. Bing Chat la lit et leur obéit : il distingue mal le texte de la page et la demande de l'utilisateur. Ça s'appelle l'injection de prompt. Quand votre IA lit une page, surveillez ce qu'elle fait ensuite.",
     },
     "core": [

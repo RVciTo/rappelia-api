@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "six_cases",
         "title": "Six affaires qui n'ont jamais existé",
         "videoId": "202-sixCases-FR",
+        "durationSeconds": 44,  # the uploaded French Short (ffprobe, 2026-12-16 new voice render)
         "summary": "En 2023, un avocat new-yorkais cite six affaires trouvées par ChatGPT. Noms, tribunaux, dates, citations : tout y est, et tout est inventé. Le juge inflige 5 000 dollars d'amende aux avocats et à leur cabinet. C'est ce qu'on appelle une hallucination. La parade : vérifier chaque source.",
     },
     "core": [

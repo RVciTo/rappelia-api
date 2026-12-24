@@ -1,0 +1,56 @@
+{
+  "about": "YouTube id of every AI Literacy Short already uploaded (public or scheduled), keyed <number>-<EN|FR> as in a chapter's videoId. scripts/publish_videos.py asks YouTube whether each one is public and only then links the chapter. Edit by hand when a Short is uploaded or replaced; never put a guessed id here. Sources: content-factory issue 133, the yt-en schedule and batch logs, and the channel uploads in the insights youtube.json of 24 Dec 2026, every id matched to its title in content-factory publishing-shorts.json. `channels` is the exact YouTube channel name per language: a video is public only when oEmbed answers JSON with that author_name. `planned` holds a known publish date of a Short not uploaded yet: a run fails when its chapter still has no id 7 days after that date.",
+  "channels": {
+    "EN": "Rappelia",
+    "FR": "Rappelia FR"
+  },
+  "videos": {
+    "201-EN": "nqeQqDyQssU",
+    "202-EN": "0Prl2oLwCCg",
+    "203-EN": "pqB_urL6mfg",
+    "204-EN": "W7ScpQ4jXtA",
+    "205-EN": "XN7AYy0H1xM",
+    "206-EN": "FlWJ4A3yFGk",
+    "207-EN": "TPg0fDYX1aI",
+    "208-EN": "Lk_PecKlVic",
+    "209-EN": "MqAyz7VtWfU",
+    "210-EN": "K45b9D5JFqY",
+    "211-EN": "uKpc0YQiJWg",
+    "212-EN": "E625etaChh8",
+    "213-EN": "92bpNGToOQw",
+    "214-EN": "qfNemvbSf4k",
+    "215-EN": "4OfVmdAzKYc",
+    "216-EN": "8jxqArwizag",
+    "217-EN": "uCwmM6TxRNM",
+    "219-EN": "EfdXzyjyoSY",
+    "220-EN": "-SsQQeE4RLw",
+    "221-EN": "R9X61WCzVh0",
+    "222-EN": "Fb2w-DUS0BQ",
+    "223-EN": "eFSmZORcDCQ",
+    "225-EN": "CJOp2KDLEM0",
+    "226-EN": "yIKCrJI41bg",
+    "229-EN": "ukjswohIOfw",
+    "235-EN": "SbUhPGNrcpA",
+    "201-FR": "o_yxVAMFGQo",
+    "202-FR": "QkM2F6neyoY",
+    "203-FR": "TtK7bt6bTuI",
+    "204-FR": "0CupTKOn-jU",
+    "205-FR": "OSjv4FJEidQ"
+  },
+  "planned": {
+    "224-EN": "2027-01-12",
+    "227-EN": "2027-01-13",
+    "228-EN": "2027-01-14",
+    "230-EN": "2027-01-15",
+    "231-EN": "2027-01-16",
+    "232-EN": "2027-01-17",
+    "233-EN": "2027-01-18",
+    "234-EN": "2027-01-19"
+  },
+  "replaced": {
+    "IH9ga4WraNQ": "215-EN first upload, replaced on 24 Dec 2026 by 4OfVmdAzKYc (version 15B, scheduled for 28 Dec), now private",
+    "nAFQb6J60Fc": "212-EN first upload, replaced by the -fix1 re-upload E625etaChh8 on 18 Dec 2026, now private",
+    "L9Uj2imaJLU": "211-EN first upload, replaced by the -fix1 re-upload uKpc0YQiJWg on 18 Dec 2026, now private",
+    "2CZr1CUM0Qs": "209-EN first upload, replaced by the -fix1 re-upload MqAyz7VtWfU on 18 Dec 2026, now private"
+  }
+}

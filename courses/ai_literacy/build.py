@@ -134,8 +134,12 @@ YEAR_OK = {'half_new_articles', 'agent_task_length'}
 ACTION = re.compile(r"\b(?:what should you|how should you|what can you do|how can you|what question should you|"
                     r"how much (?:weight|access) should|what should decide)\b", re.I)
 
+sys.path.insert(0, str(HERE.parent))
+from videos import video_url  # noqa: E402  (courses/videos.py: links of published Shorts)
+
 for ch in chapters_src:
     meta = ch['meta']
+    meta['videoURL'] = video_url(meta['videoId'], 'EN') or meta.get('videoURL')
     deck['chapters'].append(meta)
     cid = meta['id']
     check_text(f'{cid} summary', meta['summary'])

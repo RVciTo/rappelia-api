@@ -1,0 +1,51 @@
+name: publish-videos
+
+# Daily after the 21:00 Paris publishing slot: link each AI Literacy Short that YouTube
+# now shows as public to its course chapter, rebuild both catalogs, validate, and commit
+# to main only when validation passes and only chapter video links changed.
+on:
+  schedule:
+    - cron: '15 20 * * *'   # 21:15 Paris in winter, 22:15 in summer
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-videos
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Link public Shorts and rebuild the catalogs
+        run: python3 scripts/publish_videos.py
+      - name: Refuse any change other than video links
+        run: python3 scripts/check_video_only_diff.py HEAD
+      - name: Full validation
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/validate.py rappelia/sample_decks_v2.json rappelia/collections.json
+          python3 scripts/build_v2.py --check
+          python3 scripts/test_validate.py
+          python3 scripts/test_video_links.py
+      - name: Commit to main
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No new public Short today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rappelia/sample_decks.json rappelia/sample_decks_v2.json courses/published_videos.json
+          git commit -m "Link newly public Shorts to their chapters" -m "$(git diff --cached courses/published_videos.json | grep '^+ ' | sed 's/^+ *//')"
+          git push origin HEAD:main
+      - name: Fail when a planned Short is still unmapped 7 days later
+        run: python3 scripts/publish_videos.py --overdue

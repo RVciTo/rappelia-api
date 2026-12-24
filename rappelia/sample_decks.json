@@ -20444,7 +20444,7 @@
         "order": 1,
         "title": "Your chatbot isn't answering, it's predicting",
         "videoId": "201-nextWord-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/nqeQqDyQssU",
         "durationSeconds": 42,
         "summary": "Finish this: \"The capital of France is...\" A chatbot does the same. On its own, it doesn't look up an answer: it predicts. It reads and writes text in chunks (\"strawberry\" can be \"st\", \"raw\", \"berry\"), called tokens, and each time it picks a likely next chunk. That's why it sounds fluent, and why it can be fluently wrong."
       },
@@ -20453,7 +20453,7 @@
         "order": 5,
         "title": "Six court cases that never existed",
         "videoId": "202-sixCases-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/0Prl2oLwCCg",
         "durationSeconds": 42,
         "summary": "In 2023 a New York lawyer cited six court cases that ChatGPT had invented, with names, courts, dates and quotes. A federal judge fined the lawyers $5,000. On its own, a chatbot doesn't look things up: it predicts text. That's a hallucination, so check every source."
       },
@@ -20462,7 +20462,7 @@
         "order": 2,
         "title": "Why AI said strawberry has two R's",
         "videoId": "203-strawberry-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/pqB_urL6mfg",
         "durationSeconds": 38,
         "summary": "In 2024, top chatbots said strawberry has two R's. It has three. The likely cause: a chatbot never sees letters. Text is first cut into chunks called tokens, and inside a question GPT-4o reads \" strawberry\" as a single token, number 101830. Asking it to spell the word out first usually helps."
       },
@@ -20471,7 +20471,7 @@
         "order": 8,
         "title": "A few stickers on a stop sign",
         "videoId": "204-stopSign-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/W7ScpQ4jXtA",
         "durationSeconds": 39,
         "summary": "A few black and white stickers made a research road-sign AI read a real stop sign as Speed Limit 45: in 100% of lab photos and 84.8% of video frames from a moving car. The AI had learned fragile patterns of pixels. That's an adversarial example."
       },
@@ -20543,7 +20543,7 @@
         "order": 11,
         "title": "A web page can give your AI orders",
         "videoId": "212-hiddenOrders-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/E625etaChh8",
         "durationSeconds": 40,
         "summary": "A model can mix up the text of a page with your request. In 2023, researchers hid orders in a test page's HTML comments, invisible to visitors, and Bing Chat followed them: it asked for the user's real name in one test and pushed a fake gift card in another. This is prompt injection."
       },
@@ -20552,7 +20552,7 @@
         "order": 12,
         "title": "The call that wasn't the President",
         "videoId": "213-notThePresident-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/92bpNGToOQw",
         "durationSeconds": 43,
         "summary": "On 21 January 2024, two days before the New Hampshire primary, 9,581 robocalls played an AI-generated voice made to sound like President Biden. A convincing voice can now be cloned quickly: hearing a familiar voice no longer proves who is speaking."
       },
@@ -20561,7 +20561,7 @@
         "order": 13,
         "title": "The detectors flagged human essays",
         "videoId": "214-humanEssays-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/qfNemvbSf4k",
         "durationSeconds": 45,
         "summary": "AI-text detectors guess, and their guesses are unfair to some writers. In a 2023 Stanford study, seven popular detectors wrongly flagged, on average, 61.22% of 91 essays by non-native English speakers as AI-generated. A \"written by AI\" score is not proof."
       },
@@ -25615,8 +25615,8 @@
         "order": 1,
         "title": "Votre chatbot ne vous répond pas, il prédit",
         "videoId": "201-nextWord-FR",
-        "videoURL": null,
-        "durationSeconds": 42,
+        "videoURL": "https://www.youtube.com/shorts/o_yxVAMFGQo",
+        "durationSeconds": 37,
         "summary": "Complétez : « La capitale de la France est... » Un chatbot fait pareil. Sans outil de recherche, il ne vérifie rien : il note chaque morceau de texte qu'il connaît, en choisit un probable, puis recommence. D'où ses phrases si fluides, et ses erreurs dites avec le même aplomb."
       },
       {
@@ -25624,8 +25624,8 @@
         "order": 2,
         "title": "Combien de R dans « strawberry » ?",
         "videoId": "203-strawberry-FR",
-        "videoURL": null,
-        "durationSeconds": 38,
+        "videoURL": "https://www.youtube.com/shorts/TtK7bt6bTuI",
+        "durationSeconds": 36,
         "summary": "En 2024, les meilleurs chatbots voyaient deux R dans « strawberry » (fraise, en anglais). Il y en a trois. L'explication probable : le modèle ne voit pas les lettres. Le texte est d'abord découpé en tokens, et dans une question, GPT-4o lit ce mot comme un seul numéro. Lui demander d'épeler d'abord aide, en général."
       },
       {
@@ -25633,8 +25633,8 @@
         "order": 5,
         "title": "Six affaires qui n'ont jamais existé",
         "videoId": "202-sixCases-FR",
-        "videoURL": null,
-        "durationSeconds": 42,
+        "videoURL": "https://www.youtube.com/shorts/QkM2F6neyoY",
+        "durationSeconds": 44,
         "summary": "En 2023, un avocat new-yorkais cite six affaires trouvées par ChatGPT. Noms, tribunaux, dates, citations : tout y est, et tout est inventé. Le juge inflige 5 000 dollars d'amende aux avocats et à leur cabinet. C'est ce qu'on appelle une hallucination. La parade : vérifier chaque source."
       },
       {
@@ -25642,8 +25642,8 @@
         "order": 8,
         "title": "Quelques autocollants sur un stop",
         "videoId": "204-stopSign-FR",
-        "videoURL": null,
-        "durationSeconds": 39,
+        "videoURL": "https://www.youtube.com/shorts/0CupTKOn-jU",
+        "durationSeconds": 38,
         "summary": "Des chercheurs collent quelques autocollants noirs et blancs sur un vrai stop. Une IA de recherche y lit une limitation de vitesse : sur 100 % des photos en labo, et sur 84,8 % des images filmées en voiture. Elle avait appris des motifs de pixels fragiles. On appelle ça un exemple contradictoire."
       },
       {
@@ -25651,8 +25651,8 @@
         "order": 9,
         "title": "Deux chiffres : 0,8 % et 34,7 %",
         "videoId": "205-twoNumbers-FR",
-        "videoURL": null,
-        "durationSeconds": 43,
+        "videoURL": "https://www.youtube.com/shorts/OSjv4FJEidQ",
+        "durationSeconds": 39,
         "summary": "En 2018, trois IA commerciales devaient dire si un visage était celui d'un homme ou d'une femme. Pire taux d'erreur pour les hommes à peau claire : 0,8 %. Pour les femmes à peau foncée : 34,7 %. Personne n'a codé ce biais. Des données bancales peuvent donner des résultats bancals, et une moyenne peut cacher l'écart."
       },
       {

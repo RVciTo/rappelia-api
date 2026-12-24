@@ -11,6 +11,7 @@ CHAPTER = fr({
         "id": "smaller_model_won",
         "title": "Comment nos retours apprennent à une IA à répondre",
         "videoId": "208-hundredTimesSmallerB-FR",
+        "durationSeconds": 44,  # the French render's length, not the English one
         "summary": "Dans un test, des évaluateurs ont préféré un petit modèle entraîné avec leurs retours à un géant cent fois plus gros. Mais une IA peut aussi apprendre ce qu'on aime entendre.",
     },
     "core": [
