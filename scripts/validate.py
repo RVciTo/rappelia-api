@@ -6,6 +6,7 @@ Defaults to rappelia/sample_decks.json and rappelia/collections.json, resolved
 from the repo root. Exits 0 on success, 1 on any error.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -17,10 +18,13 @@ REQUIRED_CARD = {'front', 'back'}
 REQUIRED_IDEA = {'name', 'textDescription', 'linkedCardIndices'}
 ALLOWED_LANG = {'en', 'fr'}
 ALLOWED_DIFF = {'Beginner', 'Intermediate', 'Advanced', 'Débutant', 'Intermédiaire', 'Avancé'}
-REQUIRED_CHAPTER = {'id', 'order', 'title', 'videoId', 'videoURL', 'summary'}
-# Editorial contract for chaptered (video course) decks, see README section 3.3.
+REQUIRED_CHAPTER = {'id', 'order', 'title', 'summary'}
+# Editorial contract for a video chapter (one with a `videoId`), see README section 3.3.
 CHAPTER_CARDS = (10, 20)
 CHAPTER_IDEAS = (2, 4)
+# A chapter with no video (a part of a merged topic deck, README section 3.5) holds 5 to 25 cards.
+PLAIN_CHAPTER_CARDS = (5, 25)
+VERSION = re.compile(r'^\d+(\.\d+)*$')
 # Optional card `tier` (README section 3.1): "core" (the plain set) or "deeper" (go-deeper, tied to notes).
 ALLOWED_TIER = {'core', 'deeper'}
 CHAPTER_CORE = (6, 8)
@@ -57,7 +61,7 @@ def check_chapters(d, sid, errors):
     if not isinstance(chapters, list) or not chapters:
         errors.append(f'{sid}: chapters must be a non-empty array')
         return
-    ids, orders = set(), set()
+    ids, orders, video = set(), set(), set()
     for k, ch in enumerate(chapters):
         miss = REQUIRED_CHAPTER - ch.keys()
         if miss:
@@ -70,7 +74,11 @@ def check_chapters(d, sid, errors):
         if not isinstance(order, int) or isinstance(order, bool) or order in orders:
             errors.append(f'{sid} chapter[{k}]: order must be a unique integer, got {order!r}')
         orders.add(order)
-        for key in ('title', 'videoId', 'summary'):
+        if 'videoId' in ch:
+            video.add(cid)
+            if 'videoURL' not in ch:
+                errors.append(f'{sid} chapter[{k}]: a chapter with a videoId has a videoURL key (null until published)')
+        for key in ('title', 'summary') + (('videoId',) if 'videoId' in ch else ()):
             if not isinstance(ch.get(key), str) or not ch.get(key):
                 errors.append(f'{sid} chapter[{k}]: {key} must be a non-empty string')
         if not is_url_or_none(ch.get('videoURL')):
@@ -94,6 +102,11 @@ def check_chapters(d, sid, errors):
             if 'tier' not in c:
                 errors.append(f'{sid} card[{j}]: missing tier (every card of a tiered deck has one)')
     for cid in ids:
+        if cid not in video:
+            nc = sum(1 for c in cards if c.get('chapterId') == cid)
+            if not PLAIN_CHAPTER_CARDS[0] <= nc <= PLAIN_CHAPTER_CARDS[1]:
+                errors.append(f'{sid} chapter {cid}: {nc} cards (want {PLAIN_CHAPTER_CARDS[0]}-{PLAIN_CHAPTER_CARDS[1]})')
+            continue
         if tiered:
             core = sum(1 for c in cards if c.get('chapterId') == cid and c.get('tier') == 'core')
             deeper = sum(1 for c in cards if c.get('chapterId') == cid and c.get('tier') == 'deeper')
@@ -151,9 +164,17 @@ def main(argv):
             for key in ('videoURL', 'externalLinkURL'):
                 if not is_url_or_none(s.get(key)):
                     errors.append(f'{sid} idea[{j}]: {key} must be null or an https URL')
+        for key in ('minAppVersion', 'maxAppVersion'):
+            if key in d and not (isinstance(d[key], str) and VERSION.match(d[key])):
+                errors.append(f'{sid}: {key} must be a dotted version string, got {d[key]!r}')
         check_chapters(d, sid, errors)
 
     all_deck_ids = {d.get('stableId') for d in decks}
+    # collections.json is shared by both catalogs: an id may name a deck that exists only in the other
+    # catalog, for newer apps (it carries minAppVersion). Older apps skip an id they do not know.
+    for other in (ROOT / 'rappelia' / 'sample_decks.json', ROOT / 'rappelia' / 'sample_decks_v2.json'):
+        if other.resolve() != decks_path.resolve() and other.exists():
+            all_deck_ids |= {d.get('stableId') for d in load(other) if d.get('minAppVersion')}
     col_ids = set()
     for c in cols:
         if c['id'] in col_ids:

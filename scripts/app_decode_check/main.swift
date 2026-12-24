@@ -18,3 +18,9 @@ let ce = try JSONDecoder().decode([CardExport].self, from: cardsData)
 let ie = try JSONDecoder().decode([StudyIdeaExport].self, from: ideasData)
 print("CardExport decode OK: \(ce.count) cards, referenceLink on \(ce.filter { $0.referenceLink != nil }.count)")
 print("StudyIdeaExport decode OK: \(ie.count) ideas, externalLinkURL on \(ie.filter { $0.externalLinkURL != nil }.count)")
+// 3. Chaptered decks: every card and note points to a chapter of its deck.
+for deck in decks where !deck.chapters.isEmpty {
+    let ids = Set(deck.chapters.map(\.id))
+    let orphans = deck.cards.filter { !ids.contains($0.chapterId ?? "") }.count + deck.sampleIdeas.filter { !ids.contains($0.chapterId ?? "") }.count
+    print("chapters \(deck.stableId): \(deck.chapters.count) chapters, \(deck.cards.count) cards, min \(deck.minAppVersion ?? "-"), orphans \(orphans)")
+}
