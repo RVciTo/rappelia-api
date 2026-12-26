@@ -20480,7 +20480,7 @@
         "order": 9,
         "title": "Two numbers: 0.8% and 34.7%",
         "videoId": "205-twoNumbers-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/XN7AYy0H1xM",
         "durationSeconds": 43,
         "summary": "In 2018, three commercial AI systems guessed whether a face was a man or a woman. Worst error rate for lighter-skinned men: 0.8%. For darker-skinned women: up to 34.7%, about one in three. Nobody coded the bias: lopsided data can mean lopsided results, and an average score can hide the gap."
       },
