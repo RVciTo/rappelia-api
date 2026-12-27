@@ -505,4 +505,4 @@ report no fact about a real place or fare.
 
 The name "instruction tuning" comes from Wei et al., Finetuned Language Models Are Zero-Shot Learners, 2021,
 abstract, which uses it for finetuning on tasks described by instructions (the example-answer step; the ranking
-step is usually called RLHF). Read 27 Dec 2026. https://arxiv.org/abs/2109.01652
+step is usually called RLHF), as the note says. Read 27 Dec 2026. https://arxiv.org/abs/2109.01652
