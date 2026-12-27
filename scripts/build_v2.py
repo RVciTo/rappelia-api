@@ -289,7 +289,8 @@ RECAPS = [
              8: 'What is an AI hallucination?',
              9: 'In the score, pick and repeat loop, which step checks that a sentence is true?',
              10: "Nobody wrote bias into the face AIs' code. Where did the gap come from?",
-             18: 'An AI answer sounds sure. What should decide whether you trust it?',
+             18: ('One AI says, very sure, that your bus fare is 2 euros. Another hesitates, says 3 and links the bus '
+                  "company's fare page, which shows 3. What should decide which you believe?"),
              19: 'What is the alignment problem, in plain words?',
              23: "Nobody wrote bias into the face AIs' code. Where did the gap come from?",
              24: 'What is an adversarial example?',

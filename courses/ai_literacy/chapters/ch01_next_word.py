@@ -5,6 +5,7 @@ GPT4 = "https://arxiv.org/abs/2303.08774"
 SAMPLE = "https://arxiv.org/abs/1904.09751"
 JI = "https://arxiv.org/abs/2202.03629"
 TC = "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"
+IGPT = "https://arxiv.org/abs/2203.02155"
 
 CHAPTER = {
     "meta": {
@@ -23,9 +24,9 @@ CHAPTER = {
         ("On its own, with no search tool, how does a chatbot produce a reply?",
          "It predicts: it picks a likely next chunk of text, adds it to the reply, then repeats.",
          "Think of autocomplete", GPT3),
-        ("Next time a chatbot sounds fluent and sure, what should you remember?",
-         "It is predicting. Smooth, likely text is not proof that the answer is true.",
-         "Think about how it writes", GPT4),
+        ("With no search tool, a chatbot says in smooth, sure words that a nearby museum opens on Mondays. What should you look at before going?",
+         "The museum's own opening hours. The chatbot predicts likely text, so a sure sentence is not proof.",
+         "Who runs the place?", GPT4),
         ("A chatbot reads \"strawberry\" in chunks such as \"st\", \"raw\", \"berry\". What are these chunks called?",
          "Tokens. A token is a chunk of text: a short word or part of a longer one.",
          "Like coins at an arcade", OAI_TOK),
@@ -62,11 +63,18 @@ CHAPTER = {
          "The systems still tended to produce made-up content.",
          "Smooth is not sound", JI),
     ],
+    # Go-deeper cards added after the course was published: build.py puts them at the end of the deck,
+    # so no earlier card changes position. Their keys continue the "d" numbers.
+    "added": [
+        ("A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. What stays the same afterwards?",
+         "How it writes: it still predicts likely text, one chunk after another.",
+         "Think about the loop", IGPT),
+    ],
     "notes": [
         {
             "name": "Score, pick, repeat: how a chatbot writes",
             "link": GPT3,
-            "cards": ["c0", "c1", "c4", "c5", "d0", "d5"],
+            "cards": ["c0", "c1", "c4", "c5", "d0", "d5", "d8"],
             "text": (
                 "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something "
                 "similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk "
@@ -78,12 +86,15 @@ CHAPTER = {
                 "\"bland and strangely repetitive\".\n\n"
                 "The scores come from training. Before anyone chats with it, the model reads billions of words of human "
                 "writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it "
-                "predicts each next chunk from the chunks before it.\n\n"
+                "predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers "
+                "people wrote and on people's rankings of its replies, so that it answers questions helpfully. It still "
+                "writes by predicting.\n\n"
                 "Everything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely "
                 "next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\n"
                 "Sources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: "
                 "https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, "
-                "2019: https://arxiv.org/abs/1904.09751"
+                "2019: https://arxiv.org/abs/1904.09751; Ouyang and colleagues (OpenAI), Training language models to "
+                "follow instructions with human feedback, 2022: https://arxiv.org/abs/2203.02155"
             ),
         },
         {

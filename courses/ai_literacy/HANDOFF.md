@@ -1,13 +1,13 @@
 # AI Literacy course: handoff
 
 Order: https://github.com/RVciTo/rappelia-api/issues/11 (Hervé, 15 Dec 2026).
-Branch `feat/11-ai-literacy-course`. The PR is the deck's preview: **never merge it**
-before Hervé validates the public words (merging `main` publishes to every user).
+**The deck is published: any merge to `main` publishes to every user.** A PR is the preview: **never merge it**
+before Hervé validates the public words.
 
 ## State (refreshed 22 Dec 2026)
 
 The source check and the panel read of 22 Dec 2026 are applied to chapters 19 to 35 (SOURCES.md, last sections).
-`build.py` writes `sample_decks.json` only: copy the deck into `sample_decks_v2.json`, keeping its `minAppVersion`.
+`build.py` writes `sample_decks.json` only: then run `python3 scripts/build_v2.py`, which writes `sample_decks_v2.json`.
 `build.py` now asks 100 words or more of a note (was 150), needs no "what to do" card where the Short gives no tip
 (20, 22, 23, 24, 27, 31), and allows years in chapters 23 and 27, whose Shorts state a trend over years.
 In the table below, chapters 20, 23, 27 and 31 now follow the C scripts (content-factory `dc707a9`).
@@ -90,8 +90,15 @@ notes, in the same words. When a script changes, reconcile the chapter again and
    150 to 400 words, one `externalLinkURL` per note, unique in the deck.
    Set `durationSeconds` to the video's length in whole seconds (rounded), from the last row for that video
    in content-factory `motion-factory/PRODUCTION-LOG.md`.
-4. `python3 courses/ai_literacy/build.py && python3 scripts/validate.py && bash scripts/app_decode_check.sh`
+4. `python3 courses/ai_literacy/build.py && python3 scripts/build_v2.py && python3 scripts/validate.py && bash scripts/app_decode_check.sh`
 5. Update the table above, commit, push.
+
+## How to change a published chapter
+
+A go-deeper card added to a published chapter goes in that chapter's `added` list, never in `core` or `deeper`:
+`build.py` puts it at the end of the deck, so no published card changes position (the app derives a catalog
+card's id from its position). A reworded card keeps its position; a copy already on a phone keeps the old words
+and its progress. If `RECAPS` in `scripts/build_v2.py` names the old front, update it there.
 
 ## Open points for the PR review
 
