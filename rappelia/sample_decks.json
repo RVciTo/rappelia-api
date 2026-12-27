@@ -21342,7 +21342,7 @@
       },
       {
         "front": "One AI sounds sure: your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should you believe, and why?",
-        "back": "The second: you can read the fare page yourself. A sure tone proves nothing.",
+        "back": "3 euros: you can read the linked fare page yourself. A sure tone proves nothing.",
         "hint": "Who brought a receipt?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",

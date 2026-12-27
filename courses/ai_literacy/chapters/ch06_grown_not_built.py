@@ -22,7 +22,7 @@ CHAPTER = {
          "What it learned has no blueprint, so they look inside and test what the parts do.",
          "Microscope, not manual", BIO),
         ("One AI sounds sure: your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should you believe, and why?",
-         "The second: you can read the fare page yourself. A sure tone proves nothing.",
+         "3 euros: you can read the linked fare page yourself. A sure tone proves nothing.",
          "Who brought a receipt?", CBS),
         ("Why is not knowing how a model works a safety concern?",
          "If you can't see why a model does something, a dangerous behavior is harder to spot and fix.",
