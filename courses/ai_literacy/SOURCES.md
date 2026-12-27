@@ -502,3 +502,7 @@ Where a line above differs from the chapter files, the chapter files are the cur
 
 The museum (next_word) and bus fare (grown_not_built) cards are invented situations that apply our own tip; they
 report no fact about a real place or fare.
+
+The name "instruction tuning" comes from Wei et al., Finetuned Language Models Are Zero-Shot Learners, 2021,
+abstract, which uses it for finetuning on tasks described by instructions (the example-answer step; the ranking
+step is usually called RLHF). Read 27 Dec 2026. https://arxiv.org/abs/2109.01652

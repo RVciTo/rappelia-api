@@ -278,7 +278,9 @@ TOPICS = [
 # to the course card (by its exact front) whose question it repeats: that card is dropped, and a learner's
 # progress on it goes to the course card.
 RECAPS = [
-    dict(source='ai_literacy_essentials', course='ai_literacy_course', chapterId='essentials_recap',
+    # `at`: the published position of the first recap card. Course cards written later go after the recap,
+    # as the app derives a catalog card's id from its position.
+    dict(source='ai_literacy_essentials', course='ai_literacy_course', chapterId='essentials_recap', at=452,
          title='Essentials recap',
          summary='The basics behind AI: how machines learn, where bias comes from, what AI means for jobs and '
                  'rules, and how to judge claims about it.',
@@ -289,8 +291,8 @@ RECAPS = [
              8: 'What is an AI hallucination?',
              9: 'In the score, pick and repeat loop, which step checks that a sentence is true?',
              10: "Nobody wrote bias into the face AIs' code. Where did the gap come from?",
-             18: ('One AI says, very sure, that your bus fare is 2 euros. Another hesitates, says 3 and links the bus '
-                  "company's fare page, which shows 3. What should decide which you believe?"),
+             18: ('One AI sounds sure: your bus fare is 2 euros. Another hesitates, says 3 and links the bus '
+                  "company's fare page, which shows 3. What should you believe, and why?"),
              19: 'What is the alignment problem, in plain words?',
              23: "Nobody wrote bias into the face AIs' code. Where did the gap come from?",
              24: 'What is an adversarial example?',
@@ -389,7 +391,17 @@ def merge_topic(topic, flat, migration, stats):
 def add_recap(recap, flat, course, migration, stats):
     src = flat[recap['source']]
     lang = src['language']
+    at = recap.get('at', len(course['cards']))
+    later = course['cards'][at:]
+    del course['cards'][at:]
+    size = sum(i not in recap['duplicates'] for i in range(len(src['cards'])))
+    for idea in course['sampleIdeas']:
+        idea['linkedCardIndices'] = [k + size if k >= at else k for k in idea['linkedCardIndices']]
+    # Positions in the finished deck: the recap sits at `at`, the later course cards follow it.
     fronts = {plain(c['front']): i for i, c in enumerate(course['cards'])}
+    fronts.update({plain(c['front']): at + size + i for i, c in enumerate(later)})
+    by_index = {i: c for i, c in enumerate(course['cards'])}
+    by_index.update({at + size + i: c for i, c in enumerate(later)})
     cid = recap['chapterId']
     if any(ch['id'] == cid for ch in course['chapters']):
         sys.exit(f"{course['stableId']}: chapter {cid} already exists")
@@ -401,7 +413,7 @@ def add_recap(recap, flat, course, migration, stats):
             if target not in fronts:
                 sys.exit(f"{recap['source']} card {i}: no course card with front {target!r}")
             j = fronts[target]
-            card_map[i] = {'index': j, 'chapterId': course['cards'][j]['chapterId'], 'duplicate': True}
+            card_map[i] = {'index': j, 'chapterId': by_index[j]['chapterId'], 'duplicate': True}
             stats['duplicates'][recap['source']] += 1
             continue
         new = no_dash(copy.deepcopy(card))
@@ -410,6 +422,7 @@ def add_recap(recap, flat, course, migration, stats):
             new['tier'] = 'deeper'
         card_map[i] = {'index': len(course['cards']), 'chapterId': cid}
         course['cards'].append(new)
+    course['cards'].extend(later)
     note_map = []
     for idea in src['sampleIdeas']:
         kept = [card_map[i]['index'] for i in idea.get('linkedCardIndices', [])
@@ -477,7 +490,7 @@ def build():
                  'question; its progress goes to the card at that position. The AI courses gain an '
                  '"essentials_recap" chapter in 2.5.0: an install that already holds an AI course must ADD the '
                  'recap cards and notes (from card position '
-                 + ', '.join(f"{len(flat[r['course']]['cards'])} in {r['course']}" for r in RECAPS)
+                 + ', '.join(f"{r.get('at', len(flat[r['course']]['cards']))} in {r['course']}" for r in RECAPS)
                  + '), not only move progress onto them.',
         'minAppVersion': MERGED_MIN,
         'decks': migration,

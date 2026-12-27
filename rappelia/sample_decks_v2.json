@@ -21390,8 +21390,8 @@
         "tier": "core"
       },
       {
-        "front": "One AI says, very sure, that your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should decide which you believe?",
-        "back": "The fare page you can read, not the tone: a confident answer can still be wrong.",
+        "front": "One AI sounds sure: your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should you believe, and why?",
+        "back": "The second: you can read the fare page yourself. A sure tone proves nothing.",
         "hint": "Who brought a receipt?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",
@@ -24422,8 +24422,8 @@
         "tier": "deeper"
       },
       {
-        "front": "A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. What stays the same afterwards?",
-        "back": "How it writes: it still predicts likely text, one chunk after another.",
+        "front": "A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. After that training, how does it still write each reply?",
+        "back": "By prediction: it adds one likely chunk of text after another.",
         "hint": "Think about the loop",
         "referenceLink": "https://arxiv.org/abs/2203.02155",
         "chapterId": "next_word",
@@ -24433,7 +24433,7 @@
     "sampleIdeas": [
       {
         "name": "Score, pick, repeat: how a chatbot writes",
-        "textDescription": "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk of text it knows a score for how likely it is to come next, picks a likely one, adds it to the reply and starts again.\n\nParis gets the top score, so Paris usually comes next. Usually, not always: most chat apps add a little chance to each pick, so a less likely chunk sometimes wins. That is why the same question can get a slightly different reply each time. Researchers found that always taking the top chunk tends to give text that is \"bland and strangely repetitive\".\n\nThe scores come from training. Before anyone chats with it, the model reads billions of words of human writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers people wrote and on people's rankings of its replies, so that it answers questions helpfully. It still writes by predicting.\n\nEverything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\nSources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, 2019: https://arxiv.org/abs/1904.09751; Ouyang and colleagues (OpenAI), Training language models to follow instructions with human feedback, 2022: https://arxiv.org/abs/2203.02155",
+        "textDescription": "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk of text it knows a score for how likely it is to come next, picks a likely one, adds it to the reply and starts again.\n\nParis gets the top score, so Paris usually comes next. Usually, not always: most chat apps add a little chance to each pick, so a less likely chunk sometimes wins. That is why the same question can get a slightly different reply each time. Researchers found that always taking the top chunk tends to give text that is \"bland and strangely repetitive\".\n\nThe scores come from training. Before anyone chats with it, the model reads billions of words of human writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers people wrote and on people's rankings of its replies, so that it answers questions helpfully. Researchers call this instruction tuning. It still writes by predicting.\n\nEverything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\nSources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, 2019: https://arxiv.org/abs/1904.09751; Ouyang and colleagues (OpenAI), Training language models to follow instructions with human feedback, 2022: https://arxiv.org/abs/2203.02155",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2005.14165",
         "linkedCardIndices": [
@@ -44050,8 +44050,8 @@
         "tier": "core"
       },
       {
-        "front": "One AI says, very sure, that your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should decide which you believe?",
-        "back": "The fare page you can read, not the tone: a confident answer can still be wrong.",
+        "front": "One AI sounds sure: your bus fare is 2 euros. Another hesitates, says 3 and links the bus company's fare page, which shows 3. What should you believe, and why?",
+        "back": "The second: you can read the fare page yourself. A sure tone proves nothing.",
         "hint": "Who brought a receipt?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",
@@ -47082,14 +47082,6 @@
         "tier": "deeper"
       },
       {
-        "front": "A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. What stays the same afterwards?",
-        "back": "How it writes: it still predicts likely text, one chunk after another.",
-        "hint": "Think about the loop",
-        "referenceLink": "https://arxiv.org/abs/2203.02155",
-        "chapterId": "next_word",
-        "tier": "deeper"
-      },
-      {
         "front": "What is machine learning and how does it differ from traditional programming?",
         "back": "Traditional programming: you write explicit rules (if X, then Y). The computer follows rules. Machine learning: you show the computer examples (data), and it learns patterns without explicit rules. Example: teaching a computer to recognize cats, traditional would require hard-coding 1000 cat features; ML learns patterns from thousands of cat images. ML is pattern recognition from data.",
         "hint": "Learning patterns from data",
@@ -47207,12 +47199,20 @@
         "hint": "Follow incentives, demand evidence",
         "chapterId": "essentials_recap",
         "tier": "deeper"
+      },
+      {
+        "front": "A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. After that training, how does it still write each reply?",
+        "back": "By prediction: it adds one likely chunk of text after another.",
+        "hint": "Think about the loop",
+        "referenceLink": "https://arxiv.org/abs/2203.02155",
+        "chapterId": "next_word",
+        "tier": "deeper"
       }
     ],
     "sampleIdeas": [
       {
         "name": "Score, pick, repeat: how a chatbot writes",
-        "textDescription": "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk of text it knows a score for how likely it is to come next, picks a likely one, adds it to the reply and starts again.\n\nParis gets the top score, so Paris usually comes next. Usually, not always: most chat apps add a little chance to each pick, so a less likely chunk sometimes wins. That is why the same question can get a slightly different reply each time. Researchers found that always taking the top chunk tends to give text that is \"bland and strangely repetitive\".\n\nThe scores come from training. Before anyone chats with it, the model reads billions of words of human writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers people wrote and on people's rankings of its replies, so that it answers questions helpfully. It still writes by predicting.\n\nEverything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\nSources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, 2019: https://arxiv.org/abs/1904.09751; Ouyang and colleagues (OpenAI), Training language models to follow instructions with human feedback, 2022: https://arxiv.org/abs/2203.02155",
+        "textDescription": "Finish this sentence: \"The capital of France is...\" You thought of Paris. A chatbot does something similar. On its own, without a search tool, it doesn't look the answer up: it predicts. It gives every chunk of text it knows a score for how likely it is to come next, picks a likely one, adds it to the reply and starts again.\n\nParis gets the top score, so Paris usually comes next. Usually, not always: most chat apps add a little chance to each pick, so a less likely chunk sometimes wins. That is why the same question can get a slightly different reply each time. Researchers found that always taking the top chunk tends to give text that is \"bland and strangely repetitive\".\n\nThe scores come from training. Before anyone chats with it, the model reads billions of words of human writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers people wrote and on people's rankings of its replies, so that it answers questions helpfully. Researchers call this instruction tuning. It still writes by predicting.\n\nEverything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\nSources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: https://arxiv.org/abs/2005.14165; Holtzman and colleagues, The Curious Case of Neural Text Degeneration, 2019: https://arxiv.org/abs/1904.09751; Ouyang and colleagues (OpenAI), Training language models to follow instructions with human feedback, 2022: https://arxiv.org/abs/2203.02155",
         "videoURL": null,
         "externalLinkURL": "https://arxiv.org/abs/2005.14165",
         "linkedCardIndices": [
@@ -47222,7 +47222,7 @@
           5,
           6,
           11,
-          452
+          469
         ],
         "chapterId": "next_word"
       },
@@ -48435,12 +48435,12 @@
         "videoURL": "https://www.youtube.com/watch?v=aircAruvnKk",
         "externalLinkURL": "https://teachablemachine.withgoogle.com/",
         "linkedCardIndices": [
+          452,
           453,
           454,
           455,
           456,
-          457,
-          468
+          467
         ],
         "chapterId": "essentials_recap"
       },
@@ -48450,8 +48450,8 @@
         "videoURL": "https://www.youtube.com/watch?v=bZQun8Y4L2A",
         "externalLinkURL": "https://www.ibm.com/topics/large-language-models",
         "linkedCardIndices": [
-          464,
-          465
+          463,
+          464
         ],
         "chapterId": "essentials_recap"
       },
@@ -48461,10 +48461,10 @@
         "videoURL": "https://www.youtube.com/watch?v=5q87K1WaoFI",
         "externalLinkURL": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
         "linkedCardIndices": [
+          457,
           458,
-          459,
-          466,
-          467
+          465,
+          466
         ],
         "chapterId": "essentials_recap"
       },
@@ -48474,9 +48474,9 @@
         "videoURL": "https://www.youtube.com/watch?v=AmUC4m6w1wo",
         "externalLinkURL": "https://www.ibm.com/topics/deepfakes",
         "linkedCardIndices": [
+          459,
           460,
-          461,
-          466
+          465
         ],
         "chapterId": "essentials_recap"
       },
@@ -48486,9 +48486,9 @@
         "videoURL": "https://www.youtube.com/watch?v=tcdVC4e6EV4",
         "externalLinkURL": "https://www.oecd.ai/en/ai-principles",
         "linkedCardIndices": [
-          465,
-          467,
-          469
+          464,
+          466,
+          468
         ],
         "chapterId": "essentials_recap"
       },
@@ -48498,10 +48498,10 @@
         "videoURL": "https://www.youtube.com/watch?v=EUjc1WuyPT8",
         "externalLinkURL": "https://oecd.ai/en/work-innovation-productivity-skills",
         "linkedCardIndices": [
+          461,
           462,
           463,
-          464,
-          468
+          467
         ],
         "chapterId": "essentials_recap"
       },
@@ -48511,10 +48511,10 @@
         "videoURL": "https://www.youtube.com/watch?v=wjZofJX0v4M",
         "externalLinkURL": "https://ai.google/education/",
         "linkedCardIndices": [
+          463,
           464,
-          465,
-          467,
-          469
+          466,
+          468
         ],
         "chapterId": "essentials_recap"
       }

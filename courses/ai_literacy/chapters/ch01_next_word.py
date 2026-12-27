@@ -63,11 +63,12 @@ CHAPTER = {
          "The systems still tended to produce made-up content.",
          "Smooth is not sound", JI),
     ],
-    # Go-deeper cards added after the course was published: build.py puts them at the end of the deck,
-    # so no earlier card changes position. Their keys continue the "d" numbers.
+    # Go-deeper cards added after the course was published: (fixed deck position, front, back, hint, link).
+    # Never change a position once merged. Note keys continue the "d" numbers.
     "added": [
-        ("A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. What stays the same afterwards?",
-         "How it writes: it still predicts likely text, one chunk after another.",
+        (452,
+         "A chatbot gets extra training on example answers and people's rankings, so it answers helpfully. After that training, how does it still write each reply?",
+         "By prediction: it adds one likely chunk of text after another.",
          "Think about the loop", IGPT),
     ],
     "notes": [
@@ -87,8 +88,8 @@ CHAPTER = {
                 "The scores come from training. Before anyone chats with it, the model reads billions of words of human "
                 "writing and learns which chunks tend to follow which. Researchers call this kind of model autoregressive: it "
                 "predicts each next chunk from the chunks before it. A chatbot is then trained further, on example answers "
-                "people wrote and on people's rankings of its replies, so that it answers questions helpfully. It still "
-                "writes by predicting.\n\n"
+                "people wrote and on people's rankings of its replies, so that it answers questions helpfully. Researchers "
+                "call this instruction tuning. It still writes by predicting.\n\n"
                 "Everything a chatbot writes comes out of this loop. A reply sounds natural because each chunk was a likely "
                 "next chunk. Nothing in the loop, by itself, checks that the sentence is true.\n\n"
                 "Sources: Brown and colleagues (OpenAI), Language Models are Few-Shot Learners, 2020, the GPT-3 paper: "

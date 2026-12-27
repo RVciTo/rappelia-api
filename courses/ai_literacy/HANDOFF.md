@@ -95,10 +95,20 @@ notes, in the same words. When a script changes, reconcile the chapter again and
 
 ## How to change a published chapter
 
-A go-deeper card added to a published chapter goes in that chapter's `added` list, never in `core` or `deeper`:
-`build.py` puts it at the end of the deck, so no published card changes position (the app derives a catalog
-card's id from its position). A reworded card keeps its position; a copy already on a phone keeps the old words
-and its progress. If `RECAPS` in `scripts/build_v2.py` names the old front, update it there.
+The app derives a catalog card's id from its position in the deck, so a published card never moves.
+
+- A go-deeper card added to a published chapter goes in that chapter's `added` list, never in `core` or `deeper`,
+  as `(position, front, back, hint, link)`. The position is the next free one (the card count `build.py` prints)
+  and never changes after the merge. `build.py` puts the card exactly there; later chapters come after it, and
+  the build fails on a gap or a clash.
+- What this guarantees: in `sample_decks.json` and in the 2.4.x course entry of `sample_decks_v2.json`, every
+  published card keeps its position. In the 2.5.0 course entry, positions 0 to 451 and the recap cards (452 to
+  468, `at` in `RECAPS` of `scripts/build_v2.py`) stay put; a card at position 452 or more in
+  `sample_decks.json` sits 17 places later there.
+- What it does not guarantee: nothing stops an edit that adds, removes or reorders cards inside `core` or
+  `deeper`, so do not do that on a published chapter.
+- A reworded card keeps its position; a copy already on a phone keeps the old words and its progress. If
+  `RECAPS` names the old front, update it there.
 
 ## Open points for the PR review
 
