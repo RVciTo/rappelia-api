@@ -9,7 +9,9 @@ Notes link cards by their index inside the chapter; this script turns them into
 deck-wide indices. Chapters build in file order and append to the end of the
 arrays: add a new chapter as the next chNN file, never insert one in the middle
 (that would shift the card indices of every chapter after it for users who
-already imported the deck). Display order is the chapter's `order` field.
+already imported the deck). For the same reason a go-deeper card written after
+publication goes in the chapter's `added` list, which builds at the end of the deck.
+Display order is the chapter's `order` field.
 Each chapter lists its cards in two tiers: `core` (6 to 8 plain cards on the video's idea,
 its key example and what to do) and `deeper` (cards drawn from the notes). Notes link
 cards by key: `c0`, `c1`... for core, `d0`, `d1`... for deeper. Core cards come first
@@ -125,6 +127,10 @@ PEOPLE = re.compile(r"\b(?:Amodei|Douthat|Holtzman|Guzdial|Feucht|Petrov|Yennie|
                     r"Ziwei)\b|\band colleagues\b|\bet al\b")
 GENERIC_CHECK = re.compile(r"\b(?:check|confirm|verify|find)\b[^.]*\b(?:source|yourself|elsewhere|somewhere else)\b", re.I)
 generic_core = []
+# Cards a chapter lists under `added` (go-deeper, written after the course was published) go after every
+# chapter's cards: the app derives a catalog card's id from its position, so no published position may move.
+published = sum(len(ch['core']) + len(ch['deeper']) for ch in chapters_src)
+added_cards = []
 # Chapters whose Short gives one message and no tip (Hervé, 22 Dec 2026): no "what to do" card.
 NO_ADVICE = {'shown_thoughts', 'poison_250', 'half_new_articles', 'collapse_not_destiny', 'agent_task_length',
              'ai_energy_per_prompt'}
@@ -147,11 +153,12 @@ for ch in chapters_src:
     acts = [i for i, c in enumerate(ch['core']) if ACTION.search(c[0])]
     if not acts and cid not in NO_ADVICE: problems.append(f'{cid}: no "what to do" card in the core')
     elif acts and acts[0] > 2: problems.append(f'{cid}: first "what to do" card is core card {acts[0] + 1} (third at most)')
-    base = len(deck['cards'])
-    tiers = [('core', 'c', ch['core']), ('deeper', 'd', ch['deeper'])]
+    added = ch.get('added', [])
+    tiers = [('core', 'c', ch['core']), ('deeper', 'd', ch['deeper']), ('deeper', 'd', added)]
     keys = {}
     for tier, prefix, cards in tiers:
-        for i, (front, back, hint, link) in enumerate(cards):
+        first = len(ch['deeper']) if cards is added else 0
+        for i, (front, back, hint, link) in enumerate(cards, first):
             w = f'{cid} {prefix}{i}'
             check_card(w, front, back, hint)
             if tier == 'core':
@@ -161,9 +168,13 @@ for ch in chapters_src:
             for x in (front, back, hint):
                 if OTHER_SPLIT.search(x): problems.append(f'{w}: strawberry split not spelled {CANON_SPLIT}')
                 if WORD_PIECE.search(x): problems.append(f'{w}: "word piece" (picture the chunk, then say token)')
-            keys[f'{prefix}{i}'] = len(deck['cards']) - base
-            deck['cards'].append({"front": front, "back": back, "hint": hint, "referenceLink": link,
-                                  "chapterId": cid, "tier": tier})
+            card = {"front": front, "back": back, "hint": hint, "referenceLink": link, "chapterId": cid, "tier": tier}
+            if cards is added:
+                keys[f'{prefix}{i}'] = published + len(added_cards)
+                added_cards.append(card)
+            else:
+                keys[f'{prefix}{i}'] = len(deck['cards'])
+                deck['cards'].append(card)
     n = len(keys)
     if not 6 <= len(ch['core']) <= 8: problems.append(f'{cid}: {len(ch["core"])} core cards (want 6 to 8)')
     if not ch['deeper']: problems.append(f'{cid}: no go-deeper cards')
@@ -195,8 +206,8 @@ for ch in chapters_src:
         deck['sampleIdeas'].append({
             "name": nt['name'], "textDescription": nt['text'], "videoURL": None,
             "externalLinkURL": nt['link'],
-            "linkedCardIndices": sorted(base + keys[k] for k in nt['cards'] if k in keys), "chapterId": cid})
-    unlinked = [f'd{i}' for i in range(len(ch['deeper'])) if f'd{i}' not in linked]
+            "linkedCardIndices": sorted(keys[k] for k in nt['cards'] if k in keys), "chapterId": cid})
+    unlinked = [f'd{i}' for i in range(len(ch['deeper']) + len(added)) if f'd{i}' not in linked]
     if unlinked: problems.append(f'{cid}: go-deeper cards not tied to a note: {unlinked}')
     alltext = ' '.join([meta['summary']] + [nt['text'] for nt in ch['notes']]
                        + [x for _, _, cs in tiers for c in cs for x in c[:3]])
@@ -208,6 +219,8 @@ links = [s['externalLinkURL'] for s in deck['sampleIdeas']]
 for u in set(links):
     if links.count(u) > 1: problems.append(f'duplicate externalLinkURL {u}')
 
+deck['cards'].extend(added_cards)
+
 if problems:
     print('\n'.join(problems)); sys.exit(1)
 
@@ -218,6 +231,6 @@ else: decks.append(deck)
 with open(DECKS, 'w', encoding='utf-8') as f:
     f.write(json.dumps(decks, ensure_ascii=False, indent=2))
 for ch in chapters_src:
-    print(f"{ch['meta']['order']}. {ch['meta']['title']}: {len(ch['core'])} core + {len(ch['deeper'])} deeper cards, "
+    print(f"{ch['meta']['order']}. {ch['meta']['title']}: {len(ch['core'])} core + {len(ch['deeper']) + len(ch.get('added', []))} deeper cards, "
           f"{len(ch['notes'])} notes, note words {[len(n['text'].split()) for n in ch['notes']]}")
 print(f"total {len(deck['cards'])} cards, {len(deck['sampleIdeas'])} notes")
