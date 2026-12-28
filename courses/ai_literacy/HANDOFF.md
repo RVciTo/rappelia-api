@@ -1,13 +1,13 @@
 # AI Literacy course: handoff
 
 Order: https://github.com/RVciTo/rappelia-api/issues/11 (Hervé, 15 Dec 2026).
-Branch `feat/11-ai-literacy-course`. The PR is the deck's preview: **never merge it**
-before Hervé validates the public words (merging `main` publishes to every user).
+**The deck is published: any merge to `main` publishes to every user.** A PR is the preview: **never merge it**
+before Hervé validates the public words.
 
 ## State (refreshed 22 Dec 2026)
 
 The source check and the panel read of 22 Dec 2026 are applied to chapters 19 to 35 (SOURCES.md, last sections).
-`build.py` writes `sample_decks.json` only: copy the deck into `sample_decks_v2.json`, keeping its `minAppVersion`.
+`build.py` writes `sample_decks.json` only: then run `python3 scripts/build_v2.py`, which writes `sample_decks_v2.json`.
 `build.py` now asks 100 words or more of a note (was 150), needs no "what to do" card where the Short gives no tip
 (20, 22, 23, 24, 27, 31), and allows years in chapters 23 and 27, whose Shorts state a trend over years.
 In the table below, chapters 20, 23, 27 and 31 now follow the C scripts (content-factory `dc707a9`).
@@ -90,8 +90,25 @@ notes, in the same words. When a script changes, reconcile the chapter again and
    150 to 400 words, one `externalLinkURL` per note, unique in the deck.
    Set `durationSeconds` to the video's length in whole seconds (rounded), from the last row for that video
    in content-factory `motion-factory/PRODUCTION-LOG.md`.
-4. `python3 courses/ai_literacy/build.py && python3 scripts/validate.py && bash scripts/app_decode_check.sh`
+4. `python3 courses/ai_literacy/build.py && python3 scripts/build_v2.py && python3 scripts/validate.py && bash scripts/app_decode_check.sh`
 5. Update the table above, commit, push.
+
+## How to change a published chapter
+
+The app derives a catalog card's id from its position in the deck, so a published card never moves.
+
+- A go-deeper card added to a published chapter goes in that chapter's `added` list, never in `core` or `deeper`,
+  as `(position, front, back, hint, link)`. The position is the next free one (the card count `build.py` prints)
+  and never changes after the merge. `build.py` puts the card exactly there; later chapters come after it, and
+  the build fails on a gap or a clash.
+- What this guarantees: in `sample_decks.json` and in the 2.4.x course entry of `sample_decks_v2.json`, every
+  published card keeps its position. In the 2.5.0 course entry, positions 0 to 451 and the recap cards (452 to
+  468, `at` in `RECAPS` of `scripts/build_v2.py`) stay put; a card at position 452 or more in
+  `sample_decks.json` sits 17 places later there.
+- What it does not guarantee: nothing stops an edit that adds, removes or reorders cards inside `core` or
+  `deeper`, so do not do that on a published chapter.
+- A reworded card keeps its position; a copy already on a phone keeps the old words and its progress. If
+  `RECAPS` names the old front, update it there.
 
 ## Open points for the PR review
 

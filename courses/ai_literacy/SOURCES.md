@@ -493,3 +493,16 @@ Where a line above differs from the chapter files, the chapter files are the cur
 - Chapter 34: the 2% to 20.6% counts what the notes said; arXiv 2509.15541 found such awareness changes how often a model misbehaves.
 - No new figure was added. Duplicate cards were cut, riddle hints rewritten, and each chapter ends its core set with one or two
   cards where the reader applies the idea to a claim.
+
+## Instruction tuning and two advice cards (27 Dec 2026, rappelia-api issue 15)
+
+| Fact in the deck | Chapter | Primary source, where |
+| --- | --- | --- |
+| After learning to predict text, a chatbot is trained further on example answers people wrote and on people's rankings of its replies, to follow instructions; it still writes by predicting | next_word (note "Score, pick, repeat" and card d8) | Ouyang et al., Training language models to follow instructions with human feedback, 2022: section 1 (models trained by "predicting the next token"), section 3.1 (fine-tuning on human demonstrations, then on comparisons of model outputs). PDF read 27 Dec 2026. https://arxiv.org/abs/2203.02155 |
+
+The museum (next_word) and bus fare (grown_not_built) cards are invented situations that apply our own tip; they
+report no fact about a real place or fare.
+
+The name "instruction tuning" comes from Wei et al., Finetuned Language Models Are Zero-Shot Learners, 2021,
+abstract, which uses it for finetuning on tasks described by instructions (the example-answer step; the ranking
+step is usually called RLHF), as the note says. Read 27 Dec 2026. https://arxiv.org/abs/2109.01652
