@@ -20574,7 +20574,7 @@
         "order": 7,
         "title": "Lost in the middle",
         "videoId": "210-lostInTheMiddle-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/K45b9D5JFqY",
         "durationSeconds": 38,
         "summary": "Put the answer in the middle, and your AI is more likely to miss it. Given 20 documents, GPT-3.5-Turbo was right 75.8% of the time when the answer's document came first, but 53.8% when it sat in the middle: lower than with no documents at all."
       },
@@ -43228,7 +43228,7 @@
         "order": 7,
         "title": "Lost in the middle",
         "videoId": "210-lostInTheMiddle-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/K45b9D5JFqY",
         "durationSeconds": 38,
         "summary": "Put the answer in the middle, and your AI is more likely to miss it. Given 20 documents, GPT-3.5-Turbo was right 75.8% of the time when the answer's document came first, but 53.8% when it sat in the middle: lower than with no documents at all."
       },
