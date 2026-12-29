@@ -20570,7 +20570,7 @@
         "order": 14,
         "title": "Jackrabbits: AI trained on AI",
         "videoId": "215-jackrabbits-EN",
-        "videoURL": null,
+        "videoURL": "https://www.youtube.com/shorts/4OfVmdAzKYc",
         "durationSeconds": 45,
         "summary": "Models trained on text written by earlier models get worse over generations: rare things vanish first, then the output drifts into nonsense. In a 2024 Nature study, a prompt about medieval church towers ended, at generation 9, in lists of jackrabbits. This is model collapse."
       },
