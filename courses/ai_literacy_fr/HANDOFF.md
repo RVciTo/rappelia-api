@@ -8,7 +8,9 @@ validates (a merge to `main` publishes to every user).
 All 18 chapters are written (236 cards, 54 notes); build (no `--partial` needed), `validate.py` and the app decode check
 pass. `ch14` to `ch18` were added on 22 Dec 2026, appended so card positions do not move. `typographie.py` stays beside
 `build.py`: every chapter imports it. Still to do: independent review, panel read, Hervé's validation.
-The builder takes `id`, `order`, `durationSeconds` and `minAppVersion` from the English deck, checks counts
+The builder takes `id`, `order` and `minAppVersion` from the English deck. Each chapter file gives its own
+`durationSeconds`, the French render's length in whole seconds (content-factory `PRODUCTION-LOG.md`, last row for the
+uploaded render); the build fails without it. It checks counts
 (10 to 18 cards, 6 to 8 core, 2 to 4 notes, closing `Sources : ` paragraph with the note link), and writes both
 `sample_decks.json` and `sample_decks_v2.json`. The English course is only read.
 A chapter with no rendered video gives a bare-number `videoId` (README 3.3) and gets no `durationSeconds`.

@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "jackrabbits",
         "title": "L'IA qui a fini par parler de lièvres",
         "videoId": "215-jackrabbits-FR",
+        "durationSeconds": 42,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Chaque modèle apprend des textes du précédent. Au départ, une consigne sur des clochers d'églises médiévales. À la génération 9, des lièvres à queue noire, bleue, rouge. C'est l'effondrement du modèle : l'ordinaire reste, le rare disparaît. Une IA a besoin de textes humains.",
     },
     "core": [

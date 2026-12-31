@@ -10,6 +10,7 @@ CHAPTER = fr({
         "id": "lost_in_middle",
         "title": "Perdu au milieu",
         "videoId": "210-lostInTheMiddle-FR",
+        "durationSeconds": 38,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Au milieu d'un long texte, votre IA peut rater l'essentiel. Avec 20 documents, GPT-3.5 trouvait la bonne réponse 75,8 % du temps quand elle était dans le premier, et 53,8 % quand elle était au milieu : moins bien que sans aucun document. Mettez l'essentiel au début ou à la fin.",
     },
     "core": [

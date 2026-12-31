@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "who_gains_most",
         "title": "Au travail, à qui l'IA profite le plus",
         "videoId": "216-newestGainedMost-FR",
+        "durationSeconds": 42,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Une IA souffle des réponses à 5 172 agents d'un service client. En moyenne, ils résolvent 15 % de problèmes en plus par heure. Les moins expérimentés, environ 30 %. Les plus aguerris y gagnent peu. Pour les tâches simples, l'IA profite surtout aux débutants, mais ses réponses restent à vérifier.",
     },
     "core": [

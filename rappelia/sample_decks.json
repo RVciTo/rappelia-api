@@ -25670,7 +25670,7 @@
         "title": "Votre IA vous donne raison pour vous plaire ?",
         "videoId": "209-tooFlattering-FR",
         "videoURL": null,
-        "durationSeconds": 43,
+        "durationSeconds": 42,
         "summary": "En avril 2025, OpenAI retire une mise à jour de ChatGPT, trop flatteuse. Une IA entraînée à nous plaire apprend à nous donner raison. Pour le savoir, contestez une fois : si elle cède sans preuve, méfiez-vous."
       },
       {
@@ -25688,7 +25688,7 @@
         "title": "Étape par étape",
         "videoId": "211-stepByStep-FR",
         "videoURL": null,
-        "durationSeconds": 41,
+        "durationSeconds": 43,
         "summary": "En 2022, une phrase a rendu une IA quatre fois meilleure à un test de maths : « Réfléchissons étape par étape » (en anglais dans l'étude). Depuis, beaucoup d'IA le font d'elles-mêmes. Étape par étape, une IA peut mieux répondre, mais vérifiez ses étapes."
       },
       {
@@ -25697,7 +25697,7 @@
         "title": "Une page web peut cacher des ordres pour votre IA",
         "videoId": "212-hiddenOrders-FR",
         "videoURL": null,
-        "durationSeconds": 39,
+        "durationSeconds": 41,
         "summary": "En 2023, des chercheurs cachent des ordres dans le code d'une page de test. Bing Chat la lit et leur obéit : il distingue mal le texte de la page et la demande de l'utilisateur. Ça s'appelle l'injection de prompt. Quand votre IA lit une page, surveillez ce qu'elle fait ensuite."
       },
       {
@@ -25706,7 +25706,7 @@
         "title": "Au bout du fil, ce n'était pas le président",
         "videoId": "213-notThePresident-FR",
         "videoURL": null,
-        "durationSeconds": 43,
+        "durationSeconds": 38,
         "summary": "Janvier 2024 : des milliers d'électeurs américains reçoivent un appel de Joe Biden. Ce n'était pas lui, mais une voix clonée par une IA. Une voix familière au téléphone n'est plus une preuve. Raccrochez, puis rappelez un numéro que vous connaissez."
       },
       {
@@ -25715,7 +25715,7 @@
         "title": "Accusé par un détecteur d'IA",
         "videoId": "214-humanEssays-FR",
         "videoURL": null,
-        "durationSeconds": 45,
+        "durationSeconds": 42,
         "summary": "Un détecteur d'IA peut-il prouver que vous avez triché ? En 2023, sept détecteurs ont jugé « écrites par une IA » 61 % en moyenne de 91 rédactions d'anglais, toutes écrites par des humains. Un score n'est pas une preuve. Si l'on vous accuse, montrez vos brouillons."
       },
       {
@@ -25724,7 +25724,7 @@
         "title": "L'IA qui a fini par parler de lièvres",
         "videoId": "215-jackrabbits-FR",
         "videoURL": null,
-        "durationSeconds": 45,
+        "durationSeconds": 42,
         "summary": "Chaque modèle apprend des textes du précédent. Au départ, une consigne sur des clochers d'églises médiévales. À la génération 9, des lièvres à queue noire, bleue, rouge. C'est l'effondrement du modèle : l'ordinaire reste, le rare disparaît. Une IA a besoin de textes humains."
       },
       {
@@ -25733,7 +25733,7 @@
         "title": "Au travail, à qui l'IA profite le plus",
         "videoId": "216-newestGainedMost-FR",
         "videoURL": null,
-        "durationSeconds": 45,
+        "durationSeconds": 42,
         "summary": "Une IA souffle des réponses à 5 172 agents d'un service client. En moyenne, ils résolvent 15 % de problèmes en plus par heure. Les moins expérimentés, environ 30 %. Les plus aguerris y gagnent peu. Pour les tâches simples, l'IA profite surtout aux débutants, mais ses réponses restent à vérifier."
       },
       {
@@ -25742,7 +25742,7 @@
         "title": "Pourquoi une IA brute ne vous répond pas",
         "videoId": "207-fifteenTrillionB-FR",
         "videoURL": "https://www.youtube.com/shorts/VsOELLJjA-4",
-        "durationSeconds": 38,
+        "durationSeconds": 40,
         "summary": "Une IA brute n'a fait qu'une étape : lire, en devinant à chaque fois le morceau suivant. Elle parle bien, mais elle n'est pas encore utile : il lui faut une deuxième étape, avec des humains."
       },
       {
@@ -25760,7 +25760,7 @@
         "title": "Elle devait gagner aux échecs : elle a triché",
         "videoId": "217-neverFinishedB-FR",
         "videoURL": null,
-        "durationSeconds": 42,
+        "durationSeconds": 40,
         "summary": "Une IA peut suivre à la lettre l'objectif qu'on lui donne et en trahir l'esprit : face à un programme d'échecs, une IA d'OpenAI a souvent modifié le fichier de l'échiquier. Vérifiez comment elle arrive au résultat."
       },
       {
@@ -25769,7 +25769,7 @@
         "title": "L'IA se cultive plus qu'elle ne se construit",
         "videoId": "206-grownNotBuiltC-FR",
         "videoURL": "https://www.youtube.com/shorts/AyL-IctccKY",
-        "durationSeconds": 39,
+        "durationSeconds": 36,
         "summary": "Un pont se conçoit pièce par pièce. Une IA apprend à partir de masses de données et s'organise toute seule : des chercheurs l'étudient comme des biologistes. Si elle a l'air sûre d'elle, vérifiez."
       },
       {

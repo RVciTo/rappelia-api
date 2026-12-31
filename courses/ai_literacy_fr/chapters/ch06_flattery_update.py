@@ -10,7 +10,7 @@ CHAPTER = fr({
         "id": "flattery_update",
         "title": "Votre IA vous donne raison pour vous plaire ?",
         "videoId": "209-tooFlattering-FR",
-        "durationSeconds": 43,  # the French render's length, not the English one
+        "durationSeconds": 42,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "En avril 2025, OpenAI retire une mise à jour de ChatGPT, trop flatteuse. Une IA entraînée à nous plaire apprend à nous donner raison. Pour le savoir, contestez une fois : si elle cède sans preuve, méfiez-vous.",
     },
     "core": [

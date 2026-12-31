@@ -10,6 +10,7 @@ CHAPTER = fr({
         "id": "grown_not_built",
         "title": "L'IA se cultive plus qu'elle ne se construit",
         "videoId": "206-grownNotBuiltC-FR",
+        "durationSeconds": 36,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Un pont se conçoit pièce par pièce. Une IA apprend à partir de masses de données et s'organise toute seule : des chercheurs l'étudient comme des biologistes. Si elle a l'air sûre d'elle, vérifiez.",
     },
     "core": [
