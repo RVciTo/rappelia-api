@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "fake_president_call",
         "title": "Au bout du fil, ce n'était pas le président",
         "videoId": "213-notThePresident-FR",
+        "durationSeconds": 38,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Janvier 2024 : des milliers d'électeurs américains reçoivent un appel de Joe Biden. Ce n'était pas lui, mais une voix clonée par une IA. Une voix familière au téléphone n'est plus une preuve. Raccrochez, puis rappelez un numéro que vous connaissez.",
     },
     "core": [

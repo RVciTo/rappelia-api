@@ -9,6 +9,7 @@ CHAPTER = fr({
         "id": "detectors_human_essays",
         "title": "Accusé par un détecteur d'IA",
         "videoId": "214-humanEssays-FR",
+        "durationSeconds": 42,  # the uploaded French render (content-factory PRODUCTION-LOG, rounded)
         "summary": "Un détecteur d'IA peut-il prouver que vous avez triché ? En 2023, sept détecteurs ont jugé « écrites par une IA » 61 % en moyenne de 91 rédactions d'anglais, toutes écrites par des humains. Un score n'est pas une preuve. Si l'on vous accuse, montrez vos brouillons.",
     },
     "core": [

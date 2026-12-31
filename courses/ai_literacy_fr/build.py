@@ -8,9 +8,9 @@ Source: chapters/chNN_<id>.py, one file per chapter, same shape as courses/ai_li
 never translated line by line from the English file. Build order is file order; append, never
 insert (card indices of users who imported the deck would shift). Display order is `order`.
 
-The chapter `id`, `order` and `durationSeconds` come from the English deck (ai_literacy_course),
-so the two decks always agree; a chapter file only gives `title`, `summary` and, when it
-differs from the `-FR` rule, `videoId`. The v2 deck takes the English course's `minAppVersion`.
+The chapter `id` and `order` come from the English deck (ai_literacy_course), so the two decks
+always agree; a chapter file gives `title`, `summary`, `durationSeconds` (the length of the French
+render, never the English one) and, when it differs from the `-FR` rule, `videoId`. The v2 deck takes the English course's `minAppVersion`.
 Without --partial the build refuses to run unless all 18 chapters are present.
 The English course is read, never written.
 """
@@ -69,9 +69,11 @@ for f in files:
     meta = {"id": cid, "order": e['order'], "title": ch['meta']['title'],
             "videoId": ch['meta'].get('videoId') or e['videoId'].replace('-EN', '-FR'),
             "videoURL": video_url(ch['meta'].get('videoId') or e['videoId'].replace('-EN', '-FR'), 'FR'),
-            "durationSeconds": ch['meta'].get('durationSeconds', e['durationSeconds']), "summary": ch['meta']['summary']}
+            "durationSeconds": ch['meta'].get('durationSeconds'), "summary": ch['meta']['summary']}
     if meta['videoId'].isdigit():  # bare number: no rendered video, so no length to show
         del meta['durationSeconds']
+    elif not meta['durationSeconds']:
+        problems.append(f'{cid}: durationSeconds manquant (durée du rendu français)')
     deck['chapters'].append(meta)
     check_text(f'{cid} résumé', meta['summary']); check_text(f'{cid} titre', meta['title'])
     base = len(deck['cards']); keys = {}
