@@ -8988,7 +8988,7 @@
       },
       {
         "front": "Why is diversity in training data important for AI fairness?",
-        "back": "If training data under-represents groups (women, minorities, disabled people), AI performs worse on those groups. Example of a gap between groups: in a 2018 study, AI products that guess gender from a face photo were wrong for up to 1 in 3 darker-skinned women, but for fewer than 1 in 100 lighter-skinned men. Diverse data helps, but isn't sufficient alone (if labels are biased, diverse data doesn't fix it). Diversity in data AND fair labeling are both essential.",
+        "back": "If training data under-represents groups (women, minorities, disabled people), AI performs worse on those groups. Example of a gap between groups: in a 2018 study, AI products that guess gender from a face photo were wrong for up to about 1 in 3 darker-skinned women, but for fewer than 1 in 100 lighter-skinned men. Diverse data helps, but isn't sufficient alone (if labels are biased, diverse data doesn't fix it). Diversity in data AND fair labeling are both essential.",
         "hint": "Representation in training"
       },
       {
