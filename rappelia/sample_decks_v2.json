@@ -25850,9 +25850,9 @@
         "tier": "core"
       },
       {
-        "front": "Sans outil de recherche, un chatbot vous assure en phrases fluides qu'un musée voisin ouvre le lundi. Que consulter avant d'y aller ?",
-        "back": "Les horaires publiés par le musée lui-même. Le chatbot prédit du texte probable : un ton assuré n'est pas une preuve.",
-        "hint": "Qui gère le lieu ?",
+        "front": "Un chatbot en est sûr : le musée voisin ouvre le lundi. Il n'a rien cherché sur Internet. Où vérifier ?",
+        "back": "Dans les horaires publiés par le musée lui-même. Le chatbot prédit du texte probable : un ton assuré n'est pas une preuve.",
+        "hint": "Remontez à la source",
         "referenceLink": "https://arxiv.org/abs/2303.08774",
         "chapterId": "next_word",
         "tier": "core"
@@ -27522,9 +27522,9 @@
         "tier": "core"
       },
       {
-        "front": "Une IA est sûre d'elle : votre ticket de bus coûte 2 euros. Une autre hésite, répond 3 et donne le lien de la page des tarifs de la compagnie, qui affiche 3 euros. Que croire, et pourquoi ?",
+        "front": "Ticket de bus : « 2 euros », assure une IA. « 3, je crois », dit une autre IA. Son lien mène aux tarifs de la compagnie : 3 euros. Quel prix croire ?",
         "back": "3 euros : vous pouvez lire vous-même la page des tarifs. Un ton assuré ne prouve rien.",
-        "hint": "Laquelle fournit un justificatif ?",
+        "hint": "Le ton ou le lien ?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",
         "tier": "core"
@@ -48723,9 +48723,9 @@
         "tier": "core"
       },
       {
-        "front": "Sans outil de recherche, un chatbot vous assure en phrases fluides qu'un musée voisin ouvre le lundi. Que consulter avant d'y aller ?",
-        "back": "Les horaires publiés par le musée lui-même. Le chatbot prédit du texte probable : un ton assuré n'est pas une preuve.",
-        "hint": "Qui gère le lieu ?",
+        "front": "Un chatbot en est sûr : le musée voisin ouvre le lundi. Il n'a rien cherché sur Internet. Où vérifier ?",
+        "back": "Dans les horaires publiés par le musée lui-même. Le chatbot prédit du texte probable : un ton assuré n'est pas une preuve.",
+        "hint": "Remontez à la source",
         "referenceLink": "https://arxiv.org/abs/2303.08774",
         "chapterId": "next_word",
         "tier": "core"
@@ -50395,9 +50395,9 @@
         "tier": "core"
       },
       {
-        "front": "Une IA est sûre d'elle : votre ticket de bus coûte 2 euros. Une autre hésite, répond 3 et donne le lien de la page des tarifs de la compagnie, qui affiche 3 euros. Que croire, et pourquoi ?",
+        "front": "Ticket de bus : « 2 euros », assure une IA. « 3, je crois », dit une autre IA. Son lien mène aux tarifs de la compagnie : 3 euros. Quel prix croire ?",
         "back": "3 euros : vous pouvez lire vous-même la page des tarifs. Un ton assuré ne prouve rien.",
-        "hint": "Laquelle fournit un justificatif ?",
+        "hint": "Le ton ou le lien ?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",
         "tier": "core"
