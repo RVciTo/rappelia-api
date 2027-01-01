@@ -25799,9 +25799,9 @@
         "tier": "core"
       },
       {
-        "front": "Un chatbot a l'air sûr de lui. Que faut-il se rappeler ?",
-        "back": "Qu'il prédit. Une phrase fluide n'est pas forcément vraie.",
-        "hint": "Le ton ou le fond ?",
+        "front": "Un chatbot en est sûr : le musée voisin ouvre le lundi. Il n'a rien cherché sur Internet. Où vérifier ?",
+        "back": "Dans les horaires publiés par le musée lui-même. Le chatbot prédit du texte probable : un ton assuré n'est pas une preuve.",
+        "hint": "Remontez à la source",
         "referenceLink": "https://arxiv.org/abs/2303.08774",
         "chapterId": "next_word",
         "tier": "core"
@@ -27471,9 +27471,9 @@
         "tier": "core"
       },
       {
-        "front": "Une réponse d'IA a l'air très sûre d'elle. Que faire ?",
-        "back": "Vérifier : le ton n'est pas une preuve.",
-        "hint": "Pensez à un inconnu plein d'aplomb",
+        "front": "Ticket de bus : « 2 euros », assure une IA. « 3, je crois », dit une autre IA. Son lien mène aux tarifs de la compagnie : 3 euros. Quel prix croire ?",
+        "back": "3 euros : vous pouvez lire vous-même la page des tarifs. Un ton assuré ne prouve rien.",
+        "hint": "Le ton ou le lien ?",
         "referenceLink": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
         "chapterId": "grown_not_built",
         "tier": "core"
